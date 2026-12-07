@@ -1,0 +1,701 @@
+{
+  "checked": "2026-12-07",
+  "planters": [
+    {
+      "id": "paper-planter",
+      "name_en": "Paper Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 25000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 1,
+          "item_en": "Sunflower Seed"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/pro-shop/"
+      ],
+      "shop_en": [
+        "Pro Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/paper-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ce240e5baf8a32ab0920a0b8daaf3b0c.webp",
+      "base_growth_hours": 1
+    },
+    {
+      "id": "ticket-planter",
+      "name_en": "Ticket Planter",
+      "category_en": "Planters",
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/samovar/",
+        "https://beeswarmsimulatorwiki.com/wiki/snowflake/"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ticket-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f2a6d3258c9632bd484a90e8a4feeb40.webp",
+      "base_growth_hours": 2
+    },
+    {
+      "id": "festive-planter",
+      "name_en": "Festive Planter",
+      "category_en": "Planters",
+      "shop_en": [
+        "Completing certain quests of npcs during beesmas 2021, Bee Bear's Catalog."
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/festive-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6784f25553550aca287e54528fcbf229.webp",
+      "base_growth_hours": 4
+    },
+    {
+      "id": "sticker-planter",
+      "name_en": "Sticker Planter",
+      "category_en": "Planters",
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/sticker-seeker-quest-machine/",
+        "https://beeswarmsimulatorwiki.com/wiki/robux-shop/",
+        "https://beeswarmsimulatorwiki.com/wiki/sprout/"
+      ],
+      "shop_en": [
+        "Sticker-Seeker Quest Machine, Robux Shop, Sticker Sprout"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/sticker-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/b13f3dca118e8588da3730ba87e98e6a.webp",
+      "base_growth_hours": 3
+    },
+    {
+      "id": "plastic-planter",
+      "name_en": "Plastic Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 750000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 3,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 1,
+          "item_en": "Soft Wax"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/dapper-bears-shop/"
+      ],
+      "shop_en": [
+        "Dapper Bear's Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/plastic-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/5890c25cb51e72ad100f6f1f826bb9e6.webp",
+      "base_growth_hours": 2,
+      "pollen_storage_approx": 250000
+    },
+    {
+      "id": "candy-planter",
+      "name_en": "Candy Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 5000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 5,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 30,
+          "item_en": "Gumdrops"
+        },
+        {
+          "quantity": 3,
+          "item_en": "Jelly Beans"
+        },
+        {
+          "quantity": 5,
+          "item_en": "Soft Waxes"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/dapper-bears-shop/"
+      ],
+      "shop_en": [
+        "Dapper Bear's Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/candy-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f2711275d0683ebee5aee449b09054fb.webp",
+      "base_growth_hours": 4,
+      "pollen_storage_approx": 1000000
+    },
+    {
+      "id": "tacky-planter",
+      "name_en": "Tacky Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 50000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 10,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 1,
+          "item_en": "Purple Potion"
+        },
+        {
+          "quantity": 5,
+          "item_en": "Hard Waxes"
+        },
+        {
+          "quantity": 20,
+          "item_en": "Soft Waxes"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/dapper-bears-shop/"
+      ],
+      "shop_en": [
+        "Dapper Bear's Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tacky-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/8606436ac291a37b522ebde100825815.webp",
+      "base_growth_hours": 8,
+      "pollen_storage_approx": 15000000
+    },
+    {
+      "id": "pesticide-planter",
+      "name_en": "Pesticide Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 750000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 25,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 25,
+          "item_en": "Neonberries"
+        },
+        {
+          "quantity": 15,
+          "item_en": "Glues"
+        },
+        {
+          "quantity": 3,
+          "item_en": "Caustic Waxes"
+        },
+        {
+          "quantity": 10,
+          "item_en": "Hard Waxes"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/dapper-bears-shop/"
+      ],
+      "shop_en": [
+        "Dapper Bear's Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/pesticide-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/0d30fe50a19b5c80a742039d11195d2c.webp",
+      "base_growth_hours": 10,
+      "pollen_storage_approx": 200000000
+    },
+    {
+      "id": "blue-clay-planter",
+      "name_en": "Blue Clay Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 10000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 5,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 15,
+          "item_en": "Blue Extracts"
+        },
+        {
+          "quantity": 20,
+          "item_en": "Soft Waxes"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/blue-hq/"
+      ],
+      "shop_en": [
+        "Blue HQ"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/blue-clay-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/370324addbe1a5601edec126949bcd5a.webp",
+      "base_growth_hours": 6,
+      "pollen_storage_approx": 3000000
+    },
+    {
+      "id": "red-clay-planter",
+      "name_en": "Red Clay Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 10000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 5,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 15,
+          "item_en": "Red Extracts"
+        },
+        {
+          "quantity": 20,
+          "item_en": "Soft Waxes"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/red-hq/"
+      ],
+      "shop_en": [
+        "Red HQ"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/red-clay-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ead5b84dead788c85bd53801725c998e.webp",
+      "base_growth_hours": 6,
+      "pollen_storage_approx": 3000000
+    },
+    {
+      "id": "heat-treated-planter",
+      "name_en": "Heat-Treated Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 750000000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 75,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 750,
+          "item_en": "Red Extracts"
+        },
+        {
+          "quantity": 150,
+          "item_en": "Hard Waxes"
+        },
+        {
+          "quantity": 25,
+          "item_en": "Swirled Waxes"
+        },
+        {
+          "quantity": 1,
+          "item_en": "Turpentine"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/red-hq/"
+      ],
+      "shop_en": [
+        "Red HQ"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/heat-treated-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/fd5ff8efeb56c5805bcef2c1bb49e10b.webp",
+      "base_growth_hours": 12,
+      "pollen_storage_approx": 10000000000
+    },
+    {
+      "id": "hydroponic-planter",
+      "name_en": "Hydroponic Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 750000000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 75,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 750,
+          "item_en": "Blue Extracts"
+        },
+        {
+          "quantity": 500,
+          "item_en": "Soft Waxes"
+        },
+        {
+          "quantity": 25,
+          "item_en": "Caustic Waxes"
+        },
+        {
+          "quantity": 1,
+          "item_en": "Turpentine"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/blue-hq/"
+      ],
+      "shop_en": [
+        "Blue HQ"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/hydroponic-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/0558f6e6558cfecd4de959e7bf3893f9.webp",
+      "base_growth_hours": 12,
+      "pollen_storage_approx": 10000000000
+    },
+    {
+      "id": "petal-planter",
+      "name_en": "Petal Planter",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 5000000000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 100,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 100,
+          "item_en": "Glitter"
+        },
+        {
+          "quantity": 250,
+          "item_en": "Soft Waxes"
+        },
+        {
+          "quantity": 50,
+          "item_en": "Swirled Waxes"
+        },
+        {
+          "quantity": 25,
+          "item_en": "Super Smoothies"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/petal-shop/"
+      ],
+      "shop_en": [
+        "Petal Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/petal-planter/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ae668fd4a062beab660e3f9bbc83f8bd.webp",
+      "base_growth_hours": 14,
+      "pollen_storage_approx": 100000000000
+    },
+    {
+      "id": "the-planter-of-plenty",
+      "name_en": "The Planter Of Plenty",
+      "category_en": "Planters",
+      "cost": [
+        {
+          "quantity": 100000000000000,
+          "item_en": "Honey"
+        },
+        {
+          "quantity": 500,
+          "item_en": "Magic Beans"
+        },
+        {
+          "quantity": 100,
+          "item_en": "Super Smoothies"
+        },
+        {
+          "quantity": 100,
+          "item_en": "Swirled Waxes"
+        },
+        {
+          "quantity": 100,
+          "item_en": "Caustic Waxes"
+        },
+        {
+          "quantity": 25,
+          "item_en": "Turpentines"
+        }
+      ],
+      "acquisition_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/dapper-bears-shop/"
+      ],
+      "shop_en": [
+        "Dapper Bear's Shop"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/the-planter-of-plenty/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9cb3ab27e804c856f63ab968d3663c52.webp",
+      "base_growth_hours": 16,
+      "pollen_storage_approx": 1000000000000
+    }
+  ],
+  "nectar": [
+    {
+      "type_en": "Comforting",
+      "buffs": [
+        "x1.2 - x2 Colorless Bee Convert Rate",
+        "x1.1 - x1.5 Blue Pollen",
+        "x1.1 - x2 Convert Rate At Hive"
+      ],
+      "fields": [
+        "Dandelion Field",
+        "Bamboo Field",
+        "Pine Tree Forest"
+      ],
+      "planter_bonuses": [
+        "x1.2 from Blue Clay Planter",
+        "x1.25 from Tacky Planter",
+        "x1.4 from Hydroponic Planter",
+        "x1.5 from Petal Planter"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/nectar/"
+    },
+    {
+      "type_en": "Motivating",
+      "buffs": [
+        "x1.1 - x1.5 Convert Rate",
+        "x1.1 - x1.5 Blue Pollen",
+        "+1% - +5% Bee Ability Rate"
+      ],
+      "fields": [
+        "Mushroom Field",
+        "Spider Field",
+        "Stump Field",
+        "Rose Field"
+      ],
+      "planter_bonuses": [
+        "x1.2 from Candy Planter",
+        "x1.3 from Pesticide Planter",
+        "x1.4 from Heat-Treated Planter"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/nectar/"
+    },
+    {
+      "type_en": "Satisfying",
+      "buffs": [
+        "x1.2 - x2 Red Convert Rate",
+        "x1.2 - x2 White Pollen",
+        "x1.05 - x1.5 Honey at Hive"
+      ],
+      "fields": [
+        "Sunflower Field",
+        "Pineapple Patch",
+        "Pumpkin Patch"
+      ],
+      "planter_bonuses": [
+        "x1.2 from Red Clay Planter",
+        "x1.25 from Tacky Planter",
+        "x1.3 from Pesticide Planter",
+        "x1.5 from Petal Planter"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/nectar/"
+    },
+    {
+      "type_en": "Refreshing",
+      "buffs": [
+        "x1.2 - x2 Blue Convert Rate",
+        "x1.1 - x1.5 Red Pollen",
+        "+5% - +20% Unique Instant Conversion"
+      ],
+      "fields": [
+        "Blue Flower Field",
+        "Strawberry Field",
+        "Coconut Field"
+      ],
+      "planter_bonuses": [
+        "x1.2 from Blue Clay Planter",
+        "x1.4 from Hydroponic Planter"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/nectar/"
+    },
+    {
+      "type_en": "Invigorating",
+      "buffs": [
+        "x1.1 - x1.5 Convert Rate",
+        "x1.1 - x1.5 Red Pollen",
+        "x1.02 - x1.10 Bee Attack"
+      ],
+      "fields": [
+        "Clover Field",
+        "Cactus Field",
+        "Mountain Top Field",
+        "Pepper Patch"
+      ],
+      "planter_bonuses": [
+        "x1.2 from Red Clay Planter",
+        "x1.4 from Heat-Treated Planter"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/nectar/"
+    }
+  ],
+  "documented_guaranteed_drops": [
+    {
+      "planter": "plastic-planter",
+      "field": "rose-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "full_growth_stated": true,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "plastic-planter",
+      "field": "coconut-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "full_growth_stated": true,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "candy-planter",
+      "field": "mountain-top-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일 표기. 개별 왁스 페이지에는 한 달로 표기",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "candy-planter",
+      "field": "cactus-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "candy-planter",
+      "field": "stump-field",
+      "item_en": "Glue",
+      "minimum_quantity": 10,
+      "cooldown_ko": "7일",
+      "consecutive_harvests": 3,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "red-clay-planter",
+      "field": "clover-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "red-clay-planter",
+      "field": "sunflower-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "blue-clay-planter",
+      "field": "clover-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "blue-clay-planter",
+      "field": "spider-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "blue-clay-planter",
+      "field": "spider-field",
+      "item_en": "Micro-Converter",
+      "minimum_quantity": 10,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "tacky-planter",
+      "field": "bamboo-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "tacky-planter",
+      "field": "pumpkin-patch",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "pesticide-planter",
+      "field": "strawberry-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "heat-treated-planter",
+      "field": "coconut-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일",
+      "full_growth_stated": true,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "heat-treated-planter",
+      "field": "blue-flower-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일",
+      "full_growth_stated": true,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "hydroponic-planter",
+      "field": "coconut-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일",
+      "full_growth_stated": true,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "hydroponic-planter",
+      "field": "mushroom-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "36일",
+      "full_growth_stated": true,
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "petal-planter",
+      "field": "dandelion-field",
+      "item_en": "Caustic Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    },
+    {
+      "planter": "petal-planter",
+      "field": "strawberry-field",
+      "item_en": "Swirled Wax",
+      "minimum_quantity": 1,
+      "cooldown_ko": "월 단위",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/planter/"
+    }
+  ]
+}

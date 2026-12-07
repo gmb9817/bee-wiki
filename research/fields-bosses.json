@@ -1,0 +1,4770 @@
+{
+  "checked": "2026-12-07",
+  "fields": [
+    {
+      "id": "sunflower-field",
+      "name_en": "Sunflower Field",
+      "name_ko": "해바라기밭",
+      "zone_bees": 0,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 416,
+            "share_en": "63%"
+          },
+          "red": {
+            "cells": 89,
+            "share_en": "13.5%"
+          },
+          "blue": {
+            "cells": 89,
+            "share_en": "13.5%"
+          },
+          "total": {
+            "cells": 594,
+            "share_en": "90%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 46,
+            "share_en": "7%"
+          },
+          "red": {
+            "cells": 10,
+            "share_en": "1.5%"
+          },
+          "blue": {
+            "cells": 10,
+            "share_en": "1.5%"
+          },
+          "total": {
+            "cells": 66,
+            "share_en": "10%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 462,
+            "share_en": "70%"
+          },
+          "red": {
+            "cells": 99,
+            "share_en": "15%"
+          },
+          "blue": {
+            "cells": 99,
+            "share_en": "15%"
+          },
+          "total": {
+            "cells": 660,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/sunflower-field/"
+    },
+    {
+      "id": "dandelion-field",
+      "name_en": "Dandelion Field",
+      "name_ko": "민들레밭",
+      "zone_bees": 0,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 468,
+            "share_en": "72.25%"
+          },
+          "red": {
+            "cells": 28,
+            "share_en": "4.25%"
+          },
+          "blue": {
+            "cells": 55,
+            "share_en": "8.5%"
+          },
+          "total": {
+            "cells": 551,
+            "share_en": "85%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 83,
+            "share_en": "12.75%"
+          },
+          "red": {
+            "cells": 5,
+            "share_en": "0.75%"
+          },
+          "blue": {
+            "cells": 10,
+            "share_en": "1.5%"
+          },
+          "total": {
+            "cells": 97,
+            "share_en": "15%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 551,
+            "share_en": "85%"
+          },
+          "red": {
+            "cells": 32,
+            "share_en": "5%"
+          },
+          "blue": {
+            "cells": 65,
+            "share_en": "10%"
+          },
+          "total": {
+            "cells": 648,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/dandelion-field/"
+    },
+    {
+      "id": "mushroom-field",
+      "name_en": "Mushroom Field",
+      "name_ko": "버섯밭",
+      "zone_bees": 0,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 199,
+            "share_en": "27%"
+          },
+          "red": {
+            "cells": 464,
+            "share_en": "63%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 662,
+            "share_en": "90%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 22,
+            "share_en": "3%"
+          },
+          "red": {
+            "cells": 52,
+            "share_en": "7%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 74,
+            "share_en": "10%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 221,
+            "share_en": "30%"
+          },
+          "red": {
+            "cells": 515,
+            "share_en": "70%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 736,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mushroom-field/"
+    },
+    {
+      "id": "blue-flower-field",
+      "name_en": "Blue Flower Field",
+      "name_ko": "파란꽃밭",
+      "zone_bees": 0,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 197,
+            "share_en": "27%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 461,
+            "share_en": "63%"
+          },
+          "total": {
+            "cells": 658,
+            "share_en": "90%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 22,
+            "share_en": "3%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 51,
+            "share_en": "7%"
+          },
+          "total": {
+            "cells": 73,
+            "share_en": "10%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 219,
+            "share_en": "30%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 512,
+            "share_en": "70%"
+          },
+          "total": {
+            "cells": 731,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/blue-flower-field/"
+    },
+    {
+      "id": "clover-field",
+      "name_en": "Clover Field",
+      "name_ko": "클로버밭",
+      "zone_bees": 0,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 126,
+            "share_en": "16.67%"
+          },
+          "red": {
+            "cells": 126,
+            "share_en": "16.67%"
+          },
+          "blue": {
+            "cells": 126,
+            "share_en": "16.67%"
+          },
+          "total": {
+            "cells": 377,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 126,
+            "share_en": "16.67%"
+          },
+          "red": {
+            "cells": 126,
+            "share_en": "16.67%"
+          },
+          "blue": {
+            "cells": 126,
+            "share_en": "16.67%"
+          },
+          "total": {
+            "cells": 377,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 251,
+            "share_en": "33.33%"
+          },
+          "red": {
+            "cells": 251,
+            "share_en": "33.33%"
+          },
+          "blue": {
+            "cells": 251,
+            "share_en": "33.33%"
+          },
+          "total": {
+            "cells": 754,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/clover-field/"
+    },
+    {
+      "id": "strawberry-field",
+      "name_en": "Strawberry Field",
+      "name_ko": "딸기밭",
+      "zone_bees": 5,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 29,
+            "share_en": "5%"
+          },
+          "red": {
+            "cells": 86,
+            "share_en": "15%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 114,
+            "share_en": "20%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 107,
+            "share_en": "18.75%"
+          },
+          "red": {
+            "cells": 322,
+            "share_en": "56.25%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 429,
+            "share_en": "75%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 7,
+            "share_en": "1.25%"
+          },
+          "red": {
+            "cells": 21,
+            "share_en": "3.75%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 29,
+            "share_en": "5%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 143,
+            "share_en": "25%"
+          },
+          "red": {
+            "cells": 429,
+            "share_en": "75%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 572,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/strawberry-field/"
+    },
+    {
+      "id": "spider-field",
+      "name_en": "Spider Field",
+      "name_ko": "거미밭",
+      "zone_bees": 5,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 73,
+            "share_en": "10%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 73,
+            "share_en": "10%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 582,
+            "share_en": "80%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 582,
+            "share_en": "80%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 73,
+            "share_en": "10%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 73,
+            "share_en": "10%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 728,
+            "share_en": "100%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 728,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/spider-field/"
+    },
+    {
+      "id": "bamboo-field",
+      "name_en": "Bamboo Field",
+      "name_ko": "대나무밭",
+      "zone_bees": 5,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 35,
+            "share_en": "5%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 105,
+            "share_en": "15%"
+          },
+          "total": {
+            "cells": 140,
+            "share_en": "20%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 132,
+            "share_en": "18.75%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 395,
+            "share_en": "56.25%"
+          },
+          "total": {
+            "cells": 527,
+            "share_en": "75%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 9,
+            "share_en": "1.25%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 26,
+            "share_en": "3.75%"
+          },
+          "total": {
+            "cells": 35,
+            "share_en": "5%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 176,
+            "share_en": "25%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 527,
+            "share_en": "75%"
+          },
+          "total": {
+            "cells": 702,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bamboo-field/"
+    },
+    {
+      "id": "pineapple-patch",
+      "name_en": "Pineapple Patch",
+      "name_ko": "파인애플밭",
+      "zone_bees": 10,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 137,
+            "share_en": "18%"
+          },
+          "red": {
+            "cells": 8,
+            "share_en": "1%"
+          },
+          "blue": {
+            "cells": 8,
+            "share_en": "1%"
+          },
+          "total": {
+            "cells": 152,
+            "share_en": "20%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 342,
+            "share_en": "45%"
+          },
+          "red": {
+            "cells": 19,
+            "share_en": "2.5%"
+          },
+          "blue": {
+            "cells": 19,
+            "share_en": "2.5%"
+          },
+          "total": {
+            "cells": 380,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 205,
+            "share_en": "27%"
+          },
+          "red": {
+            "cells": 11,
+            "share_en": "1.5%"
+          },
+          "blue": {
+            "cells": 11,
+            "share_en": "1.5%"
+          },
+          "total": {
+            "cells": 228,
+            "share_en": "30%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 683,
+            "share_en": "90%"
+          },
+          "red": {
+            "cells": 38,
+            "share_en": "5%"
+          },
+          "blue": {
+            "cells": 38,
+            "share_en": "5%"
+          },
+          "total": {
+            "cells": 759,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/pineapple-patch/"
+    },
+    {
+      "id": "stump-field",
+      "name_en": "Stump Field",
+      "name_ko": "스텀프밭",
+      "zone_bees": 10,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 100,
+            "share_en": "17.78%"
+          },
+          "red": {
+            "cells": 38,
+            "share_en": "6.67%"
+          },
+          "blue": {
+            "cells": 425,
+            "share_en": "75.56%"
+          },
+          "total": {
+            "cells": 563,
+            "share_en": "100%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 100,
+            "share_en": "17.78%"
+          },
+          "red": {
+            "cells": 38,
+            "share_en": "6.67%"
+          },
+          "blue": {
+            "cells": 425,
+            "share_en": "75.56%"
+          },
+          "total": {
+            "cells": 563,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stump-field/"
+    },
+    {
+      "id": "cactus-field",
+      "name_en": "Cactus Field",
+      "name_ko": "선인장밭",
+      "zone_bees": 15,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 21,
+            "share_en": "3.49%"
+          },
+          "red": {
+            "cells": 138,
+            "share_en": "23.25%"
+          },
+          "blue": {
+            "cells": 138,
+            "share_en": "23.25%"
+          },
+          "total": {
+            "cells": 297,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 21,
+            "share_en": "3.49%"
+          },
+          "red": {
+            "cells": 138,
+            "share_en": "23.25%"
+          },
+          "blue": {
+            "cells": 138,
+            "share_en": "23.25%"
+          },
+          "total": {
+            "cells": 297,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 41,
+            "share_en": "6.98%"
+          },
+          "red": {
+            "cells": 276,
+            "share_en": "46.51%"
+          },
+          "blue": {
+            "cells": 276,
+            "share_en": "46.51%"
+          },
+          "total": {
+            "cells": 594,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cactus-field/"
+    },
+    {
+      "id": "pumpkin-patch",
+      "name_en": "Pumpkin Patch",
+      "name_ko": "호박밭",
+      "zone_bees": 15,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 101,
+            "share_en": "18%"
+          },
+          "red": {
+            "cells": 34,
+            "share_en": "6%"
+          },
+          "blue": {
+            "cells": 34,
+            "share_en": "6%"
+          },
+          "total": {
+            "cells": 168,
+            "share_en": "30%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 236,
+            "share_en": "42%"
+          },
+          "red": {
+            "cells": 79,
+            "share_en": "14%"
+          },
+          "blue": {
+            "cells": 79,
+            "share_en": "14%"
+          },
+          "total": {
+            "cells": 393,
+            "share_en": "70%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 337,
+            "share_en": "60%"
+          },
+          "red": {
+            "cells": 112,
+            "share_en": "20%"
+          },
+          "blue": {
+            "cells": 112,
+            "share_en": "20%"
+          },
+          "total": {
+            "cells": 561,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/pumpkin-patch/"
+    },
+    {
+      "id": "pine-tree-forest",
+      "name_en": "Pine Tree Forest",
+      "name_ko": "소나무숲",
+      "zone_bees": 15,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 5,
+            "share_en": "0.75%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 30,
+            "share_en": "4.25%"
+          },
+          "total": {
+            "cells": 36,
+            "share_en": "5%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 48,
+            "share_en": "6.75%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 273,
+            "share_en": "38.25%"
+          },
+          "total": {
+            "cells": 321,
+            "share_en": "45%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 53,
+            "share_en": "7.5%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 303,
+            "share_en": "42.5%"
+          },
+          "total": {
+            "cells": 357,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 107,
+            "share_en": "15%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 606,
+            "share_en": "85%"
+          },
+          "total": {
+            "cells": 713,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/pine-tree-forest/"
+    },
+    {
+      "id": "rose-field",
+      "name_en": "Rose Field",
+      "name_ko": "장미밭",
+      "zone_bees": 15,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 5,
+            "share_en": "0.75%"
+          },
+          "red": {
+            "cells": 26,
+            "share_en": "4.25%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 31,
+            "share_en": "5%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 42,
+            "share_en": "6.75%"
+          },
+          "red": {
+            "cells": 237,
+            "share_en": "38.25%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 279,
+            "share_en": "45%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 47,
+            "share_en": "7.5%"
+          },
+          "red": {
+            "cells": 264,
+            "share_en": "42.5%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 310,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 93,
+            "share_en": "15%"
+          },
+          "red": {
+            "cells": 527,
+            "share_en": "85%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 620,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rose-field/"
+    },
+    {
+      "id": "hub-field",
+      "name_en": "Hub Field",
+      "name_ko": "허브밭",
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 58,
+            "share_en": "8.33%"
+          },
+          "red": {
+            "cells": 58,
+            "share_en": "8.33%"
+          },
+          "blue": {
+            "cells": 58,
+            "share_en": "8.33%"
+          },
+          "total": {
+            "cells": 174,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 116,
+            "share_en": "16.67%"
+          },
+          "red": {
+            "cells": 116,
+            "share_en": "16.67%"
+          },
+          "blue": {
+            "cells": 116,
+            "share_en": "16.67%"
+          },
+          "total": {
+            "cells": 349,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 58,
+            "share_en": "8.33%"
+          },
+          "red": {
+            "cells": 58,
+            "share_en": "8.33%"
+          },
+          "blue": {
+            "cells": 58,
+            "share_en": "8.33%"
+          },
+          "total": {
+            "cells": 174,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 232,
+            "share_en": "33.33%"
+          },
+          "red": {
+            "cells": 232,
+            "share_en": "33.33%"
+          },
+          "blue": {
+            "cells": 232,
+            "share_en": "33.33%"
+          },
+          "total": {
+            "cells": 697,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/hub-field/"
+    },
+    {
+      "id": "mountain-top-field",
+      "name_en": "Mountain Top Field",
+      "name_ko": "마운틴탑",
+      "zone_bees": 25,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 336,
+            "share_en": "50%"
+          },
+          "blue": {
+            "cells": 336,
+            "share_en": "50%"
+          },
+          "total": {
+            "cells": 672,
+            "share_en": "100%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 336,
+            "share_en": "50%"
+          },
+          "blue": {
+            "cells": 336,
+            "share_en": "50%"
+          },
+          "total": {
+            "cells": 672,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mountain-top-field/"
+    },
+    {
+      "id": "pepper-patch",
+      "name_en": "Pepper Patch",
+      "name_ko": "고추밭",
+      "zone_bees": 35,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 85,
+            "share_en": "15%"
+          },
+          "red": {
+            "cells": 482,
+            "share_en": "85%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 567,
+            "share_en": "100%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 85,
+            "share_en": "15%"
+          },
+          "red": {
+            "cells": 482,
+            "share_en": "85%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 567,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/pepper-patch/"
+    },
+    {
+      "id": "coconut-field",
+      "name_en": "Coconut Field",
+      "name_ko": "코코넛밭",
+      "zone_bees": 35,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 552,
+            "share_en": "87.63%"
+          },
+          "red": {
+            "cells": 52,
+            "share_en": "8.25%"
+          },
+          "blue": {
+            "cells": 26,
+            "share_en": "4.12%"
+          },
+          "total": {
+            "cells": 630,
+            "share_en": "100%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 552,
+            "share_en": "87.63%"
+          },
+          "red": {
+            "cells": 52,
+            "share_en": "8.25%"
+          },
+          "blue": {
+            "cells": 26,
+            "share_en": "4.12%"
+          },
+          "total": {
+            "cells": 630,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/coconut-field/"
+    },
+    {
+      "id": "ant-field",
+      "name_en": "Ant Field",
+      "name_ko": "개미밭",
+      "zone_bees": 20,
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 77,
+            "share_en": "20%"
+          },
+          "red": {
+            "cells": 154,
+            "share_en": "40%"
+          },
+          "blue": {
+            "cells": 154,
+            "share_en": "40%"
+          },
+          "total": {
+            "cells": 384,
+            "share_en": "100%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 0,
+            "share_en": "0%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 77,
+            "share_en": "20%"
+          },
+          "red": {
+            "cells": 154,
+            "share_en": "40%"
+          },
+          "blue": {
+            "cells": 154,
+            "share_en": "40%"
+          },
+          "total": {
+            "cells": 384,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ant-field/"
+    },
+    {
+      "id": "mixed-brick-field",
+      "name_en": "Mixed Brick Field",
+      "name_ko": "혼합벽돌밭",
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 30,
+            "share_en": "8.33%"
+          },
+          "red": {
+            "cells": 30,
+            "share_en": "8.33%"
+          },
+          "blue": {
+            "cells": 30,
+            "share_en": "8.33%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 60,
+            "share_en": "16.67%"
+          },
+          "red": {
+            "cells": 60,
+            "share_en": "16.67%"
+          },
+          "blue": {
+            "cells": 60,
+            "share_en": "16.67%"
+          },
+          "total": {
+            "cells": 181,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 30,
+            "share_en": "8.33%"
+          },
+          "red": {
+            "cells": 30,
+            "share_en": "8.33%"
+          },
+          "blue": {
+            "cells": 30,
+            "share_en": "8.33%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 120,
+            "share_en": "33.33%"
+          },
+          "red": {
+            "cells": 120,
+            "share_en": "33.33%"
+          },
+          "blue": {
+            "cells": 120,
+            "share_en": "33.33%"
+          },
+          "total": {
+            "cells": 361,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mixed-brick-field/"
+    },
+    {
+      "id": "blue-brick-field",
+      "name_en": "Blue Brick Field",
+      "name_ko": "파란벽돌밭",
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 14,
+            "share_en": "3.75%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 77,
+            "share_en": "21.25%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 27,
+            "share_en": "7.5%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 153,
+            "share_en": "42.5%"
+          },
+          "total": {
+            "cells": 181,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 14,
+            "share_en": "3.75%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 77,
+            "share_en": "21.25%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 54,
+            "share_en": "15%"
+          },
+          "red": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "blue": {
+            "cells": 307,
+            "share_en": "85%"
+          },
+          "total": {
+            "cells": 361,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/blue-brick-field/"
+    },
+    {
+      "id": "red-brick-field",
+      "name_en": "Red Brick Field",
+      "name_ko": "빨간벽돌밭",
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 14,
+            "share_en": "3.75%"
+          },
+          "red": {
+            "cells": 77,
+            "share_en": "21.25%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 27,
+            "share_en": "7.5%"
+          },
+          "red": {
+            "cells": 153,
+            "share_en": "42.5%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 181,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 14,
+            "share_en": "3.75%"
+          },
+          "red": {
+            "cells": 77,
+            "share_en": "21.25%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 54,
+            "share_en": "15%"
+          },
+          "red": {
+            "cells": 307,
+            "share_en": "85%"
+          },
+          "blue": {
+            "cells": 0,
+            "share_en": "0%"
+          },
+          "total": {
+            "cells": 361,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/red-brick-field/"
+    },
+    {
+      "id": "white-brick-field",
+      "name_en": "White Brick Field",
+      "name_ko": "흰벽돌밭",
+      "flower_composition": [
+        {
+          "tier_en": "Single",
+          "white": {
+            "cells": 81,
+            "share_en": "22.5%"
+          },
+          "red": {
+            "cells": 5,
+            "share_en": "1.25%"
+          },
+          "blue": {
+            "cells": 5,
+            "share_en": "1.25%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Double",
+          "white": {
+            "cells": 162,
+            "share_en": "45%"
+          },
+          "red": {
+            "cells": 9,
+            "share_en": "2.5%"
+          },
+          "blue": {
+            "cells": 9,
+            "share_en": "2.5%"
+          },
+          "total": {
+            "cells": 181,
+            "share_en": "50%"
+          }
+        },
+        {
+          "tier_en": "Triple",
+          "white": {
+            "cells": 81,
+            "share_en": "22.5%"
+          },
+          "red": {
+            "cells": 5,
+            "share_en": "1.25%"
+          },
+          "blue": {
+            "cells": 5,
+            "share_en": "1.25%"
+          },
+          "total": {
+            "cells": 90,
+            "share_en": "25%"
+          }
+        },
+        {
+          "tier_en": "Total",
+          "white": {
+            "cells": 325,
+            "share_en": "90%"
+          },
+          "red": {
+            "cells": 18,
+            "share_en": "5%"
+          },
+          "blue": {
+            "cells": 18,
+            "share_en": "5%"
+          },
+          "total": {
+            "cells": 361,
+            "share_en": "100%"
+          }
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/white-brick-field/"
+    }
+  ],
+  "mobs": [
+    {
+      "name_en": "Ladybug",
+      "category_en": "Regular Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ladybug/",
+      "level_en": "1-3",
+      "locations_en": [
+        "Mushroom Field",
+        "Clover Field",
+        "Strawberry Field"
+      ],
+      "respawn_en": "5 minutes"
+    },
+    {
+      "name_en": "Rhino Beetle",
+      "category_en": "Regular Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rhino-beetle/",
+      "level_en": "1-3, 5",
+      "locations_en": [
+        "Blue Flower Field",
+        "Clover Field",
+        "Bamboo Field",
+        "Pineapple Patch"
+      ],
+      "respawn_en": "5 minutes"
+    },
+    {
+      "name_en": "Spider",
+      "category_en": "Regular Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/spider/",
+      "level_en": "4",
+      "locations_en": [
+        "Spider Field"
+      ],
+      "respawn_en": "30 minutes"
+    },
+    {
+      "name_en": "Mantis",
+      "category_en": "Regular Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mantis/",
+      "level_en": "4-6",
+      "locations_en": [
+        "Pineapple Patch",
+        "Pine Tree Forest"
+      ],
+      "respawn_en": "20 minutes"
+    },
+    {
+      "name_en": "Scorpion",
+      "category_en": "Regular Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/scorpion/",
+      "level_en": "5-6",
+      "locations_en": [
+        "Rose Field"
+      ],
+      "respawn_en": "20 minutes"
+    },
+    {
+      "name_en": "Werewolf",
+      "category_en": "Regular Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/werewolf/",
+      "level_en": "7",
+      "locations_en": [
+        "Cactus Field",
+        "Pumpkin Patch",
+        "Pine Tree Forest"
+      ],
+      "respawn_en": "1 hour"
+    },
+    {
+      "name_en": "Stump Snail",
+      "category_en": "Mini-Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stump-snail/",
+      "level_en": "6",
+      "locations_en": [
+        "Stump Field"
+      ],
+      "respawn_en": "4 days"
+    },
+    {
+      "name_en": "Rogue Vicious Bee",
+      "category_en": "Mini-Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rogue-vicious-bee/",
+      "level_en": "1-12",
+      "locations_en": [
+        "Clover Field",
+        "Spider Field",
+        "Cactus Field",
+        "Rose Field",
+        "Mountain Top Field",
+        "Pepper Patch"
+      ],
+      "respawn_en": "Every 10–30 minutes. Has a higher chance of spawning during Night. Guaranteed to be spawned if a Night Bell is used."
+    },
+    {
+      "name_en": "Wild Windy Bee",
+      "category_en": "Mini-Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/wild-windy-bee/",
+      "level_en": "1-20+",
+      "locations_en": [
+        "All fields in the main area except Stump Field (although Onett can summon one here) and Ant Field."
+      ],
+      "respawn_en": "Can spawn naturally every two in-game Day/Night Cycles or from an offering to the Wind Shrine."
+    },
+    {
+      "name_en": "Commando Chick",
+      "category_en": "Mini-Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/chicks/#Commando_Chick",
+      "level_en": "3-25+",
+      "locations_en": [
+        "Commando Chick's Hideout"
+      ],
+      "respawn_en": "30 minutes"
+    },
+    {
+      "name_en": "Snowbear",
+      "category_en": "Mini-Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/snowbear/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Spider Field"
+      ],
+      "respawn_en": "Spawns when summoned. Has a one-hour and thirty minute cooldown."
+    },
+    {
+      "name_en": "King Beetle",
+      "category_en": "Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/king-beetle/",
+      "level_en": "7",
+      "locations_en": [
+        "King Beetle's Lair"
+      ],
+      "respawn_en": "1 day"
+    },
+    {
+      "name_en": "Tunnel Bear",
+      "category_en": "Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tunnel-bear/",
+      "level_en": "9",
+      "locations_en": [
+        "White Tunnel"
+      ],
+      "respawn_en": "2 days"
+    },
+    {
+      "name_en": "Mondo Chick",
+      "category_en": "Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/chicks/#Mondo_Chick",
+      "level_en": "8",
+      "locations_en": [
+        "Mountain Top Field"
+      ],
+      "respawn_en": "Every hour"
+    },
+    {
+      "name_en": "Coconut Crab",
+      "category_en": "Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/coconut-crab/",
+      "level_en": "12",
+      "locations_en": [
+        "Coconut Field"
+      ],
+      "respawn_en": "1 day and 12 hours"
+    },
+    {
+      "name_en": "Stick Bug",
+      "category_en": "Bosses",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Sunflower Field",
+        "Clover Field",
+        "Strawberry Field",
+        "Bamboo Field",
+        "Pineapple Patch",
+        "Cactus Field",
+        "Pumpkin Patch",
+        "Mountain Top Field"
+      ],
+      "respawn_en": "Spawns when Stick Bug Challenge is started"
+    },
+    {
+      "name_en": "Aphids",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/aphid/",
+      "level_en": "1-20",
+      "locations_en": [
+        "All fields in the main area that can spawn leaves."
+      ]
+    },
+    {
+      "name_en": "Army Ant",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/army-ant/",
+      "level_en": "1–16",
+      "locations_en": [
+        "In the Ant Field while an Ant Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Bean Bug",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bean-bug/",
+      "level_en": "N/A",
+      "locations_en": [
+        "Randomly appears in all fields in the main area except Ant Field."
+      ]
+    },
+    {
+      "name_en": "Cave Monster",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cave-monster/",
+      "level_en": "11",
+      "locations_en": [
+        "Werewolf's Cave"
+      ]
+    },
+    {
+      "name_en": "Cogmower",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cogmower/",
+      "level_en": "6-22",
+      "locations_en": [
+        "Any field in the main area except the Ant Field while the Robo Bear Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Cogturret",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cogturret/",
+      "level_en": "11–22",
+      "locations_en": [
+        "Any field in the main area except the Ant Field while the Robo Bear Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Festive Nymph",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/festive-nymph/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Sunflower Field",
+        "Clover Field",
+        "Strawberry Field",
+        "Bamboo Field",
+        "Pineapple Patch",
+        "Cactus Field",
+        "Pumpkin Patch",
+        "Mountain Top Field"
+      ]
+    },
+    {
+      "name_en": "Fire Ant",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fire-ant/",
+      "level_en": "1-16",
+      "locations_en": [
+        "In the Ant Field while an Ant Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Firefly",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fireflies/",
+      "level_en": "N/A",
+      "locations_en": [
+        "Strawberry Field",
+        "Spider Field",
+        "Bamboo Field",
+        "Pineapple Patch",
+        "Cactus Field",
+        "Rose Field"
+      ]
+    },
+    {
+      "name_en": "Flying Ant",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/flying-ant/",
+      "level_en": "1-16",
+      "locations_en": [
+        "In the Ant Field during an while an Ant Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Frog",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/frog/",
+      "level_en": "N/A",
+      "locations_en": [
+        "All fields.",
+        "Can be spawned outside fields.",
+        "Spawned by Tadpole Bee or by using a Box-O-Frogs."
+      ]
+    },
+    {
+      "name_en": "Giant Ant",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/giant-ant/",
+      "level_en": "1-16",
+      "locations_en": [
+        "In the Ant Field while an Ant Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Golden Cogmower",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/golden-cogmower/",
+      "level_en": "6-22",
+      "locations_en": [
+        "Clover Field, Pineapple Patch, Pumpkin Patch or Mountain Top Field while the Robo Bear Challenge is active. (Has a chance to spawn on Rounds, once on 3, 4, 6; another on 12, 13, 14, 16; and lastly one on 21, 22, 23 or 24)"
+      ]
+    },
+    {
+      "name_en": "Mechsquito",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mechsquito/",
+      "level_en": "1-24",
+      "locations_en": [
+        "Anywhere (including outside of fields) in the main area while the Robo Bear Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Mega Mechsquito",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mega-mechsquito/",
+      "level_en": "13-23",
+      "locations_en": [
+        "Anywhere (including outside of fields) in the main area while the Robo Bear Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Puffshroom",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/puffshroom/",
+      "level_en": "1-30",
+      "locations_en": [
+        "All fields in the main area except the Ant Field."
+      ]
+    },
+    {
+      "name_en": "Party Cogmower",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-cogmower/",
+      "level_en": "1-28",
+      "locations_en": [
+        "All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett."
+      ]
+    },
+    {
+      "name_en": "Party Cogturret",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-cogturret/",
+      "level_en": "5-27",
+      "locations_en": [
+        "All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett (Exclusive in Rank 5+)."
+      ]
+    },
+    {
+      "name_en": "Party Mechsquito",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-mechsquito/",
+      "level_en": "1-28",
+      "locations_en": [
+        "All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett."
+      ]
+    },
+    {
+      "name_en": "Party Mega Mechsquito",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-mega-mechsquito/",
+      "level_en": "11-27",
+      "locations_en": [
+        "All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett (Exclusive in Rank 15+)."
+      ]
+    },
+    {
+      "name_en": "Regular Ant",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ant/",
+      "level_en": "1-16",
+      "locations_en": [
+        "In the Ant Field while an Ant Challenge is active."
+      ]
+    },
+    {
+      "name_en": "Stick Nymph",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-nymph/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Sunflower Field",
+        "Clover Field",
+        "Strawberry Field",
+        "Bamboo Field",
+        "Pineapple Patch",
+        "Cactus Field",
+        "Pumpkin Patch",
+        "Mountain Top Field"
+      ]
+    },
+    {
+      "name_en": "Zombie",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/zombie/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Retro Swarm Challenge"
+      ]
+    },
+    {
+      "name_en": "Slime",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/slime/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Retro Swarm Challenge"
+      ]
+    },
+    {
+      "name_en": "Brick Bloom",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/brick-bloom/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Any field in the Retro Swarm Challenge"
+      ]
+    },
+    {
+      "name_en": "Bloom",
+      "category_en": "Miscellaneous Mobs",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bloom/",
+      "level_en": "1-25+",
+      "locations_en": [
+        "Any field in the main area and Hub Field"
+      ]
+    }
+  ],
+  "bosses": [
+    {
+      "id": "king-beetle",
+      "name_en": "King Beetle",
+      "stats": {
+        "Health": "2,500",
+        "Damage": "40",
+        "Battle Points": "150",
+        "Bond": "500",
+        "Honey": "5,000 Honey",
+        "Level": "7"
+      },
+      "drops": [
+        {
+          "condition_en": "First Defeat",
+          "items": [
+            {
+              "quantity": 150,
+              "item_en": "Battle Points"
+            },
+            {
+              "quantity": 500,
+              "item_en": "Bond"
+            },
+            {
+              "quantity": 1000000,
+              "item_en": "Honey",
+              "condition_en": "multiplied by Honey From Tokens if no Amulet is rewarded"
+            },
+            {
+              "quantity": 100,
+              "item_en": "Treats"
+            },
+            {
+              "display_en": "1-5 Royal Jellies"
+            },
+            {
+              "quantity": 5,
+              "item_en": "Tickets"
+            }
+          ]
+        },
+        {
+          "condition_en": "Guaranteed (Subsequent)",
+          "items": [
+            {
+              "quantity": 150,
+              "item_en": "Battle Points"
+            },
+            {
+              "quantity": 500,
+              "item_en": "Bond"
+            },
+            {
+              "quantity": 1000000,
+              "item_en": "Honey",
+              "condition_en": "multiplied by Honey From Tokens/2, if no Amulet"
+            },
+            {
+              "quantity": 5,
+              "item_en": "Gumdrops"
+            },
+            {
+              "quantity": 3,
+              "item_en": "Royal Jellies"
+            },
+            {
+              "quantity": 5,
+              "item_en": "Tickets"
+            },
+            {
+              "display_en": "Moon Charms (Increments of 5, 10, 15, 20, 25, 50, or 100)"
+            }
+          ]
+        },
+        {
+          "condition_en": "Possible drops",
+          "items": [
+            {
+              "display_en": "King Beetle Amulet (1/7 chance)"
+            },
+            {
+              "display_en": "5-25 Tickets"
+            },
+            {
+              "display_en": "1-25 Royal Jelly"
+            },
+            {
+              "display_en": "Ant Pass"
+            },
+            {
+              "display_en": "Robo Pass"
+            },
+            {
+              "display_en": "5-250 Gumdrops"
+            },
+            {
+              "display_en": "5-250 Treats"
+            },
+            {
+              "display_en": "Sunflower Seeds (Increments of 25 or 100)"
+            },
+            {
+              "display_en": "Strawberries (Increments of 25 or 100)"
+            },
+            {
+              "display_en": "Blueberries (Increments of 25 or 100)"
+            },
+            {
+              "display_en": "Pineapples (Increments of 25 or 100)"
+            },
+            {
+              "display_en": "Neonberries (Increments of 1, 5, or 10)"
+            },
+            {
+              "display_en": "Red Extracts (Increments of 1, 3, 5 or 10)"
+            },
+            {
+              "display_en": "Blue Extracts (Increments of 1, 3, 5 or 10)"
+            },
+            {
+              "display_en": "Glues (Common)"
+            },
+            {
+              "display_en": "1-10 Magic Bean (Common)"
+            },
+            {
+              "display_en": "Oils (Common)"
+            },
+            {
+              "display_en": "Glitter (Common)"
+            },
+            {
+              "display_en": "Enzymes (Common, increments of 1 or 5)"
+            },
+            {
+              "display_en": "Smooth Dice (Rare)"
+            },
+            {
+              "display_en": "Star Jelly (Rare)"
+            },
+            {
+              "display_en": "Purple Potions (Rare, Increments of 1 or 3)"
+            },
+            {
+              "display_en": "Night Bell (Extremely Rare)"
+            },
+            {
+              "display_en": "Silver Egg (Rare)"
+            },
+            {
+              "display_en": "Gold Egg (Very Rare)"
+            },
+            {
+              "display_en": "Basic Blue Hive Skin (Very Rare)"
+            },
+            {
+              "display_en": "Basic Red Hive Skin (Very Rare)"
+            },
+            {
+              "display_en": "Diamond Egg (Extremely Rare)"
+            },
+            {
+              "display_en": "Star Egg (Unfathomably Rare)"
+            },
+            {
+              "display_en": "Peppermint Antennas (Beesmas only)"
+            },
+            {
+              "display_en": "Gingerbread Bear (Beesmas only)"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/king-beetle/"
+    },
+    {
+      "id": "tunnel-bear",
+      "name_en": "Tunnel Bear",
+      "stats": {
+        "Health": "10,000",
+        "Damage": "1,000",
+        "Battle Points": "200",
+        "Bond": "1,000 per bee",
+        "Honey": "5,000,000",
+        "Level": "9"
+      },
+      "drops": [
+        {
+          "condition_en": "Guaranteed (first defeat)",
+          "items": [
+            {
+              "quantity": 200,
+              "item_en": "Battle Points"
+            },
+            {
+              "quantity": 1000,
+              "item_en": "Bond"
+            },
+            {
+              "quantity": 5000000,
+              "item_en": "Honey"
+            },
+            {
+              "display_en": "Gifted Silver Egg or Gifted Gold Egg or Gifted Diamond Egg or Star Egg"
+            }
+          ]
+        },
+        {
+          "condition_en": "Guaranteed (subsequent defeats)",
+          "items": [
+            {
+              "quantity": 200,
+              "item_en": "Battle Points"
+            },
+            {
+              "quantity": 1000,
+              "item_en": "Bond"
+            },
+            {
+              "quantity": 5000000,
+              "item_en": "Honey"
+            },
+            {
+              "quantity": 5,
+              "item_en": "Royal Jellies"
+            },
+            {
+              "quantity": 10,
+              "item_en": "Tickets"
+            },
+            {
+              "quantity": 20,
+              "item_en": "Moon Charms"
+            },
+            {
+              "display_en": "Gingerbread Bears (Beesmas only)"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tunnel-bear/"
+    },
+    {
+      "id": "coconut-crab",
+      "name_en": "Coconut Crab",
+      "stats": {
+        "Health": "250,000 (250 thousand)",
+        "Damage": "40 (Claw), 150 (Coconut), 180 (Contact)",
+        "Battle Points": "400",
+        "Bond": "2,500",
+        "Honey": "0",
+        "Level": "12"
+      },
+      "drops": [
+        {
+          "condition_en": "Guaranteed Drops List",
+          "items": [
+            {
+              "display_en": "Coconuts"
+            },
+            {
+              "display_en": "Micro-Converters"
+            },
+            {
+              "display_en": "Tropical Drinks"
+            },
+            {
+              "display_en": "Bitterberries"
+            },
+            {
+              "display_en": "Star Jellies"
+            },
+            {
+              "display_en": "Gingerbread Bears (Exclusive to Beesmas only)"
+            }
+          ]
+        },
+        {
+          "condition_en": "Possible Drops List",
+          "items": [
+            {
+              "display_en": "Glitter"
+            },
+            {
+              "display_en": "Oils"
+            },
+            {
+              "display_en": "Magic Beans"
+            },
+            {
+              "display_en": "Glues"
+            },
+            {
+              "display_en": "Robo Pass (Uncommon)"
+            },
+            {
+              "display_en": "Neonberry (Somewhat Rare)"
+            },
+            {
+              "display_en": "Silver Egg (Very Rare)"
+            },
+            {
+              "display_en": "Diamond Egg (Very Rare)"
+            },
+            {
+              "display_en": "Night Bell (Very Rare)"
+            },
+            {
+              "display_en": "Atomic Treat (Very Rare)"
+            },
+            {
+              "display_en": "Super Smoothie (Extremely Rare)"
+            },
+            {
+              "display_en": "Gifted Gold Egg (Extremely Rare)"
+            },
+            {
+              "display_en": "Gifted Diamond Egg (Extremely Rare)"
+            },
+            {
+              "display_en": "Mythic Egg (Extremely Rare)"
+            },
+            {
+              "display_en": "Basic White Hive Skin (Extremely Rare)"
+            },
+            {
+              "display_en": "Star Treat (Exceptionally Rare)"
+            },
+            {
+              "display_en": "Cyan Hilted Sword Sticker (Unbelievably Rare)"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/coconut-crab/"
+    },
+    {
+      "id": "stump-snail",
+      "name_en": "Stump Snail",
+      "stats": {
+        "Health": "30,000,000 (30 million)",
+        "Damage": "30",
+        "Battle Points": "500",
+        "Bond": "2000",
+        "Honey": "30,000,000",
+        "Level": "6"
+      },
+      "drops": [
+        {
+          "condition_en": "Guaranteed",
+          "items": [
+            {
+              "display_en": "Shell Amulet (at least bronze)"
+            },
+            {
+              "quantity": 30000000,
+              "item_en": "Honey"
+            },
+            {
+              "display_en": "1-100 Glues"
+            },
+            {
+              "display_en": "1-10 Star Jellies"
+            },
+            {
+              "display_en": "5-25 Gingerbread Bears (Beesmas only)"
+            }
+          ]
+        },
+        {
+          "condition_en": "Possible",
+          "items": [
+            {
+              "display_en": "50-250 Tickets"
+            },
+            {
+              "display_en": "1-10 Glitter"
+            },
+            {
+              "display_en": "1-5 Oils"
+            },
+            {
+              "display_en": "1-10 Enzymes"
+            },
+            {
+              "display_en": "10-1,000 Royal Jellies"
+            },
+            {
+              "display_en": "25-10,000 Treats"
+            },
+            {
+              "display_en": "10-500 Sunflower Seeds"
+            },
+            {
+              "display_en": "10-500 Pineapples"
+            },
+            {
+              "display_en": "100-2,500 Gumdrops"
+            },
+            {
+              "display_en": "1-25 Magic Beans"
+            },
+            {
+              "display_en": "1-100 Neonberries"
+            },
+            {
+              "display_en": "Gold Egg (Rare)"
+            },
+            {
+              "display_en": "Diamond Egg (Rare)"
+            },
+            {
+              "display_en": "Gifted Silver Egg (Very Rare)"
+            },
+            {
+              "display_en": "Gifted Gold Egg (Very Rare)"
+            },
+            {
+              "display_en": "Gifted Diamond Egg (Very Rare)"
+            },
+            {
+              "display_en": "Star Egg (Nearly Impossible)"
+            },
+            {
+              "display_en": "Mythic Egg (Extremely Rare)"
+            },
+            {
+              "display_en": "Right Facing Stump Snail Sticker (Rare)"
+            },
+            {
+              "display_en": "Basic Green Hive Skin (Extremely Rare)"
+            },
+            {
+              "display_en": "Left Gold Swirl Fleuron Sticker (Unfathomably Rare)"
+            },
+            {
+              "display_en": "Right Gold Swirl Fleuron Sticker (Unfathomably Rare)"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stump-snail/"
+    },
+    {
+      "id": "commando-chick",
+      "name_en": "Commando Chick",
+      "stats": {
+        "Health": "150-10,000,000 (Depending on the number of captures)",
+        "Damage": "20 (from colliding with the player), 50 (from grenade)",
+        "Battle Points": "0",
+        "Bond": "5",
+        "Honey": "2,400-18B (Depending on the level of it)",
+        "Level": "3-25 (Dependent on the number of captures)"
+      },
+      "progression": [
+        {
+          "heading_en": "Levels",
+          "columns_en": [
+            "Level",
+            "Kills",
+            "Health"
+          ],
+          "rows": [
+            [
+              "3",
+              "0",
+              "150"
+            ],
+            [
+              "4",
+              "2",
+              "2,000"
+            ],
+            [
+              "5",
+              "3",
+              "10,000"
+            ],
+            [
+              "6",
+              "6",
+              "15,000"
+            ],
+            [
+              "7",
+              "9",
+              "25,000"
+            ],
+            [
+              "8",
+              "13",
+              "50,000"
+            ],
+            [
+              "9",
+              "18",
+              "100,000"
+            ],
+            [
+              "10",
+              "23",
+              "150,000"
+            ],
+            [
+              "11",
+              "29",
+              "200,000"
+            ],
+            [
+              "12",
+              "36",
+              "300,000"
+            ],
+            [
+              "13",
+              "44",
+              "400,000"
+            ],
+            [
+              "14",
+              "53",
+              "500,000"
+            ],
+            [
+              "15",
+              "62",
+              "750,000"
+            ],
+            [
+              "16",
+              "72",
+              "1,000,000"
+            ],
+            [
+              "17",
+              "83",
+              "2,500,000"
+            ],
+            [
+              "18",
+              "94",
+              "5,000,000"
+            ],
+            [
+              "19",
+              "106",
+              "7,500,000"
+            ],
+            [
+              "20",
+              "119",
+              "10,000,000"
+            ],
+            [
+              "21",
+              "133",
+              "10,000,000"
+            ],
+            [
+              "22",
+              "148",
+              "10,000,000"
+            ],
+            [
+              "23",
+              "163",
+              "10,000,000"
+            ],
+            [
+              "24",
+              "179",
+              "10,000,000"
+            ],
+            [
+              "25",
+              "196",
+              "10,000,000"
+            ]
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/commando-chick/",
+      "milestones": [
+        {
+          "captures": 5,
+          "rewards": [
+            {
+              "quantity": 1,
+              "item_en": "Glue"
+            }
+          ]
+        },
+        {
+          "captures": 10,
+          "rewards": [
+            {
+              "quantity": 1,
+              "item_en": "Gold Egg"
+            }
+          ]
+        },
+        {
+          "captures": 15,
+          "rewards": [
+            {
+              "quantity": 1,
+              "item_en": "Star Jelly"
+            }
+          ]
+        },
+        {
+          "captures": 20,
+          "rewards": [
+            {
+              "quantity": 3,
+              "item_en": "Blue Extracts"
+            }
+          ]
+        },
+        {
+          "captures": 25,
+          "rewards": [
+            {
+              "quantity": 100,
+              "item_en": "Tickets"
+            }
+          ]
+        },
+        {
+          "captures": 30,
+          "rewards": [
+            {
+              "quantity": 10,
+              "item_en": "Stingers"
+            }
+          ]
+        },
+        {
+          "captures": 40,
+          "rewards": [
+            {
+              "quantity": 10,
+              "item_en": "Ant Passes"
+            },
+            {
+              "quantity": 10,
+              "item_en": "Stingers"
+            }
+          ]
+        },
+        {
+          "captures": 50,
+          "rewards": [
+            {
+              "quantity": 1,
+              "item_en": "Mythic Egg"
+            }
+          ]
+        },
+        {
+          "captures": 100,
+          "rewards": [
+            {
+              "quantity": 1,
+              "item_en": "Star Treat"
+            }
+          ]
+        },
+        {
+          "captures": 200,
+          "rewards": [
+            {
+              "quantity": 1,
+              "item_en": "Commander Bee Egg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rogue-vicious-bee",
+      "name_en": "Rogue Vicious Bee",
+      "stats": {
+        "Health": "Increases by level and if Gifted",
+        "Damage": "40 (Normal), 50 (Gifted)",
+        "Battle Points": "None",
+        "Bond": "Varies (50-350)",
+        "Honey": "Varies by the level and the damage output by the player",
+        "Level": "1-12"
+      },
+      "progression": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health",
+            "Health (Gifted)"
+          ],
+          "rows": [
+            [
+              "1",
+              "1,000",
+              "2,000"
+            ],
+            [
+              "2",
+              "3,000",
+              "6,000"
+            ],
+            [
+              "3",
+              "6,000",
+              "12,000"
+            ],
+            [
+              "4",
+              "10,000",
+              "20,000"
+            ],
+            [
+              "5",
+              "15,000",
+              "30,000"
+            ],
+            [
+              "6",
+              "21,000",
+              "42,000"
+            ],
+            [
+              "7",
+              "27,000",
+              "54,000"
+            ],
+            [
+              "8",
+              "34,000",
+              "68,000"
+            ],
+            [
+              "9",
+              "41,000",
+              "82,000"
+            ],
+            [
+              "10",
+              "50,000",
+              "100,000"
+            ],
+            [
+              "11",
+              "58,000",
+              "116,000"
+            ],
+            [
+              "12",
+              "68,000",
+              "136,000"
+            ]
+          ]
+        },
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Fields",
+            "Levels"
+          ],
+          "rows": [
+            [
+              "Clover Field",
+              "1–3"
+            ],
+            [
+              "Spider Field",
+              "2–4"
+            ],
+            [
+              "Cactus Field",
+              "4-7"
+            ],
+            [
+              "Rose Field",
+              "5-7"
+            ],
+            [
+              "Mountain Top Field",
+              "6–8"
+            ],
+            [
+              "Pepper Patch",
+              "9-12"
+            ]
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rogue-vicious-bee/"
+    },
+    {
+      "id": "wild-windy-bee",
+      "name_en": "Wild Windy Bee",
+      "stats": {
+        "Health": "500 base; Increases by level",
+        "Damage": "40 (contact) Minimum 1/0.5s; Increases on every defeat and the proximity between the player and the tornado.",
+        "Battle Points": "None",
+        "Level": "1-No limit"
+      },
+      "progression": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "500"
+            ],
+            [
+              "2",
+              "1,250"
+            ],
+            [
+              "3",
+              "2,500"
+            ],
+            [
+              "4",
+              "4,250"
+            ],
+            [
+              "5",
+              "6,500"
+            ],
+            [
+              "6",
+              "9,250"
+            ],
+            [
+              "7",
+              "12,500"
+            ],
+            [
+              "8",
+              "16,250"
+            ],
+            [
+              "9",
+              "20,500"
+            ],
+            [
+              "10",
+              "25,250"
+            ],
+            [
+              "11",
+              "30,500"
+            ],
+            [
+              "12",
+              "36,250"
+            ],
+            [
+              "13",
+              "42,500"
+            ],
+            [
+              "14",
+              "49,250"
+            ],
+            [
+              "15",
+              "56,500"
+            ],
+            [
+              "16",
+              "64,250"
+            ],
+            [
+              "17",
+              "72,500"
+            ],
+            [
+              "18",
+              "81,250"
+            ],
+            [
+              "19",
+              "90,500"
+            ],
+            [
+              "20",
+              "100,250"
+            ],
+            [
+              "21",
+              "115,500"
+            ],
+            [
+              "22",
+              "129,250"
+            ],
+            [
+              "23",
+              "140,500"
+            ],
+            [
+              "24",
+              "152,250"
+            ],
+            [
+              "25",
+              "164,500"
+            ]
+          ]
+        },
+        {
+          "heading_en": "Path",
+          "columns_en": [
+            "Current Field",
+            "Possible Fields to go"
+          ],
+          "rows": [
+            [
+              "Sunflower Field",
+              "Mushroom Field Dandelion Field Coconut Field Rose Field"
+            ],
+            [
+              "Dandelion Field",
+              "Clover Field Rose Field Sunflower Field Blue Flower Field Mushroom Field"
+            ],
+            [
+              "Mushroom Field",
+              "Sunflower Field Strawberry Field Coconut Field Spider Field Dandelion Field"
+            ],
+            [
+              "Blue Flower Field",
+              "Bamboo Field Spider Field Coconut Field Clover Field"
+            ],
+            [
+              "Clover Field",
+              "Dandelion Field Mushroom Field Blue Flower Field Bamboo Field"
+            ],
+            [
+              "Spider Field",
+              "Dandelion Field Strawberry Field Bamboo Field Coconut Field"
+            ],
+            [
+              "Strawberry Field",
+              "Sunflower Field Spider Field Cactus Field Rose Field Coconut Field"
+            ],
+            [
+              "Bamboo Field",
+              "Spider Field Pineapple Patch Blue Flower Field Clover Field"
+            ],
+            [
+              "Pineapple Patch",
+              "Mountain Top Field Clover Field"
+            ],
+            [
+              "Cactus Field",
+              "Pumpkin Patch Pine Tree Forest Mountain Top Field Coconut Field"
+            ],
+            [
+              "Pumpkin Patch",
+              "Cactus Field Pine Tree Forest Mountain Top Field"
+            ],
+            [
+              "Pine Tree Forest",
+              "Cactus Field Pumpkin Patch Mountain Top Field Rose Field"
+            ],
+            [
+              "Rose Field",
+              "Sunflower Field Dandelion Field Strawberry Field Coconut Field"
+            ],
+            [
+              "Mountain Top Field",
+              "Pineapple Patch Coconut Field Pepper Patch Clover Field Rose Field"
+            ],
+            [
+              "Coconut Field",
+              "Dandelion Field Sunflower Field Clover Field Pepper Patch Rose Field"
+            ],
+            [
+              "Pepper Patch",
+              "Sunflower Field Rose Field Coconut Field Dandelion Field"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "condition_en": "Drops",
+          "items": [
+            {
+              "display_en": "Honey"
+            },
+            {
+              "display_en": "Cloud Vials"
+            },
+            {
+              "display_en": "Royal Jellies"
+            },
+            {
+              "display_en": "Sunflower Seeds (Limited per day)"
+            },
+            {
+              "display_en": "Tickets (Up to 20 per day)"
+            },
+            {
+              "display_en": "Snowflakes (Limited per day; During Beesmas Only)"
+            },
+            {
+              "display_en": "Field Dice (Common)"
+            },
+            {
+              "display_en": "Oil (Common)"
+            },
+            {
+              "display_en": "Magic Bean (Common)"
+            },
+            {
+              "display_en": "Glitter (Uncommon)"
+            },
+            {
+              "display_en": "Star Jelly (Uncommon)"
+            },
+            {
+              "display_en": "Tropical Drink (Very Rare; higher chance in Coconut Field)"
+            },
+            {
+              "display_en": "Night Bell (Extremely Rare)"
+            },
+            {
+              "display_en": "Simple Cloud Sticker (Uncommon)"
+            },
+            {
+              "display_en": "Blowing Leaf Sticker (Rare)"
+            },
+            {
+              "display_en": "Grey Raining Cloud Sticker (Very Rare)"
+            },
+            {
+              "display_en": "Tornado Sticker (Extremely Rare)"
+            },
+            {
+              "display_en": "Stretched Head Bear Sticker (Extremely Rare)"
+            },
+            {
+              "quantity": 2,
+              "item_en": "Bee Gather Voucher",
+              "condition_en": "Nearly Impossible"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/wild-windy-bee/"
+    },
+    {
+      "id": "mondo-chick",
+      "name_en": "Mondo Chick",
+      "stats": {
+        "Health": "300,000",
+        "Damage": "75",
+        "Battle Points": "0",
+        "Bond": "0",
+        "Honey": "Varies",
+        "Level": "8"
+      },
+      "progression": [
+        {
+          "heading_en": "Respawns Every",
+          "columns_en": [
+            "Time to defeat",
+            "Amount of Mondo Chick Blessing"
+          ],
+          "rows": [
+            [
+              "<5 seconds",
+              "x10"
+            ],
+            [
+              "6 – 10 seconds",
+              "x9"
+            ],
+            [
+              "11 – 15 seconds",
+              "x8"
+            ],
+            [
+              "16 – 20 seconds",
+              "x7"
+            ],
+            [
+              "21 – 30 seconds",
+              "x6"
+            ],
+            [
+              "31 – 59 seconds",
+              "x5"
+            ],
+            [
+              "1:00 - 2:30",
+              "x4"
+            ],
+            [
+              "2:31 - 5:00",
+              "x3"
+            ],
+            [
+              "5:01 - 10:00",
+              "x2"
+            ],
+            [
+              "10:01 - 15:00",
+              "x1"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "condition_en": "Drops",
+          "items": [
+            {
+              "display_en": "Honey"
+            },
+            {
+              "display_en": "Treats"
+            },
+            {
+              "display_en": "Bitterberries (Amount increases the faster it is captured)"
+            },
+            {
+              "display_en": "Neonberries (Up to 2, very common)"
+            },
+            {
+              "display_en": "Field Dice (Common)"
+            },
+            {
+              "display_en": "Micro-Converters (Common)"
+            },
+            {
+              "display_en": "Magic Bean (Common)"
+            },
+            {
+              "display_en": "Star Jelly (Rare)"
+            },
+            {
+              "display_en": "Mythic Egg (Extremely rare)"
+            },
+            {
+              "display_en": "Star Treat (Unfathomably rare)"
+            },
+            {
+              "display_en": "Snowflakes (Amount increases the faster it is captured, Beesmas only)"
+            },
+            {
+              "display_en": "Snowglobe (Rare, Beesmas only)"
+            },
+            {
+              "display_en": "Small Blue Chick Sticker (Very Rare)"
+            },
+            {
+              "display_en": "Basic Pink Hive Skin (Extremely rare)"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mondo-chick/"
+    }
+  ],
+  "bloom_tables": [
+    {
+      "heading_en": "Petals per Level",
+      "columns_en": [
+        "Level Range",
+        "Petals"
+      ],
+      "rows": [
+        [
+          [
+            "1–2"
+          ],
+          [
+            "3"
+          ]
+        ],
+        [
+          [
+            "3–4"
+          ],
+          [
+            "4"
+          ]
+        ],
+        [
+          [
+            "5–7"
+          ],
+          [
+            "5"
+          ]
+        ],
+        [
+          [
+            "8–9"
+          ],
+          [
+            "6"
+          ]
+        ],
+        [
+          [
+            "10–12"
+          ],
+          [
+            "7"
+          ]
+        ],
+        [
+          [
+            "13–14"
+          ],
+          [
+            "8"
+          ]
+        ],
+        [
+          [
+            "15–17"
+          ],
+          [
+            "9"
+          ]
+        ],
+        [
+          [
+            "18–19"
+          ],
+          [
+            "10"
+          ]
+        ],
+        [
+          [
+            "20+"
+          ],
+          [
+            "11"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bloom/"
+    },
+    {
+      "heading_en": "Petals",
+      "columns_en": [
+        "Petal Type",
+        "Fields",
+        "Min Boost",
+        "Max Boost"
+      ],
+      "rows": [
+        [
+          [
+            "Red Petal"
+          ],
+          [
+            "Mushroom Field",
+            "Strawberry Field",
+            "Rose Field",
+            "Mountain Top Field",
+            "Pepper Patch",
+            "Pumpkin Patch (Partial, Very Rare)",
+            "Spider Field (Partial, Rare)",
+            "Cactus Field (Partial, Rare)",
+            "Clover Field",
+            "Hub Field"
+          ],
+          [
+            "1.25x Red Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "2x Red Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Blue Petal"
+          ],
+          [
+            "Blue Flower Field",
+            "Clover Field",
+            "Bamboo Field",
+            "Stump Field",
+            "Pine Tree Forest",
+            "Mountain Top Field",
+            "Cactus Field (Partial, Rare)",
+            "Pineapple Patch (Partial, Very Rare)",
+            "Coconut Field (Partial, Very Rare)",
+            "Hub Field"
+          ],
+          [
+            "1.25x Blue Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "2x Blue Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "White Petal"
+          ],
+          [
+            "Dandelion Field",
+            "Mushroom Field",
+            "Blue Flower Field",
+            "Clover Field",
+            "Strawberry Field",
+            "Spider Field",
+            "Bamboo Field",
+            "Sunflower Field (Partial)",
+            "Pineapple Patch (Partial)",
+            "Mountain Top Field (Partial)",
+            "Coconut Field",
+            "Hub Field"
+          ],
+          [
+            "1.25x White Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "2x White Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Scarlet Petal"
+          ],
+          [
+            "Rose Field (Partial, Uncommon)",
+            "Mountain Top Field (Partial, Uncommon)",
+            "Pepper Patch",
+            "Hub Field"
+          ],
+          [
+            "2x Flames Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "3x Flames Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Cyan Petal"
+          ],
+          [
+            "Blue Flower Field (Rare)",
+            "Bamboo Field",
+            "Stump Field",
+            "Pumpkin Patch",
+            "Cactus Field (Partial)",
+            "Mountain Top Field (Partial, Uncommon)",
+            "Coconut Field (Partial)",
+            "Pineapple Patch",
+            "Hub Field"
+          ],
+          [
+            "2x Bubble Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "3x Bubble Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Grey Petal"
+          ],
+          [
+            "Coconut Field",
+            "Pumpkin Patch (Partial)",
+            "Dandelion Field (Uncommon)",
+            "Spider Field (Uncommon)",
+            "Rose Field (Uncommon)",
+            "Stump Field (Partial, Rare)",
+            "Strawberry Field (Partial, Rare)",
+            "Bamboo Field (Partial, Very Rare)",
+            "Hub Field"
+          ],
+          [
+            "2x Mark Ability Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "3x Mark Ability Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Black Petal"
+          ],
+          [
+            "Dandelion Field (Uncommon)",
+            "Spider Field",
+            "Cactus Field",
+            "Pine Tree Forest (Rare)",
+            "Mushroom Field (Partial, Rare)",
+            "Bamboo Field (Partial, Rare)",
+            "Rose Field (Partial, Rare)",
+            "Mountain Top Field (Partial, Rare)",
+            "Hub Field"
+          ],
+          [
+            "2x Bomb Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "3x Bomb Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Yellow Petal"
+          ],
+          [
+            "Sunflower Field",
+            "Blue Flower Field",
+            "Pineapple Patch",
+            "Pumpkin Patch",
+            "Mountain Top Field (Partial, Uncommon)",
+            "Bamboo Field (Partial, Uncommon)"
+          ],
+          [
+            "2x Tool Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "3x Tool Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Green Petal"
+          ],
+          [
+            "Clover Field",
+            "Strawberry Field (Partial, Rare)",
+            "Bamboo Field (Partial, Uncommon)",
+            "Cactus Field",
+            "Pineapple Patch",
+            "Pine Tree Forest (Partial, Rare)",
+            "Pumpkin Patch",
+            "Pepper Patch (Partial, Uncommon)",
+            "Spider Field (Partial, Rare)",
+            "Hub Field"
+          ],
+          [
+            "+1% Critical Chance",
+            "+ 40% Unique Instant Conversion"
+          ],
+          [
+            "+10% Critical Chance",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Pink Petal"
+          ],
+          [
+            "Strawberry Field",
+            "Mountain Top Field (Partial, Uncommon)",
+            "Sunflower Field (Partial, Rare)",
+            "Pepper Patch (Partial)",
+            "Coconut Field (Partial)",
+            "Hub Field"
+          ],
+          [
+            "2x Bee Gather Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "3x Bee Gather Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Violet Petal"
+          ],
+          [
+            "Pineapple Patch (Partial)",
+            "Cactus Field (Partial)",
+            "Rose Field (Uncommon)",
+            "Blue Flower Field (Partial, Very Rare)",
+            "Strawberry Field (Partial, Rare)",
+            "Stump Field (Partial, Rare)",
+            "Mushroom Field (Partial, Rare)",
+            "Bamboo Field (Partial, Rare)",
+            "Coconut Field (Rare)",
+            "Clover Field (Partial)",
+            "Hub Field"
+          ],
+          [
+            "+5% Super-Crit Chance",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "+10% Super-Crit Chance",
+            "+60% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Merigold Petal"
+          ],
+          [
+            "Sunflower Field (Rare)",
+            "Clover Field (Partial, Rare)",
+            "Pineapple Patch (Partial, Very Rare)",
+            "Mountain Top Field (Partial, Rare)",
+            "Pepper Patch (Partial, Very Rare)"
+          ],
+          [
+            "+70% Unique Instant Conversion"
+          ],
+          [
+            "+90% Unique Instant Conversion"
+          ]
+        ],
+        [
+          [
+            "Periwinkle Petal"
+          ],
+          [
+            "Pepper Patch (Partial, Rare)",
+            "Hub Field",
+            "Coconut Field (Partial, Very Rare)",
+            "Stump Field (Very Rare)"
+          ],
+          [
+            "1.25x Mythic Bee Pollen",
+            "+40% Unique Instant Conversion"
+          ],
+          [
+            "1.5x Mythic Bee Pollen",
+            "+60% Unique Instant Conversion"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bloom/"
+    }
+  ],
+  "challenge_and_sprout_tables": [
+    {
+      "heading_en": "Path",
+      "columns_en": [
+        "Current Field",
+        "Possible Fields to go"
+      ],
+      "rows": [
+        [
+          [
+            "Sunflower Field"
+          ],
+          [
+            "Clover Field",
+            "Strawberry Field"
+          ]
+        ],
+        [
+          [
+            "Clover Field"
+          ],
+          [
+            "Sunflower Field",
+            "Bamboo Field"
+          ]
+        ],
+        [
+          [
+            "Strawberry Field"
+          ],
+          [
+            "Sunflower Field",
+            "Bamboo Field",
+            "Cactus Field",
+            "Pumpkin Patch"
+          ]
+        ],
+        [
+          [
+            "Bamboo Field"
+          ],
+          [
+            "Clover Field",
+            "Pineapple Patch"
+          ]
+        ],
+        [
+          [
+            "Pineapple Patch"
+          ],
+          [
+            "Bamboo Field",
+            "Mountain Top Field"
+          ]
+        ],
+        [
+          [
+            "Cactus Field"
+          ],
+          [
+            "Strawberry Field",
+            "Pumpkin Patch",
+            "Mountain Top Field"
+          ]
+        ],
+        [
+          [
+            "Pumpkin Patch"
+          ],
+          [
+            "Strawberry Field",
+            "Cactus Field",
+            "Mountain Top Field"
+          ]
+        ],
+        [
+          [
+            "Mountain Top Field"
+          ],
+          [
+            "Sunflower Field",
+            "Clover Field",
+            "Bamboo Field",
+            "Strawberry Field",
+            "Pineapple Patch",
+            "Cactus Field",
+            "Pumpkin Patch"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/"
+    },
+    {
+      "heading_en": "Points and Health per Level",
+      "columns_en": [
+        "Level",
+        "Health",
+        "Points Possible",
+        "Total Points Possible"
+      ],
+      "rows": [
+        [
+          [
+            "1"
+          ],
+          [
+            "1,250"
+          ],
+          [
+            "1,250"
+          ],
+          [
+            "1,250"
+          ]
+        ],
+        [
+          [
+            "2"
+          ],
+          [
+            "4,250"
+          ],
+          [
+            "17,000"
+          ],
+          [
+            "18,250"
+          ]
+        ],
+        [
+          [
+            "3"
+          ],
+          [
+            "11,750"
+          ],
+          [
+            "105,750"
+          ],
+          [
+            "124,000"
+          ]
+        ],
+        [
+          [
+            "4"
+          ],
+          [
+            "24,500"
+          ],
+          [
+            "392,000"
+          ],
+          [
+            "516,000"
+          ]
+        ],
+        [
+          [
+            "5"
+          ],
+          [
+            "41,750"
+          ],
+          [
+            "1,043,750"
+          ],
+          [
+            "1,559,750"
+          ]
+        ],
+        [
+          [
+            "6"
+          ],
+          [
+            "66,500"
+          ],
+          [
+            "2,394,000"
+          ],
+          [
+            "3,953,750"
+          ]
+        ],
+        [
+          [
+            "7"
+          ],
+          [
+            "97,250"
+          ],
+          [
+            "4,765,250"
+          ],
+          [
+            "8,719,000"
+          ]
+        ],
+        [
+          [
+            "8"
+          ],
+          [
+            "136,250"
+          ],
+          [
+            "8,720,000"
+          ],
+          [
+            "17,439,000"
+          ]
+        ],
+        [
+          [
+            "9"
+          ],
+          [
+            "182,750"
+          ],
+          [
+            "14,802,750"
+          ],
+          [
+            "32,241,750"
+          ]
+        ],
+        [
+          [
+            "10"
+          ],
+          [
+            "237,500"
+          ],
+          [
+            "23,750,000"
+          ],
+          [
+            "55,991,750"
+          ]
+        ],
+        [
+          [
+            "11"
+          ],
+          [
+            "301,250"
+          ],
+          [
+            "36,451,250"
+          ],
+          [
+            "92,443,000"
+          ]
+        ],
+        [
+          [
+            "12"
+          ],
+          [
+            "374,000"
+          ],
+          [
+            "53,856,000"
+          ],
+          [
+            "146,299,000"
+          ]
+        ],
+        [
+          [
+            "13"
+          ],
+          [
+            "457,250"
+          ],
+          [
+            "77,275,250"
+          ],
+          [
+            "223,574,250"
+          ]
+        ],
+        [
+          [
+            "14"
+          ],
+          [
+            "550,250"
+          ],
+          [
+            "107,849,000"
+          ],
+          [
+            "331,423,250"
+          ]
+        ],
+        [
+          [
+            "15"
+          ],
+          [
+            "653,750"
+          ],
+          [
+            "147,093,750"
+          ],
+          [
+            "478,517,000"
+          ]
+        ],
+        [
+          [
+            "16"
+          ],
+          [
+            "768,500"
+          ],
+          [
+            "196,736,000"
+          ],
+          [
+            "675,253,000"
+          ]
+        ],
+        [
+          [
+            "17"
+          ],
+          [
+            "893,750"
+          ],
+          [
+            "258,293,750"
+          ],
+          [
+            "933,546,750"
+          ]
+        ],
+        [
+          [
+            "18"
+          ],
+          [
+            "1,031,000"
+          ],
+          [
+            "334,044,000"
+          ],
+          [
+            "1,267,590,750"
+          ]
+        ],
+        [
+          [
+            "19"
+          ],
+          [
+            "1,180,250"
+          ],
+          [
+            "426,070,250"
+          ],
+          [
+            "1,693,661,000"
+          ]
+        ],
+        [
+          [
+            "20"
+          ],
+          [
+            "1,341,500"
+          ],
+          [
+            "536,600,000"
+          ],
+          [
+            "2,230,261,000"
+          ]
+        ],
+        [
+          [
+            "21"
+          ],
+          [
+            "1,515,500"
+          ],
+          [
+            "668,335,500"
+          ],
+          [
+            "2,898,596,500"
+          ]
+        ],
+        [
+          [
+            "22"
+          ],
+          [
+            "1,703,000"
+          ],
+          [
+            "824,252,000"
+          ],
+          [
+            "3,722,848,500"
+          ]
+        ],
+        [
+          [
+            "23"
+          ],
+          [
+            "1,902,500"
+          ],
+          [
+            "1,006,422,500"
+          ],
+          [
+            "4,729,271,000"
+          ]
+        ],
+        [
+          [
+            "24"
+          ],
+          [
+            "2,116,250"
+          ],
+          [
+            "1,218,960,000"
+          ],
+          [
+            "5,948,231,000"
+          ]
+        ],
+        [
+          [
+            "25"
+          ],
+          [
+            "2,334,250"
+          ],
+          [
+            "1,458,906,250"
+          ],
+          [
+            "7,407,137,250"
+          ]
+        ],
+        [
+          [
+            "26"
+          ],
+          [
+            "2,585,000"
+          ],
+          [
+            "1,747,460,000"
+          ],
+          [
+            "9,154,597,250"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/"
+    },
+    {
+      "heading_en": "Amulets",
+      "columns_en": [
+        "Requirement(s)",
+        "Amulet"
+      ],
+      "rows": [
+        [
+          [
+            "At least 1M score, must be at least a level 5 Stick Bug"
+          ],
+          [
+            "Bronze Stick Amulet"
+          ]
+        ],
+        [
+          [
+            "At least 8M score, must be at least a level 8 Stick Bug"
+          ],
+          [
+            "Silver Stick Amulet"
+          ]
+        ],
+        [
+          [
+            "At least 20M score, must be at least a level 11 Stick Bug"
+          ],
+          [
+            "Gold Stick Amulet"
+          ]
+        ],
+        [
+          [
+            "At least 50M score, must be at least a level 13 Stick Bug"
+          ],
+          [
+            "Diamond Stick Amulet"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/"
+    },
+    {
+      "heading_en": "Drops Table",
+      "columns_en": [
+        "Sprout Type",
+        "Special Drops",
+        "Tickets",
+        "Royal Jellies",
+        "Treats",
+        "Honey",
+        "Pollen"
+      ],
+      "rows": [
+        [
+          [
+            "Common (Green)"
+          ],
+          [
+            "Crafting Materials"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1-3"
+          ],
+          [
+            "1"
+          ],
+          [
+            "400"
+          ],
+          [
+            "From",
+            "50,000",
+            "to",
+            "2,500,000"
+          ]
+        ],
+        [
+          [
+            "Rare (Silver)"
+          ],
+          [
+            "Silver Egg",
+            "Star Jellies",
+            "Crafting Materials"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1-3"
+          ],
+          [
+            "3"
+          ],
+          [
+            "2,000"
+          ],
+          [
+            "From",
+            "250,000",
+            "to",
+            "12,500,000"
+          ]
+        ],
+        [
+          [
+            "Epic (Gold)"
+          ],
+          [
+            "Gold Egg",
+            "Star Jellies",
+            "Crafting Materials"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1-3"
+          ],
+          [
+            "5"
+          ],
+          [
+            "7,500"
+          ],
+          [
+            "From",
+            "2,500,000",
+            "to",
+            "125,000,000"
+          ]
+        ],
+        [
+          [
+            "Legendary (Teal)"
+          ],
+          [
+            "Diamond Egg",
+            "Star Jellies",
+            "Crafting Materials"
+          ],
+          [],
+          [
+            "1-5"
+          ],
+          [
+            "10"
+          ],
+          [
+            "10,000"
+          ],
+          [
+            "From",
+            "10,000,000",
+            "to",
+            "500,000,000"
+          ]
+        ],
+        [
+          [
+            "Gummy (Translucent Pink)"
+          ],
+          [
+            "Gumdrops",
+            "Glues",
+            "Glitter",
+            "Neonberry"
+          ],
+          [
+            "x"
+          ],
+          [
+            "x"
+          ],
+          [
+            "x"
+          ],
+          [
+            "4,500"
+          ],
+          [
+            "From",
+            "1,000,000",
+            "to",
+            "50,000,000"
+          ]
+        ],
+        [
+          [
+            "Moon (Luminescent Blue)"
+          ],
+          [
+            "Glitter",
+            "Moon Charms",
+            "Star Jelly",
+            "Neonberry"
+          ],
+          [
+            "x"
+          ],
+          [
+            "x"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1,500"
+          ],
+          [
+            "From",
+            "500,000",
+            "to",
+            "25,000,000"
+          ]
+        ],
+        [
+          [
+            "Supreme (Luminescent Green)"
+          ],
+          [
+            "Diamond Egg",
+            "Star Jellies",
+            "Crafting Materials"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1-10"
+          ],
+          [
+            "30"
+          ],
+          [
+            "10,000"
+          ],
+          [
+            "From",
+            "15,000,000",
+            "to",
+            "750,000,000"
+          ]
+        ],
+        [
+          [
+            "Debug (Black)"
+          ],
+          [
+            "Bitterberries",
+            "Neonberries",
+            "Atomic Treats"
+          ],
+          [
+            "x"
+          ],
+          [
+            "x"
+          ],
+          [
+            "x"
+          ],
+          [
+            "x"
+          ],
+          [
+            "From",
+            "10,000,000",
+            "to",
+            "30,000,000"
+          ]
+        ],
+        [
+          [
+            "Festive (White and Red Stripes)"
+          ],
+          [
+            "Festive Blessing",
+            "Beesmas Cheer",
+            "Gumdrops",
+            "Snowflakes",
+            "Gingerbread Bears",
+            "Crafting Materials"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "15"
+          ],
+          [
+            "15,000"
+          ],
+          [
+            "From",
+            "1,000,000",
+            "to",
+            "50,000,000"
+          ]
+        ],
+        [
+          [
+            "Sticker Sprout (Rainbow)"
+          ],
+          [
+            "Silver Egg",
+            "Gifted Silver Egg",
+            "Diamond Egg",
+            "Gifted Diamond Egg",
+            "Star Egg",
+            "Stickers",
+            "Waxes",
+            "Sticker Planters",
+            "Star Jellies",
+            "Crafting Materials"
+          ],
+          [
+            "1-5"
+          ],
+          [
+            "1"
+          ],
+          [
+            "10"
+          ],
+          [
+            "5,000"
+          ],
+          [
+            "1,000,000,000"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/sprout/"
+    }
+  ]
+}

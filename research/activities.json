@@ -1,0 +1,931 @@
+{
+  "checked": "2026-12-07",
+  "wind_shrine_tables": [
+    {
+      "heading_en": "Favor",
+      "columns_en": [
+        "Item",
+        "Favor per item"
+      ],
+      "rows": [
+        [
+          [
+            "Ticket"
+          ],
+          [
+            "200"
+          ]
+        ],
+        [
+          [
+            "Gumdrops"
+          ],
+          [
+            "25"
+          ]
+        ],
+        [
+          [
+            "Coconut"
+          ],
+          [
+            "20"
+          ]
+        ],
+        [
+          [
+            "Stinger"
+          ],
+          [
+            "250"
+          ]
+        ],
+        [
+          [
+            "Micro-Converter"
+          ],
+          [
+            "250"
+          ]
+        ],
+        [
+          [
+            "Honeysuckle"
+          ],
+          [
+            "100"
+          ]
+        ],
+        [
+          [
+            "Whirligig"
+          ],
+          [
+            "100"
+          ]
+        ],
+        [
+          [
+            "Field Dice"
+          ],
+          [
+            "250"
+          ]
+        ],
+        [
+          [
+            "Smooth Dice"
+          ],
+          [
+            "100-999"
+          ]
+        ],
+        [
+          [
+            "Loaded Dice"
+          ],
+          [
+            "375-999 (Cannot determine exact favor)"
+          ]
+        ],
+        [
+          [
+            "Jelly Beans"
+          ],
+          [
+            "25"
+          ]
+        ],
+        [
+          [
+            "Red Extract"
+          ],
+          [
+            "500"
+          ]
+        ],
+        [
+          [
+            "Blue Extract"
+          ],
+          [
+            "500"
+          ]
+        ],
+        [
+          [
+            "Glitter"
+          ],
+          [
+            "2,000"
+          ]
+        ],
+        [
+          [
+            "Glue"
+          ],
+          [
+            "2,000"
+          ]
+        ],
+        [
+          [
+            "Oil"
+          ],
+          [
+            "500"
+          ]
+        ],
+        [
+          [
+            "Enzymes"
+          ],
+          [
+            "500"
+          ]
+        ],
+        [
+          [
+            "Tropical Drink"
+          ],
+          [
+            "750"
+          ]
+        ],
+        [
+          [
+            "Purple Potion"
+          ],
+          [
+            "1,000"
+          ]
+        ],
+        [
+          [
+            "Marshmallow Bee"
+          ],
+          [
+            "500"
+          ]
+        ],
+        [
+          [
+            "Magic Bean"
+          ],
+          [
+            "1,000"
+          ]
+        ],
+        [
+          [
+            "Festive Bean"
+          ],
+          [
+            "5,000"
+          ]
+        ],
+        [
+          [
+            "Cloud Vial"
+          ],
+          [
+            "5,000"
+          ]
+        ],
+        [
+          [
+            "Night Bell"
+          ],
+          [
+            "5,000"
+          ]
+        ],
+        [
+          [
+            "Box-O-Frogs"
+          ],
+          [
+            "5,000"
+          ]
+        ],
+        [
+          [
+            "Ant Pass"
+          ],
+          [
+            "250"
+          ]
+        ],
+        [
+          [
+            "Treat"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "Atomic Treat"
+          ],
+          [
+            "50,000"
+          ]
+        ],
+        [
+          [
+            "Star Treat"
+          ],
+          [
+            "250,000"
+          ]
+        ],
+        [
+          [
+            "Sunflower Seed"
+          ],
+          [
+            "5"
+          ]
+        ],
+        [
+          [
+            "Strawberry"
+          ],
+          [
+            "5"
+          ]
+        ],
+        [
+          [
+            "Pineapple"
+          ],
+          [
+            "5"
+          ]
+        ],
+        [
+          [
+            "Blueberry"
+          ],
+          [
+            "5"
+          ]
+        ],
+        [
+          [
+            "Bitterberry"
+          ],
+          [
+            "50"
+          ]
+        ],
+        [
+          [
+            "Neonberry"
+          ],
+          [
+            "50"
+          ]
+        ],
+        [
+          [
+            "Moon Charm"
+          ],
+          [
+            "20"
+          ]
+        ],
+        [
+          [
+            "Soft Wax"
+          ],
+          [
+            "250"
+          ]
+        ],
+        [
+          [
+            "Hard Wax"
+          ],
+          [
+            "1,000"
+          ]
+        ],
+        [
+          [
+            "Caustic Wax"
+          ],
+          [
+            "1000-9999 (Cannot determine exact favor)"
+          ]
+        ],
+        [
+          [
+            "Swirled Wax"
+          ],
+          [
+            "5,000"
+          ]
+        ],
+        [
+          [
+            "Turpentine"
+          ],
+          [
+            "<50,000"
+          ]
+        ],
+        [
+          [
+            "Basic Egg"
+          ],
+          [
+            "1"
+          ]
+        ],
+        [
+          [
+            "Silver Egg"
+          ],
+          [
+            "5,000"
+          ]
+        ],
+        [
+          [
+            "Gold Egg"
+          ],
+          [
+            "10,000"
+          ]
+        ],
+        [
+          [
+            "Diamond Egg"
+          ],
+          [
+            "20,000"
+          ]
+        ],
+        [
+          [
+            "Mythic Egg"
+          ],
+          [
+            "50,000"
+          ]
+        ],
+        [
+          [
+            "Star Egg"
+          ],
+          [
+            "250,000"
+          ]
+        ],
+        [
+          [
+            "Gifted Silver Egg"
+          ],
+          [
+            "50,000"
+          ]
+        ],
+        [
+          [
+            "Gifted Gold Egg"
+          ],
+          [
+            "100,000"
+          ]
+        ],
+        [
+          [
+            "Gifted Diamond Egg"
+          ],
+          [
+            "100,000"
+          ]
+        ],
+        [
+          [
+            "Gifted Mythic Egg"
+          ],
+          [
+            "250,000"
+          ]
+        ],
+        [
+          [
+            "Royal Jelly"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "Star Jelly"
+          ],
+          [
+            "2,500"
+          ]
+        ],
+        [
+          [
+            "Specific Bee Eggs"
+          ],
+          [
+            "250"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/wind-shrine/"
+    },
+    {
+      "heading_en": "Honey",
+      "columns_en": [
+        "Item",
+        "Honey per item"
+      ],
+      "rows": [
+        [
+          [
+            "Tickets"
+          ],
+          [
+            "10,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Gumdrops"
+          ],
+          [
+            "2,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Coconuts"
+          ],
+          [
+            "100,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Stingers"
+          ],
+          [
+            "50,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Micro-Converters"
+          ],
+          [
+            "500,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Honeysuckles"
+          ],
+          [
+            "100-999 Honey"
+          ]
+        ],
+        [
+          [
+            "Whirligigs"
+          ],
+          [
+            "25,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Field Dice"
+          ],
+          [
+            "500,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Smooth Dice"
+          ],
+          [
+            "1,500,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Loaded Dice"
+          ],
+          [
+            "5,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Jelly Beans"
+          ],
+          [
+            "10,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Red Extracts"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Blue Extracts"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Glitter"
+          ],
+          [
+            "2,500,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Glues"
+          ],
+          [
+            "2,500,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Oils"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Enzymes"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Tropical Drinks"
+          ],
+          [
+            "2,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Purple Potions"
+          ],
+          [
+            "2,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Marshmallow Bees"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Magic Beans"
+          ],
+          [
+            "200,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Festive Beans"
+          ],
+          [
+            "25,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Cloud Vials"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Night Bells"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Boxes-O-Frogs"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Ant Passes"
+          ],
+          [
+            "100,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Treats"
+          ],
+          [
+            "100 Honey"
+          ]
+        ],
+        [
+          [
+            "Atomic Treats"
+          ],
+          [
+            "5,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Star Treats"
+          ],
+          [
+            "10,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Sunflower Seeds"
+          ],
+          [
+            "25,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Strawberries"
+          ],
+          [
+            "25,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Pineapples"
+          ],
+          [
+            "25,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Blueberries"
+          ],
+          [
+            "25,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Bitterberries"
+          ],
+          [
+            "50,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Neonberries"
+          ],
+          [
+            "50,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Moon Charms"
+          ],
+          [
+            "50,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Soft Waxes"
+          ],
+          [
+            "500,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Hard Waxes"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Caustic Waxes"
+          ],
+          [
+            "5,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Swirled Waxes"
+          ],
+          [
+            "3,750,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Turpentines"
+          ],
+          [
+            "36,600,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Basic Eggs"
+          ],
+          [
+            "10,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Silver Eggs"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Gold Eggs"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Diamond Eggs"
+          ],
+          [
+            "5,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Mythic Eggs"
+          ],
+          [
+            "25,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Star Eggs"
+          ],
+          [
+            "5,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Gifted Silver Eggs"
+          ],
+          [
+            "15,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Gifted Gold Eggs"
+          ],
+          [
+            "20,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Gifted Diamond Eggs"
+          ],
+          [
+            "25,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Gifted Mythic Eggs"
+          ],
+          [
+            "50,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Royal Jellies"
+          ],
+          [
+            "1,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Star Jellies"
+          ],
+          [
+            "1,000,000 Honey"
+          ]
+        ],
+        [
+          [
+            "Honey Bee Egg"
+          ],
+          [
+            "50,000 Honey"
+          ]
+        ]
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/wind-shrine/"
+    }
+  ],
+  "memory_match": [
+    {
+      "name_en": "Memory Match",
+      "location": "In front of the Pro Shop",
+      "cost": "25,000 Honey",
+      "cooldown": "2 hours",
+      "size": "4x4",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/memory-match/"
+    },
+    {
+      "name_en": "Mega Memory Match",
+      "location": "inside the Badge Bearer's Guild",
+      "cost": "500,000 Honey",
+      "cooldown": "4 hours",
+      "size": "4x4",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/memory-match/"
+    },
+    {
+      "name_en": "Night Memory Match",
+      "location": "Near Bubble Bee Man inside the Bear Gate",
+      "cost": "5,000,000 Honey",
+      "cooldown": "8 hours",
+      "size": "4x4",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/memory-match/"
+    },
+    {
+      "name_en": "Extreme Memory Match",
+      "location": "Near the Pepper Patch",
+      "cost": "25,000,000 Honey",
+      "cooldown": "8 hours",
+      "size": "4x5",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/memory-match/"
+    },
+    {
+      "name_en": "Winter Memory Match",
+      "location": "Near the Pine Tree Forest and the Sticker Stack",
+      "cost": "100 Snowflakes",
+      "cooldown": "4 hours",
+      "size": "4x5",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/memory-match/"
+    }
+  ]
+}

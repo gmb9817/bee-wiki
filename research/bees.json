@@ -1,0 +1,1530 @@
+{
+  "checked": "2026-12-07",
+  "bees": [
+    {
+      "id": "basic-bee",
+      "name_en": "Basic Bee",
+      "name_ko": "기본벌",
+      "rarity": "Common",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.2 Pollen"
+      ],
+      "likes": [
+        "Sunflower Field",
+        "Clover Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Spider Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/basic-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/0257312cf281d384ae4896fcce4b3a3b.webp"
+    },
+    {
+      "id": "bomber-bee",
+      "name_en": "Bomber Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 15.4,
+        "attack": 2,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "120 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.1 Bomb Pollen"
+      ],
+      "ability_tokens": [
+        "Buzz Bomb"
+      ],
+      "likes": [
+        "Dandelion Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Pumpkin Patch"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6f047636d868d19273426eceb7330cb8.webp"
+    },
+    {
+      "id": "brave-bee",
+      "name_en": "Brave Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "stats": {
+        "energy": 30,
+        "speed": 16.8,
+        "attack": 5,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "200 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+1 Bee Attack"
+      ],
+      "likes": [
+        "Spider Field",
+        "Clover Field"
+      ],
+      "dislikes": [
+        "Dandelion Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/41358027013dbb8da93a77253df7a1b1.webp"
+    },
+    {
+      "id": "bumble-bee",
+      "name_en": "Bumble Bee",
+      "rarity": "Rare",
+      "color": "Blue",
+      "stats": {
+        "energy": 50,
+        "speed": 10.5,
+        "attack": 1,
+        "gather_amount": "18 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.1 Capacity"
+      ],
+      "ability_tokens": [
+        "Blue Bomb"
+      ],
+      "likes": [
+        "Blue Flower Field",
+        "Pine Tree Forest",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/714eae1f890853060f2ddf1f5d6a13b3.webp"
+    },
+    {
+      "id": "cool-bee",
+      "name_en": "Cool Bee",
+      "rarity": "Rare",
+      "color": "Blue",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 2,
+        "gather_amount": "10 Pollen",
+        "gather_time": "3 s",
+        "convert_amount": "120 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.1 Blue Pollen"
+      ],
+      "ability_tokens": [
+        "Blue Boost"
+      ],
+      "likes": [
+        "Bamboo Field",
+        "Pine Tree Field"
+      ],
+      "dislikes": [
+        "Strawberry Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/36dc1baa421c981ab64018874e216573.webp"
+    },
+    {
+      "id": "hasty-bee",
+      "name_en": "Hasty Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 19.6,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "3 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+15% Player Movespeed"
+      ],
+      "ability_tokens": [
+        "Haste"
+      ],
+      "likes": [
+        "Sunflower Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Pumpkin Patch",
+        "Stump Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/hasty-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/888cabf33a7ab17552a42d7aade63260.webp"
+    },
+    {
+      "id": "looker-bee",
+      "name_en": "Looker Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 1,
+        "gather_amount": "13 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "160 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+25% Critical Power"
+      ],
+      "ability_tokens": [
+        "Focus"
+      ],
+      "likes": [
+        "Clover Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Sunflower Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2d8f3d94b61006ddfe8192251d1a9dd9.webp"
+    },
+    {
+      "id": "rad-bee",
+      "name_en": "Rad Bee",
+      "rarity": "Rare",
+      "color": "Red",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 1,
+        "gather_amount": "13 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.1 Red Pollen"
+      ],
+      "ability_tokens": [
+        "Red Boost"
+      ],
+      "likes": [
+        "Rose Field",
+        "Mushroom Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/864b102a9c151d7b48e5174b504680b8.webp"
+    },
+    {
+      "id": "rascal-bee",
+      "name_en": "Rascal Bee",
+      "name_ko": "악동벌",
+      "rarity": "Rare",
+      "color": "Red",
+      "stats": {
+        "energy": 20,
+        "speed": 16.1,
+        "attack": 3,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Red Bomb Pollen"
+      ],
+      "ability_tokens": [
+        "Red Bomb"
+      ],
+      "likes": [
+        "Rose Field",
+        "Mushroom Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rascal-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/da716e8b51ab478b84a1287af571d979.webp"
+    },
+    {
+      "id": "stubborn-bee",
+      "name_en": "Stubborn Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 11.9,
+        "attack": 2,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+15% Ability Token Lifespan"
+      ],
+      "ability_tokens": [
+        "Pollen Mark"
+      ],
+      "likes": [
+        "Dandelion Field",
+        "Pineapple patch"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6255f59cf385579754c9fce3b7bd8eaa.webp"
+    },
+    {
+      "id": "bubble-bee",
+      "name_en": "Bubble Bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "stats": {
+        "energy": 20,
+        "speed": 16.1,
+        "attack": 3,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "160 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Bubble Pollen"
+      ],
+      "ability_tokens": [
+        "Blue Bomb"
+      ],
+      "passives": [
+        "Gathering Bubbles"
+      ],
+      "likes": [
+        "Blue Flower Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Strawberry Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bubble-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2512fb9482d8c13e9dc595be780d1fc0.webp"
+    },
+    {
+      "id": "bucko-bee",
+      "name_en": "Bucko Bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "stats": {
+        "energy": 30,
+        "speed": 15.4,
+        "attack": 5,
+        "gather_amount": "17 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+20% Blue Field Capacity"
+      ],
+      "ability_tokens": [
+        "Blue Boost"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Bamboo Field",
+        "Blue Flower Field"
+      ],
+      "dislikes": [
+        "Rose Field",
+        "Strawberry Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bucko-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6513711a5baa64f84f2ab43950b3194e.webp"
+    },
+    {
+      "id": "commander-bee",
+      "name_en": "Commander Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "stats": {
+        "energy": 30,
+        "speed": 14,
+        "attack": 4,
+        "gather_amount": "15 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+3% Critical Chance"
+      ],
+      "ability_tokens": [
+        "Buzz Bomb",
+        "Focus"
+      ],
+      "likes": [
+        "Cactus Field",
+        "Spider Field"
+      ],
+      "dislikes": [
+        "Dandelion Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/commander-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/636b3cdad15888afac4ea1c15f8f30c2.webp"
+    },
+    {
+      "id": "demo-bee",
+      "name_en": "Demo Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 16.8,
+        "attack": 3,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "200 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Buzz Bomb Pollen"
+      ],
+      "ability_tokens": [
+        "Buzz Bomb+"
+      ],
+      "likes": [
+        "Cactus Field",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/demo-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ddb23ec944609e362566423eb9768167.webp"
+    },
+    {
+      "id": "exhausted-bee",
+      "name_en": "Exhausted Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "stats": {
+        "energy": "Unlimited",
+        "speed": 10.5,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4.6 s",
+        "convert_amount": "240 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+20% White Field Capacity"
+      ],
+      "ability_tokens": [
+        "Buzz Bomb",
+        "Token Link"
+      ],
+      "likes": [
+        "Sunflower Field",
+        "Dandelion Field",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ef783501d01724e383ad42bebcd890e2.webp"
+    },
+    {
+      "id": "fire-bee",
+      "name_en": "Fire Bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "stats": {
+        "energy": 25,
+        "speed": 11.2,
+        "attack": 4,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Flame Pollen"
+      ],
+      "ability_tokens": [
+        "Red Bomb+"
+      ],
+      "passives": [
+        "Gathering Flames"
+      ],
+      "likes": [
+        "Mushroom Field",
+        "Strawberry Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fire-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/e641459ad4920f7346064aed7a30840d.webp"
+    },
+    {
+      "id": "frosty-bee",
+      "name_en": "Frosty Bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "stats": {
+        "energy": 25,
+        "speed": 11.2,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Blue Bomb Pollen"
+      ],
+      "ability_tokens": [
+        "Blue Bomb+",
+        "Blue Boost"
+      ],
+      "likes": [
+        "Blue Flower Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f4a615d7c8ced82e905335c85919b857.webp"
+    },
+    {
+      "id": "honey-bee",
+      "name_en": "Honey Bee",
+      "name_ko": "꿀벌",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "360 Honey",
+        "convert_time": "2 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.5 Honey From Tokens"
+      ],
+      "ability_tokens": [
+        "Honey Gift",
+        "Honey Mark"
+      ],
+      "likes": [
+        "Mountain Top Field",
+        "Pumpkin Patch"
+      ],
+      "dislikes": [
+        "Spider Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/honey-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/27de66bc4424ee64b02e3f0dcaf5bda9.webp"
+    },
+    {
+      "id": "rage-bee",
+      "name_en": "Rage Bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "stats": {
+        "energy": 20,
+        "speed": 15.4,
+        "attack": 4,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+10% Bee Attack"
+      ],
+      "ability_tokens": [
+        "Token Link",
+        "Rage"
+      ],
+      "likes": [
+        "Rose Field",
+        "Spider Field"
+      ],
+      "dislikes": [
+        "Blue Flower Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ac62239060c43dc54c25d769bdbd558.webp"
+    },
+    {
+      "id": "riley-bee",
+      "name_en": "Riley Bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "stats": {
+        "energy": 25,
+        "speed": 15.4,
+        "attack": 5,
+        "gather_amount": "10 Pollen",
+        "gather_time": "2 s",
+        "convert_amount": "140 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+20% Red Field Capacity"
+      ],
+      "ability_tokens": [
+        "Red Boost"
+      ],
+      "likes": [
+        "Rose Field",
+        "Strawberry Field",
+        "Mushroom Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest",
+        "Bamboo Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/3a42afca8ae4bea99971f01707323541.webp"
+    },
+    {
+      "id": "shocked-bee",
+      "name_en": "Shocked Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 19.6,
+        "attack": 2,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "2 s",
+        "other": "-50% Sleep Time"
+      },
+      "gifted_bonus": [
+        "x1.1 White Pollen"
+      ],
+      "ability_tokens": [
+        "Haste",
+        "Token Link"
+      ],
+      "likes": [
+        "Spider Field",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/shocked-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2cc230d86b774385cf256ecba58f61db.webp"
+    },
+    {
+      "id": "baby-bee",
+      "name_en": "Baby Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "stats": {
+        "energy": 15,
+        "speed": 10.5,
+        "attack": 0,
+        "gather_amount": "10 Pollen",
+        "gather_time": "5 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "5 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+25% Loot Luck"
+      ],
+      "ability_tokens": [
+        "Baby Love"
+      ],
+      "likes": [
+        "Dandelion Field",
+        "Sunflower Field",
+        "Mushroom Field",
+        "Blue Flower Field"
+      ],
+      "dislikes": [
+        "Spider Field",
+        "Cactus Field",
+        "Pine Tree Forest",
+        "Rose Field",
+        "Stump Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/fa9be9881d4cb1757c9ff83688dbb9c0.webp"
+    },
+    {
+      "id": "carpenter-bee",
+      "name_en": "Carpenter Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "stats": {
+        "energy": 25,
+        "speed": 11.2,
+        "attack": 4,
+        "gather_amount": "10 Pollen",
+        "gather_time": "3 s",
+        "convert_amount": "120 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Tool Pollen"
+      ],
+      "ability_tokens": [
+        "Pollen Mark",
+        "Honey Mark+"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Bamboo Field"
+      ],
+      "dislikes": [
+        "Mountain Top Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ea4107eb349640df51606d1ccd9a722.webp"
+    },
+    {
+      "id": "demon-bee",
+      "name_en": "Demon Bee",
+      "rarity": "Legendary",
+      "color": "Red",
+      "stats": {
+        "energy": 20,
+        "speed": 10.5,
+        "attack": 8,
+        "gather_amount": "35 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "60 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+20% Instant Bomb Conversion"
+      ],
+      "ability_tokens": [
+        "Red Bomb",
+        "Red Bomb+"
+      ],
+      "passives": [
+        "Gathering Flames+"
+      ],
+      "likes": [
+        "Spider Field",
+        "Mushroom Field"
+      ],
+      "dislikes": [
+        "Mountain Top Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f85bcffb7c5731da15c72d7c101b71ad.webp"
+    },
+    {
+      "id": "diamond-bee",
+      "name_en": "Diamond Bee",
+      "rarity": "Legendary",
+      "color": "Blue",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "1,000 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.2 Convert Rate"
+      ],
+      "ability_tokens": [
+        "Honey Gift+",
+        "Blue Boost"
+      ],
+      "passives": [
+        "Shimmering Honey"
+      ],
+      "likes": [
+        "Blue Flower Field",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a4253aee55b43c02c6b2fd16a3388a43.webp"
+    },
+    {
+      "id": "lion-bee",
+      "name_en": "Lion Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "stats": {
+        "energy": 60,
+        "speed": 19.6,
+        "attack": 9,
+        "gather_amount": "20 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "160 Honey",
+        "convert_time": "2 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+5% Gifted Bee Pollen"
+      ],
+      "ability_tokens": [
+        "Buzz Bomb+"
+      ],
+      "likes": [
+        "Pineapple Patch",
+        "Ant Field"
+      ],
+      "dislikes": [
+        "Clover Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/37bf0aca4cc28c26da89183dd981260f.webp"
+    },
+    {
+      "id": "music-bee",
+      "name_en": "Music Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 16.1,
+        "attack": 1,
+        "gather_amount": "16 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "240 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+25% Pollen From Bee Gathering"
+      ],
+      "ability_tokens": [
+        "Focus",
+        "Token Link",
+        "Melody"
+      ],
+      "likes": [
+        "Clover Field",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/8aa1a73508dc3794ccfb1397e599e2d5.webp"
+    },
+    {
+      "id": "ninja-bee",
+      "name_en": "Ninja Bee",
+      "rarity": "Legendary",
+      "color": "Blue",
+      "stats": {
+        "energy": 20,
+        "speed": 21,
+        "attack": 4,
+        "gather_amount": "10 Pollen",
+        "gather_time": "2 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+5% Bee Movespeed"
+      ],
+      "ability_tokens": [
+        "Blue Bomb+",
+        "Haste"
+      ],
+      "likes": [
+        "Bamboo Field",
+        "Blue Flower Field"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/4e2b6f2aa3ec248139bb28cbce09081b.webp"
+    },
+    {
+      "id": "shy-bee",
+      "name_en": "Shy Bee",
+      "rarity": "Legendary",
+      "color": "Red",
+      "stats": {
+        "energy": 40,
+        "speed": 18.2,
+        "attack": 2,
+        "gather_amount": "10 Pollen",
+        "gather_time": "2 s",
+        "convert_amount": "320 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+5% Bee Ability Pollen"
+      ],
+      "ability_tokens": [
+        "Red Bomb",
+        "Red Boost"
+      ],
+      "passives": [
+        "Nectar Lover"
+      ],
+      "likes": [
+        "Strawberry Field",
+        "Pumpkin Patch"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/71b8785cac99cab01f1d918abea6df8c.webp"
+    },
+    {
+      "id": "buoyant-bee",
+      "name_en": "Buoyant Bee",
+      "rarity": "Mythic",
+      "color": "Blue",
+      "stats": {
+        "energy": 60,
+        "speed": 14,
+        "attack": 3,
+        "gather_amount": "15 Pollen",
+        "gather_time": "5 s",
+        "convert_amount": "150 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.2 Capacity"
+      ],
+      "ability_tokens": [
+        "Blue Bomb",
+        "Inflate Balloon",
+        "Surprise Party (Gifted)"
+      ],
+      "passives": [
+        "Balloon Enthusiast"
+      ],
+      "likes": [
+        "Coconut Field",
+        "Mountain Top Field",
+        "Bamboo Field",
+        "Blue Flower Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/buoyant-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/1ae9a9a8e4743e032689245667aa6a5d.webp"
+    },
+    {
+      "id": "fuzzy-bee",
+      "name_en": "Fuzzy Bee",
+      "name_ko": "퍼지벌",
+      "rarity": "Mythic",
+      "color": "Colorless",
+      "stats": {
+        "energy": 50,
+        "speed": 11.9,
+        "attack": 3,
+        "gather_amount": "100 Pollen",
+        "gather_time": "6 s",
+        "convert_amount": "40 Honey",
+        "convert_time": "6 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.1 Bomb Power"
+      ],
+      "ability_tokens": [
+        "Buzz Bomb+",
+        "Fuzz Bombs",
+        "Pollen Haze (Gifted)"
+      ],
+      "passives": [
+        "Fuzzy Coat"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Pepper Patch"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9eaf095421107ba66ce27d30a1e3bb54.webp"
+    },
+    {
+      "id": "precise-bee",
+      "name_en": "Precise Bee",
+      "rarity": "Mythic",
+      "color": "Red",
+      "stats": {
+        "energy": 40,
+        "speed": 11.2,
+        "attack": 8,
+        "gather_amount": "20 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "130 Honey",
+        "convert_time": "4 s",
+        "other": "+5% Critical Chance +3% Super-Crit Chance"
+      },
+      "gifted_bonus": [
+        "+3% Super-Crit Chance"
+      ],
+      "ability_tokens": [
+        "Target Practice"
+      ],
+      "passives": [
+        "Sniper"
+      ],
+      "likes": [
+        "Rose Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest",
+        "Bamboo Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/precise-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f8b72c42e66103edc51b9bb9e3992f05.webp"
+    },
+    {
+      "id": "spicy-bee",
+      "name_en": "Spicy Bee",
+      "rarity": "Mythic",
+      "color": "Red",
+      "stats": {
+        "energy": 20,
+        "speed": 14,
+        "attack": 5,
+        "gather_amount": "14 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "200 Honey",
+        "convert_time": "2 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+25% Flame Duration"
+      ],
+      "ability_tokens": [
+        "Rage",
+        "Inferno",
+        "Flame Fuel (Gifted)"
+      ],
+      "passives": [
+        "Steam Engine"
+      ],
+      "likes": [
+        "Pepper Patch"
+      ],
+      "dislikes": [
+        "Stump Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/c2fdbc5663221c9eeaf1f2bd146d12e5.webp"
+    },
+    {
+      "id": "tadpole-bee",
+      "name_en": "Tadpole Bee",
+      "name_ko": "올챙이벌",
+      "rarity": "Mythic",
+      "color": "Blue",
+      "stats": {
+        "energy": 10,
+        "speed": 11.2,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "6 s",
+        "convert_amount": "120 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+25% Bubble Duration"
+      ],
+      "ability_tokens": [
+        "Blue Boost",
+        "Baby Love (Gifted)",
+        "Summon Frog"
+      ],
+      "passives": [
+        "Gathering Bubbles+"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tadpole-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a3976199d8b0c9ff368c697176c0e7de.webp"
+    },
+    {
+      "id": "vector-bee",
+      "name_en": "Vector Bee",
+      "rarity": "Mythic",
+      "color": "Colorless",
+      "stats": {
+        "energy": 45.6,
+        "speed": 16.24,
+        "attack": 5,
+        "gather_amount": "18 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "144 Honey",
+        "convert_time": "2.72 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+15% Mark Duration"
+      ],
+      "ability_tokens": [
+        "Pollen Mark+",
+        "Triangulate",
+        "Mark Surge (Gifted)"
+      ],
+      "likes": [
+        "Coconut Field",
+        "Spider Field"
+      ],
+      "dislikes": [
+        "Pineapple Patch"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/482529d6ca1227a33ed7e7181e3e6564.webp"
+    },
+    {
+      "id": "bear-bee",
+      "name_en": "Bear Bee",
+      "name_ko": "곰벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": 35,
+        "speed": 14,
+        "attack": 5,
+        "gather_amount": "15 Pollen",
+        "gather_time": "2 s",
+        "convert_amount": "200 Honey",
+        "convert_time": "2 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+10% Pollen"
+      ],
+      "ability_tokens": [
+        "Bear Morph"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Pumpkin Patch"
+      ],
+      "dislikes": [
+        "Blue Flower Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bear-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/c317d81370a544879d8d014d6a112832.webp"
+    },
+    {
+      "id": "cobalt-bee",
+      "name_en": "Cobalt Bee",
+      "name_ko": "코발트벌",
+      "rarity": "Event",
+      "color": "Blue",
+      "stats": {
+        "energy": 35,
+        "speed": 18.2,
+        "attack": 6,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "120 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+15% Instant Blue Conversion"
+      ],
+      "ability_tokens": [
+        "Blue Pulse",
+        "Blue Bomb Sync"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Clover Field"
+      ],
+      "dislikes": [
+        "Pineapple Patch"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cobalt-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/832a377f004447c6831dec07ea560f22.webp"
+    },
+    {
+      "id": "crimson-bee",
+      "name_en": "Crimson Bee",
+      "name_ko": "진홍벌",
+      "rarity": "Event",
+      "color": "Red",
+      "stats": {
+        "energy": 35,
+        "speed": 18.2,
+        "attack": 6,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "120 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+15% Instant Red Conversion"
+      ],
+      "ability_tokens": [
+        "Red Pulse",
+        "Red Bomb Sync"
+      ],
+      "likes": [
+        "Rose Field",
+        "Clover Field"
+      ],
+      "dislikes": [
+        "Pineapple Patch"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/crimson-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/b0cd076c77fe886c05c19c5e8cf6fa52.webp"
+    },
+    {
+      "id": "digital-bee",
+      "name_en": "Digital Bee",
+      "name_ko": "디지털벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 11.9,
+        "attack": 1,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+1% Ability Duplication Chance"
+      ],
+      "ability_tokens": [
+        "Glitch",
+        "Mind Hack",
+        "Map Corruption (Gifted)"
+      ],
+      "passives": [
+        "Drive Expansion"
+      ],
+      "likes": [
+        "Coconut Field",
+        "Mountain Top Field",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/digital-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/388e5a7f6b7de265b7e9c09bc4b3fbff.webp"
+    },
+    {
+      "id": "festive-bee",
+      "name_en": "Festive Bee",
+      "name_ko": "축제벌",
+      "rarity": "Event",
+      "color": "Red",
+      "stats": {
+        "energy": 20,
+        "speed": 16.1,
+        "attack": 1,
+        "gather_amount": "40 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "150 Honey",
+        "convert_time": "1 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "x1.25 Convert Rate at Hive"
+      ],
+      "ability_tokens": [
+        "Honey Mark",
+        "Red Bomb+",
+        "Festive Gift",
+        "Festive Mark (Festive Wreath)"
+      ],
+      "likes": [
+        "Pine Tree Forest",
+        "Mountain Top Field",
+        "Mushroom Field"
+      ],
+      "dislikes": [
+        "Blue Flower Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/festive-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/bfb8ced6f9a2062bc311773d2e4b2bb1.webp"
+    },
+    {
+      "id": "gummy-bee",
+      "name_en": "Gummy Bee",
+      "name_ko": "구미벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": 50,
+        "speed": 14,
+        "attack": 3,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4s",
+        "convert_amount": "700 Honey",
+        "convert_time": "4s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+5% Honey Per Pollen"
+      ],
+      "ability_tokens": [
+        "Glob",
+        "Gumdrop Barrage"
+      ],
+      "likes": [
+        "Mountain Top Field",
+        "Pineapple Patch",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Pumpkin Patch"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/85ba880827371f49ba8518c507deca96.webp"
+    },
+    {
+      "id": "photon-bee",
+      "name_en": "Photon Bee",
+      "name_ko": "광자벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": "Unlimited",
+        "speed": 21,
+        "attack": 3,
+        "gather_amount": "20 Pollen",
+        "gather_time": "2 s",
+        "convert_amount": "240 Honey",
+        "convert_time": "2 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+5% Instant Conversion"
+      ],
+      "ability_tokens": [
+        "Haste",
+        "Beamstorm"
+      ],
+      "likes": [
+        "Pumpkin Patch",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Clover Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/photon-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/3fd246ce9bf2b516b3296520ddb1b156.webp"
+    },
+    {
+      "id": "puppy-bee",
+      "name_en": "Puppy Bee",
+      "name_ko": "강아지벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": 40,
+        "speed": 16.1,
+        "attack": 2,
+        "gather_amount": "25 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "280 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+20% Bond From Treats"
+      ],
+      "ability_tokens": [
+        "Puppy Love",
+        "Fetch / Reindeer Fetch (Reindeer Antlers)",
+        "Focus (Reindeer Antlers)"
+      ],
+      "likes": [
+        "Clover Field",
+        "Pumpkin Field"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/puppy-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/65628084cecede298a9795bf772bb39f.webp"
+    },
+    {
+      "id": "tabby-bee",
+      "name_en": "Tabby Bee",
+      "name_ko": "고양이벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": 28,
+        "speed": 16.1,
+        "attack": 4,
+        "gather_amount": "10 - 110 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "160 - 1,760 Honey",
+        "convert_time": "3 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+50% Critical Power"
+      ],
+      "ability_tokens": [
+        "Scratch",
+        "Tabby Love"
+      ],
+      "likes": [
+        "Clover Field",
+        "Spider Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/adaf6477248afe8938b0e3b2fdb7db22.webp"
+    },
+    {
+      "id": "vicious-bee",
+      "name_en": "Vicious Bee",
+      "name_ko": "사악한 벌",
+      "rarity": "Event",
+      "color": "Blue",
+      "stats": {
+        "energy": 50,
+        "speed": 17.5,
+        "attack": 8,
+        "gather_amount": "10 Pollen",
+        "gather_time": "4 s",
+        "convert_amount": "80 Honey",
+        "convert_time": "4 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "-15% Monster Respawn Time"
+      ],
+      "ability_tokens": [
+        "Blue Bomb+",
+        "Impale"
+      ],
+      "likes": [
+        "Rose Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Dandelion Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/20d2ed8ae7a87173d399cc516014e622.webp"
+    },
+    {
+      "id": "windy-bee",
+      "name_en": "Windy Bee",
+      "name_ko": "바람벌",
+      "rarity": "Event",
+      "color": "Colorless",
+      "stats": {
+        "energy": 20,
+        "speed": 19.6,
+        "attack": 3,
+        "gather_amount": "10 Pollen",
+        "gather_time": "3 s",
+        "convert_amount": "180 Honey",
+        "convert_time": "2 s",
+        "other": "-"
+      },
+      "gifted_bonus": [
+        "+15% Instant White Conversion, x2 Boosts From Clouds"
+      ],
+      "ability_tokens": [
+        "White Boost",
+        "Rain Cloud",
+        "Tornado"
+      ],
+      "likes": [
+        "Coconut Field",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Strawberry Field",
+        "Bamboo Field"
+      ],
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/windy-bee/",
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/bf84eb6f6fc08228bc90781a307f8fb8.webp"
+    }
+  ],
+  "source_url": "https://beeswarmsimulatorwiki.com/wiki/bees/"
+}
