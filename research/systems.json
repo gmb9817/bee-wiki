@@ -61,7 +61,8 @@
       "links": [
         "bees",
         "gear/beequips",
-        "mobs"
+        "mobs",
+        "tools/bee-level"
       ],
       "source_urls": [
         "https://beeswarmsimulatorwiki.com/wiki/bees/",

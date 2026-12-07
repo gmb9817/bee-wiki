@@ -1,0 +1,12 @@
+{
+  "checked": "2026-12-07",
+  "bond_per_level_up": [10, 40, 200, 750, 4000, 15000, 60000, 270000, 450000, 1200000, 2000000, 4000000, 7000000, 15000000, 120000000, 450000000, 1900000000, 7500000000, 15000000000, 475000000000, 4500000000000, 95000000000000, 900000000000000, 9000000000000000],
+  "treat_bond": 10,
+  "maximum_treat_price_honey": 10000,
+  "maximum_treat_bond_percent": 133,
+  "source_urls": [
+    "https://beeswarmsimulatorwiki.com/wiki/bond/",
+    "https://beeswarmsimulatorwiki.com/wiki/treat-shop/",
+    "https://bss-tools.com/tools/bond-calculator"
+  ]
+}

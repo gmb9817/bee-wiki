@@ -25,6 +25,8 @@ NAV = {
     "fields": ("밭", "field"),
     "mobs": ("몹과 보스", "mob"),
     "planters": ("화분과 넥타", "planter"),
+    "tools": ("도구", "calculator"),
+    "macro": ("매크로", "automation"),
     "guides": ("꿀팁", "tip"),
 }
 RARITY = {"Common": "일반", "Rare": "희귀", "Epic": "에픽", "Legendary": "전설", "Mythic": "신화", "Event": "이벤트"}
@@ -262,6 +264,7 @@ class Wiki:
         js = page.relative("assets/wiki.js")
         index = page.relative("assets/search-index.js")
         search_script = f'<script defer src="{index}"></script>' if page.route == "search" else ""
+        tool_script = f'<script defer src="{page.relative("assets/bee-level.js")}"></script>' if page.route == "tools/bee-level" else ""
         search_path = page.relative(self.pages["search"].path)
         image = page.relative("bee-swarm.jpg")
         about = self.link(page, "sources", "출처와 확인 기준")
@@ -274,7 +277,7 @@ class Wiki:
 <meta name="theme-color" content="#fffdf7">
 <title>{h(title)}</title>
 <link rel="stylesheet" href="{css}">
-{search_script}<script defer src="{js}"></script>
+{search_script}<script defer src="{js}"></script>{tool_script}
 </head>
 <body>
 {self.icons}
@@ -950,6 +953,73 @@ def build_system_guides(wiki):
     return pages
 
 
+def add_tools(wiki):
+    page = wiki.add("tools/bee-level", "벌 레벨업 계산기", "tools", english="Bee Level Calculator",
+                    aliases=("유대감 계산기", "간식 계산기", "꿀 계산", "Bond Calculator", "Treat"),
+                    subtitle="현재 레벨부터 목표까지 필요한 간식과 꿀")
+    data = load("bee-levels")
+    levels = data["bond_per_level_up"]
+    choices = []
+    for selected in (9, 10):
+        choices.append("".join(f'<option value="{level}"{" selected" if level == selected else ""}>{level}레벨</option>'
+                               for level in range(1, len(levels) + 2)))
+    bonus_max = data["maximum_treat_bond_percent"]
+    selector = "".join(f'<option value="{percent}">{percent}%</option>' for percent in range(100, bonus_max + 1))
+    bonds = ",".join(map(str, levels))
+    cost = number(data["maximum_treat_price_honey"])
+    form = f'''<form class="level-calculator" data-level-calculator data-bond="{bonds}" data-treat-bond="{data['treat_bond']}" data-shop-price="{data['maximum_treat_price_honey']}">
+      <div class="calculator-inputs">
+        <label>현재 레벨<select name="current">{choices[0]}</select></label>
+        <label>목표 레벨<select name="target">{choices[1]}</select></label>
+        <label>벌 수<input type="number" name="bees" value="1" min="1" max="50" step="1" required></label>
+        <label>간식 유대감 배율<select name="bonus">{selector}</select></label>
+        <label>현재 레벨에서 쌓은 유대감<input type="text" name="progress" inputmode="numeric" value="0" maxlength="24" aria-describedby="level-progress-note"></label>
+        <label>보유 간식<input type="text" name="owned" inputmode="numeric" value="0" maxlength="24"></label>
+      </div>
+      <p id="level-progress-note" class="status"></p>
+      <button type="submit" class="calculator-button">계산하기</button>
+    </form>
+    <p id="level-status" class="status" role="status"></p>
+    <div id="level-result" class="calculator-result" aria-live="polite" aria-atomic="true" hidden>
+      <dl class="facts">
+        <div><dt>벌 한 마리에 더 필요한 유대감</dt><dd><output data-result="bond"></output></dd></div>
+        <div><dt>벌 한 마리당 간식</dt><dd><output data-result="perBee"></output>개</dd></div>
+        <div><dt>전체 필요 간식</dt><dd><output data-result="treats"></output>개</dd></div>
+        <div><dt>추가 구매할 간식</dt><dd><output data-result="buy"></output>개</dd></div>
+        <div><dt>추가 구매 비용</dt><dd><output data-result="honey"></output> 꿀</dd></div>
+      </dl>
+    </div>
+    <noscript><p>계산기를 쓰려면 브라우저에서 JavaScript를 켜줘. 아래 표는 바로 읽을 수 있어.</p></noscript>
+    <p class="status">벌 여러 마리를 계산할 때는 시작 레벨과 진행도가 모두 같다고 가정해. 일반 간식 한 개당 유대감 10, 구매 비용은 상점 최고 단가인 {cost} 꿀 기준이야.</p>
+    <p class="status">간식 유대감 배율은 게임의 Bond from Treats 수치를 써. 예를 들어 영재 강아지벌의 +20%만 적용되면 120%야.</p>'''
+    table_rows = ([h(f"{level} → {level + 1}"), h(number(bond)), h(number(bond // data["treat_bond"])),
+                   h(number(bond // data["treat_bond"] * data["maximum_treat_price_honey"]))]
+                  for level, bond in enumerate(levels, 1))
+    page.body = section("벌 레벨업 계산기", form) + section(
+        "레벨별 기준표", table(("레벨 구간", "구간 유대감", "간식 · 100%", "꿀 · 상점 최고 단가"), table_rows, "레벨별 필요 유대감")
+    ) + source_block(*data["source_urls"])
+    overview = wiki.pages["tools"]
+    overview.body = section("계산기", '<ul class="entry-list">' + wiki.row(overview, page.route, page.subtitle) + "</ul>")
+
+
+def add_macro(wiki):
+    overview = wiki.pages["macro"]
+    data = load("macro")
+    for article in data["articles"]:
+        route = "macro/" + article["id"]
+        page = wiki.add(route, article["title"], "macro", subtitle=article["summary"], aliases=tuple(article["aliases"]),
+                        keywords="Natro AutoHotkey " + " ".join(item["body"] for item in article["sections"]))
+        sections = []
+        for item in article["sections"]:
+            links = " · ".join(f'<a href="{attr_url(url)}">{h(label)}</a>' for label, url in item["sources"])
+            notes = f'<p class="source-line">참고 {links}</p>' if links else ""
+            sections.append(section(item["title"], f'<p class="prose">{h(item["body"])}</p>' + notes))
+        page.body = '<p class="status">Natro ' + h(data["version"]) + ' 기준</p>' + "".join(sections)
+    links = "".join(wiki.row(overview, "macro/" + item["id"], item["summary"]) for item in data["articles"])
+    overview.body = section("Natro 매크로", '<ul class="entry-list">' + links + "</ul>")
+    overview.body += '<p class="source-line">확인 버전 ' + h(data["version"]) + ' · 확인일 ' + h(data["checked"]) + '</p>'
+
+
 def register_entities(wiki, quests, bees, gear, fields, planters, encounters):
     for npc, data in quests.items():
         english = NPC_EN[npc]
@@ -1067,6 +1137,8 @@ def main():
         "fields": "밭별 꽃 구성, 넥타, 채집 토큰, 출현 몹을 찾아봐.",
         "mobs": "몹별 출현 위치, 전투 점수, 체력과 처치 보상을 찾아봐.",
         "planters": "화분별 성장 시간과 보상, 밭별 넥타를 확인해.",
+        "tools": "벌 레벨업에 드는 간식과 꿀을 계산해.",
+        "macro": "Natro 매크로의 설정과 상태 로그를 이해해.",
         "guides": "게임 중 막히기 쉬운 부분을 질문별로 찾아봐.",
     }
     for route, description in descriptions.items():
@@ -1078,7 +1150,16 @@ def main():
         bullets([f'<a href="{GAME}">Roblox 공식 게임 페이지 · Onett</a>', '<a href="https://beeswarmsimulatorwiki.com/">Bee Swarm Simulator Wiki</a>',
                  '<a href="https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki">Bee Swarm Simulator Fandom Wiki</a>',
                  '<a href="https://bssmeta.org/about">BSSMeta</a>',
+                 '<a href="https://namu.moe/w/Bee%20Swarm%20Simulator">나무위키 · 벌떼 시뮬레이터</a>',
+                 '<a href="https://namu.moe/w/Bee%20Swarm%20Simulator/NPC">나무위키 · NPC와 퀘스트</a>',
+                 '<a href="https://www.reddit.com/r/BeeSwarmSimulator/comments/1vwjfsa/guides_tips_and_frequently_asked_questions/">Reddit · 커뮤니티 가이드와 질문</a>',
+                 '<a href="https://github.com/NatroTeam/NatroMacro">Natro Team · 공식 배포와 사용 안내</a>',
                  '<a href="https://creativecommons.org/licenses/by-sa/4.0/">위키 자료 라이선스 CC BY-SA 4.0</a>']))
+    sources.body += section("자료 확인 방식", bullets([
+        "한국어 이름과 표현은 나무위키의 관련 문서를 참고하고, 검색할 수 있도록 영문 이름도 함께 적어.",
+        "퀘스트 보상이나 계산기 수치는 해외 위키의 표를 비교하고, 값이 다른 경우 해당 페이지에 차이를 표시해.",
+        "Reddit 글과 매크로 이슈는 사용 환경과 버전이 달라질 수 있으므로 사례로 인용해. 매크로 기능과 메뉴는 공식 릴리스와 해당 버전의 코드를 먼저 확인해.",
+    ]))
     add_special(wiki)
     quests = load("quests")["npcs"]
     bee_directory = load("bees")
@@ -1095,6 +1176,8 @@ def main():
     add_mobs(wiki, fields, encounters, quests)
     add_planters(wiki, planters)
     add_guides(wiki, GUIDES, load("activities"))
+    add_tools(wiki)
+    add_macro(wiki)
     systems = build_system_guides(wiki)
     links = "".join(f'<li><a href="{h(home.relative(page.path))}">{h(page.title)}<small>{h(page.subtitle)}</small>{icon("arrow")}</a></li>' for page in systems)
     home.body = section("게임 시스템", f'<ul class="guide-list">{links}</ul>')
