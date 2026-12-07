@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fffdf7">
 <title>벌 레벨업 계산기 · 벌심 위키</title>
-<link rel="stylesheet" href="../../assets/wiki.css?v=95cc72e95abd">
-<script defer src="../../assets/wiki.js"></script><script defer src="../../assets/bee-level.js"></script>
+<link rel="stylesheet" href="../../assets/wiki.css?v=4e9fed2d9f6e">
+<script defer src="../../assets/wiki.js"></script><script defer src="../../assets/bee-level.js?v=f3caee4711a8"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -47,29 +47,85 @@
     <h1 class="visually-hidden">벌 레벨업 계산기</h1>
     <section class="section"><h2>벌 레벨업 계산기</h2><form class="level-calculator" data-level-calculator data-bond="10,40,200,750,4000,15000,60000,270000,450000,1200000,2000000,4000000,7000000,15000000,120000000,450000000,1900000000,7500000000,15000000000,475000000000,4500000000000,95000000000000,900000000000000,9000000000000000" data-treat-bond="10" data-shop-price="10000">
       <div class="calculator-inputs">
+        <label class="calculator-bee">벌 종류<select name="bee"><optgroup label="일반"><option value="basic-bee" data-favorite="sunflower-seed">기본벌 · Basic Bee</option></optgroup><optgroup label="희귀"><option value="bomber-bee" data-favorite="sunflower-seed">폭탄 벌 · Bomber Bee</option><option value="brave-bee" data-favorite="pineapple">용감한 벌 · Brave Bee</option><option value="bumble-bee" data-favorite="blueberry">호박벌 · Bumble Bee</option><option value="cool-bee" data-favorite="blueberry">쿨한 벌 · Cool Bee</option><option value="hasty-bee" data-favorite="pineapple">바쁜 벌 · Hasty Bee</option><option value="looker-bee" data-favorite="sunflower-seed">관찰자 벌 · Looker Bee</option><option value="rad-bee" data-favorite="strawberry">멋쟁이 벌 · Rad Bee</option><option value="rascal-bee" data-favorite="strawberry">악동벌 · Rascal Bee</option><option value="stubborn-bee" data-favorite="strawberry">고집쟁이 벌 · Stubborn Bee</option></optgroup><optgroup label="에픽"><option value="bubble-bee" data-favorite="blueberry">물방울 벌 · Bubble Bee</option><option value="bucko-bee" data-favorite="blueberry">벅코 벌 · Bucko Bee</option><option value="commander-bee" data-favorite="sunflower-seed">지휘관 벌 · Commander Bee</option><option value="demo-bee" data-favorite="sunflower-seed">폭파 벌 · Demo Bee</option><option value="exhausted-bee" data-favorite="pineapple">지친 벌 · Exhausted Bee</option><option value="fire-bee" data-favorite="pineapple">불꽃 벌 · Fire Bee</option><option value="frosty-bee" data-favorite="blueberry">얼음 벌 · Frosty Bee</option><option value="honey-bee" data-favorite="pineapple">꿀벌 · Honey Bee</option><option value="rage-bee" data-favorite="strawberry">분노 벌 · Rage Bee</option><option value="riley-bee" data-favorite="strawberry">라일리 벌 · Riley Bee</option><option value="shocked-bee" data-favorite="pineapple">충격 벌 · Shocked Bee</option></optgroup><optgroup label="전설"><option value="baby-bee" data-favorite="strawberry">아기 벌 · Baby Bee</option><option value="carpenter-bee" data-favorite="sunflower-seed">목수 벌 · Carpenter Bee</option><option value="demon-bee" data-favorite="pineapple">악마 벌 · Demon Bee</option><option value="diamond-bee" data-favorite="blueberry">다이아몬드 벌 · Diamond Bee</option><option value="lion-bee" data-favorite="pineapple">사자 벌 · Lion Bee</option><option value="music-bee" data-favorite="blueberry">음악 벌 · Music Bee</option><option value="ninja-bee" data-favorite="sunflower-seed">닌자 벌 · Ninja Bee</option><option value="shy-bee" data-favorite="strawberry">부끄부끄 벌 · Shy Bee</option></optgroup><optgroup label="신화"><option value="buoyant-bee" data-favorite="blueberry">풍선 벌 · Buoyant Bee</option><option value="fuzzy-bee" data-favorite="pineapple">퍼지벌 · Fuzzy Bee</option><option value="precise-bee" data-favorite="sunflower-seed">정확한 벌 · Precise Bee</option><option value="spicy-bee" data-favorite="strawberry">매운 벌 · Spicy Bee</option><option value="tadpole-bee" data-favorite="blueberry">올챙이벌 · Tadpole Bee</option><option value="vector-bee" data-favorite="sunflower-seed">벡터 벌 · Vector Bee</option></optgroup><optgroup label="이벤트"><option value="bear-bee" data-favorite="">곰벌 · Bear Bee</option><option value="cobalt-bee" data-favorite="">코발트벌 · Cobalt Bee</option><option value="crimson-bee" data-favorite="">진홍벌 · Crimson Bee</option><option value="digital-bee" data-favorite="">디지털벌 · Digital Bee</option><option value="festive-bee" data-favorite="">축제벌 · Festive Bee</option><option value="gummy-bee" data-favorite="">구미벌 · Gummy Bee</option><option value="photon-bee" data-favorite="">광자벌 · Photon Bee</option><option value="puppy-bee" data-favorite="">강아지벌 · Puppy Bee</option><option value="tabby-bee" data-favorite="">고양이벌 · Tabby Bee</option><option value="vicious-bee" data-favorite="">사악한 벌 · Vicious Bee</option><option value="windy-bee" data-favorite="">바람벌 · Windy Bee</option></optgroup></select></label>
         <label>현재 레벨<select name="current"><option value="1">1레벨</option><option value="2">2레벨</option><option value="3">3레벨</option><option value="4">4레벨</option><option value="5">5레벨</option><option value="6">6레벨</option><option value="7">7레벨</option><option value="8">8레벨</option><option value="9" selected>9레벨</option><option value="10">10레벨</option><option value="11">11레벨</option><option value="12">12레벨</option><option value="13">13레벨</option><option value="14">14레벨</option><option value="15">15레벨</option><option value="16">16레벨</option><option value="17">17레벨</option><option value="18">18레벨</option><option value="19">19레벨</option><option value="20">20레벨</option><option value="21">21레벨</option><option value="22">22레벨</option><option value="23">23레벨</option><option value="24">24레벨</option><option value="25">25레벨</option></select></label>
         <label>목표 레벨<select name="target"><option value="1">1레벨</option><option value="2">2레벨</option><option value="3">3레벨</option><option value="4">4레벨</option><option value="5">5레벨</option><option value="6">6레벨</option><option value="7">7레벨</option><option value="8">8레벨</option><option value="9">9레벨</option><option value="10" selected>10레벨</option><option value="11">11레벨</option><option value="12">12레벨</option><option value="13">13레벨</option><option value="14">14레벨</option><option value="15">15레벨</option><option value="16">16레벨</option><option value="17">17레벨</option><option value="18">18레벨</option><option value="19">19레벨</option><option value="20">20레벨</option><option value="21">21레벨</option><option value="22">22레벨</option><option value="23">23레벨</option><option value="24">24레벨</option><option value="25">25레벨</option></select></label>
-        <label>벌 수<input type="number" name="bees" value="1" min="1" max="50" step="1" required></label>
         <label>간식 유대감 배율<select name="bonus"><option value="100">100%</option><option value="101">101%</option><option value="102">102%</option><option value="103">103%</option><option value="104">104%</option><option value="105">105%</option><option value="106">106%</option><option value="107">107%</option><option value="108">108%</option><option value="109">109%</option><option value="110">110%</option><option value="111">111%</option><option value="112">112%</option><option value="113">113%</option><option value="114">114%</option><option value="115">115%</option><option value="116">116%</option><option value="117">117%</option><option value="118">118%</option><option value="119">119%</option><option value="120">120%</option><option value="121">121%</option><option value="122">122%</option><option value="123">123%</option><option value="124">124%</option><option value="125">125%</option><option value="126">126%</option><option value="127">127%</option><option value="128">128%</option><option value="129">129%</option><option value="130">130%</option><option value="131">131%</option><option value="132">132%</option><option value="133">133%</option></select></label>
         <label>현재 레벨에서 쌓은 유대감<input type="text" name="progress" inputmode="numeric" value="0" maxlength="24" aria-describedby="level-progress-note"></label>
-        <label>보유 간식<input type="text" name="owned" inputmode="numeric" value="0" maxlength="24"></label>
       </div>
       <p id="level-progress-note" class="status"></p>
-      <button type="submit" class="calculator-button">계산하기</button>
+      <p id="level-status" class="status" role="status"></p>
+      <div class="feeding-layout">
+        <fieldset class="feed-list">
+          <legend>먹일 간식</legend>
+          <div class="feed-columns"><span>간식 · 1개 유대감</span><span>수량</span><span>획득 유대감</span></div>
+          <ul><li class="feed-row" data-feed="treat" data-name="일반 간식" data-unit-bond="10">
+          <label for="feed-treat">일반 간식<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-treat" name="treat" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="일반 간식로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="blueberry" data-name="블루베리" data-unit-bond="25">
+          <label for="feed-blueberry">블루베리<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-blueberry" name="blueberry" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="블루베리로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="strawberry" data-name="딸기" data-unit-bond="25">
+          <label for="feed-strawberry">딸기<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-strawberry" name="strawberry" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="딸기로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="pineapple" data-name="파인애플" data-unit-bond="25">
+          <label for="feed-pineapple">파인애플<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-pineapple" name="pineapple" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="파인애플로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="sunflower-seed" data-name="해바라기씨" data-unit-bond="25">
+          <label for="feed-sunflower-seed">해바라기씨<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-sunflower-seed" name="sunflower-seed" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="해바라기씨로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="neonberry" data-name="네온베리" data-unit-bond="500">
+          <label for="feed-neonberry">네온베리<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-neonberry" name="neonberry" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="네온베리로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="bitterberry" data-name="비터베리" data-unit-bond="100">
+          <label for="feed-bitterberry">비터베리<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-bitterberry" name="bitterberry" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="비터베리로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="moon-charm" data-name="문 참" data-unit-bond="250">
+          <label for="feed-moon-charm">문 참<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-moon-charm" name="moon-charm" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="문 참로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="gingerbread-bear" data-name="진저브레드 베어" data-unit-bond="250">
+          <label for="feed-gingerbread-bear">진저브레드 베어<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-gingerbread-bear" name="gingerbread-bear" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="진저브레드 베어로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="aged-gingerbread-bear" data-name="숙성 진저브레드 베어" data-unit-bond="500">
+          <label for="feed-aged-gingerbread-bear">숙성 진저브레드 베어<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-aged-gingerbread-bear" name="aged-gingerbread-bear" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="숙성 진저브레드 베어로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="atomic-treat" data-name="아토믹 트릿" data-unit-bond="1000">
+          <label for="feed-atomic-treat">아토믹 트릿<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-atomic-treat" name="atomic-treat" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="아토믹 트릿로 얻는 유대감">0</output>
+        </li><li class="feed-row" data-feed="star-treat" data-name="스타 트릿" data-unit-bond="1000">
+          <label for="feed-star-treat">스타 트릿<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-star-treat" name="star-treat" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="스타 트릿로 얻는 유대감">0</output>
+        </li></ul>
+        </fieldset>
+        <div id="level-result" class="calculator-result" aria-live="polite" aria-atomic="true" hidden>
+          <h3>예상 결과</h3>
+          <dl class="facts">
+            <div><dt>간식으로 얻는 유대감</dt><dd><output data-result="gain"></output></dd></div>
+            <div><dt>예상 도달 레벨</dt><dd><output data-result="level"></output></dd></div>
+            <div><dt>예상 유대감 진행도</dt><dd><output data-result="progress"></output></dd></div>
+            <div><dt>다음 레벨까지</dt><dd><output data-result="next"></output></dd></div>
+            <div><dt>목표 레벨까지</dt><dd><output data-result="target"></output></dd></div>
+            <div><dt>목표까지 추가 일반 간식</dt><dd><output data-result="treats"></output>개</dd></div>
+            <div><dt>추가 간식 구매 비용</dt><dd><output data-result="honey"></output> 꿀</dd></div>
+          </dl>
+        </div>
+      </div>
     </form>
-    <p id="level-status" class="status" role="status"></p>
-    <div id="level-result" class="calculator-result" aria-live="polite" aria-atomic="true" hidden>
-      <dl class="facts">
-        <div><dt>벌 한 마리에 더 필요한 유대감</dt><dd><output data-result="bond"></output></dd></div>
-        <div><dt>벌 한 마리당 간식</dt><dd><output data-result="perBee"></output>개</dd></div>
-        <div><dt>전체 필요 간식</dt><dd><output data-result="treats"></output>개</dd></div>
-        <div><dt>추가 구매할 간식</dt><dd><output data-result="buy"></output>개</dd></div>
-        <div><dt>추가 구매 비용</dt><dd><output data-result="honey"></output> 꿀</dd></div>
-      </dl>
-    </div>
     <noscript><p>계산 기능에는 JavaScript가 필요하다. 레벨별 기준표는 아래에 있다.</p></noscript>
-    <p class="status">여러 마리를 계산할 때는 시작 레벨과 유대감 진행도가 모두 같다고 가정한다. 일반 간식은 1개당 유대감 10이며, 구매 비용은 상점 최고 단가인 10,000 꿀을 기준으로 한다.</p>
-    <p class="status">간식 유대감 배율에는 게임의 Bond from Treats 값을 입력한다. 영재 강아지벌의 +20%만 적용되는 경우 120%다.</p></section><section class="section"><h2>레벨별 기준표</h2><div class="table-wrap" role="region" aria-label="레벨별 필요 유대감" tabindex="0"><table><caption class="visually-hidden">레벨별 필요 유대감</caption><thead><tr><th scope="col">레벨 구간</th><th scope="col">구간 유대감</th><th scope="col">간식 · 100%</th><th scope="col">꿀 · 상점 최고 단가</th></tr></thead><tbody><tr><td>1 → 2</td><td>10</td><td>1</td><td>10,000</td></tr><tr><td>2 → 3</td><td>40</td><td>4</td><td>40,000</td></tr><tr><td>3 → 4</td><td>200</td><td>20</td><td>200,000</td></tr><tr><td>4 → 5</td><td>750</td><td>75</td><td>750,000</td></tr><tr><td>5 → 6</td><td>4,000</td><td>400</td><td>4,000,000</td></tr><tr><td>6 → 7</td><td>15,000</td><td>1,500</td><td>15,000,000</td></tr><tr><td>7 → 8</td><td>60,000</td><td>6,000</td><td>60,000,000</td></tr><tr><td>8 → 9</td><td>270,000</td><td>27,000</td><td>270,000,000</td></tr><tr><td>9 → 10</td><td>450,000</td><td>45,000</td><td>450,000,000</td></tr><tr><td>10 → 11</td><td>1,200,000</td><td>120,000</td><td>1,200,000,000</td></tr><tr><td>11 → 12</td><td>2,000,000</td><td>200,000</td><td>2,000,000,000</td></tr><tr><td>12 → 13</td><td>4,000,000</td><td>400,000</td><td>4,000,000,000</td></tr><tr><td>13 → 14</td><td>7,000,000</td><td>700,000</td><td>7,000,000,000</td></tr><tr><td>14 → 15</td><td>15,000,000</td><td>1,500,000</td><td>15,000,000,000</td></tr><tr><td>15 → 16</td><td>120,000,000</td><td>12,000,000</td><td>120,000,000,000</td></tr><tr><td>16 → 17</td><td>450,000,000</td><td>45,000,000</td><td>450,000,000,000</td></tr><tr><td>17 → 18</td><td>1,900,000,000</td><td>190,000,000</td><td>1,900,000,000,000</td></tr><tr><td>18 → 19</td><td>7,500,000,000</td><td>750,000,000</td><td>7,500,000,000,000</td></tr><tr><td>19 → 20</td><td>15,000,000,000</td><td>1,500,000,000</td><td>15,000,000,000,000</td></tr><tr><td>20 → 21</td><td>475,000,000,000</td><td>47,500,000,000</td><td>475,000,000,000,000</td></tr><tr><td>21 → 22</td><td>4,500,000,000,000</td><td>450,000,000,000</td><td>4,500,000,000,000,000</td></tr><tr><td>22 → 23</td><td>95,000,000,000,000</td><td>9,500,000,000,000</td><td>95,000,000,000,000,000</td></tr><tr><td>23 → 24</td><td>900,000,000,000,000</td><td>90,000,000,000,000</td><td>900,000,000,000,000,000</td></tr><tr><td>24 → 25</td><td>9,000,000,000,000,000</td><td>900,000,000,000,000</td><td>9,000,000,000,000,000,000</td></tr></tbody></table></div></section>
+    <p class="status">선호 먹이는 기본 유대감의 두 배를 지급한다. 간식 유대감 배율에는 게임의 Bond from Treats 값을 입력한다. 영재화·돌연변이 효과는 레벨 계산에 포함되지 않는다.</p>
+    <p class="status">추가 구매 비용은 목표까지 남은 유대감을 일반 간식으로 채울 경우의 금액이며, 상점 최고 단가 10,000 꿀을 기준으로 한다.</p></section><section class="section"><h2>레벨별 기준표</h2><div class="table-wrap" role="region" aria-label="레벨별 필요 유대감" tabindex="0"><table><caption class="visually-hidden">레벨별 필요 유대감</caption><thead><tr><th scope="col">레벨 구간</th><th scope="col">구간 유대감</th><th scope="col">간식 · 100%</th><th scope="col">꿀 · 상점 최고 단가</th></tr></thead><tbody><tr><td>1 → 2</td><td>10</td><td>1</td><td>10,000</td></tr><tr><td>2 → 3</td><td>40</td><td>4</td><td>40,000</td></tr><tr><td>3 → 4</td><td>200</td><td>20</td><td>200,000</td></tr><tr><td>4 → 5</td><td>750</td><td>75</td><td>750,000</td></tr><tr><td>5 → 6</td><td>4,000</td><td>400</td><td>4,000,000</td></tr><tr><td>6 → 7</td><td>15,000</td><td>1,500</td><td>15,000,000</td></tr><tr><td>7 → 8</td><td>60,000</td><td>6,000</td><td>60,000,000</td></tr><tr><td>8 → 9</td><td>270,000</td><td>27,000</td><td>270,000,000</td></tr><tr><td>9 → 10</td><td>450,000</td><td>45,000</td><td>450,000,000</td></tr><tr><td>10 → 11</td><td>1,200,000</td><td>120,000</td><td>1,200,000,000</td></tr><tr><td>11 → 12</td><td>2,000,000</td><td>200,000</td><td>2,000,000,000</td></tr><tr><td>12 → 13</td><td>4,000,000</td><td>400,000</td><td>4,000,000,000</td></tr><tr><td>13 → 14</td><td>7,000,000</td><td>700,000</td><td>7,000,000,000</td></tr><tr><td>14 → 15</td><td>15,000,000</td><td>1,500,000</td><td>15,000,000,000</td></tr><tr><td>15 → 16</td><td>120,000,000</td><td>12,000,000</td><td>120,000,000,000</td></tr><tr><td>16 → 17</td><td>450,000,000</td><td>45,000,000</td><td>450,000,000,000</td></tr><tr><td>17 → 18</td><td>1,900,000,000</td><td>190,000,000</td><td>1,900,000,000,000</td></tr><tr><td>18 → 19</td><td>7,500,000,000</td><td>750,000,000</td><td>7,500,000,000,000</td></tr><tr><td>19 → 20</td><td>15,000,000,000</td><td>1,500,000,000</td><td>15,000,000,000,000</td></tr><tr><td>20 → 21</td><td>475,000,000,000</td><td>47,500,000,000</td><td>475,000,000,000,000</td></tr><tr><td>21 → 22</td><td>4,500,000,000,000</td><td>450,000,000,000</td><td>4,500,000,000,000,000</td></tr><tr><td>22 → 23</td><td>95,000,000,000,000</td><td>9,500,000,000,000</td><td>95,000,000,000,000,000</td></tr><tr><td>23 → 24</td><td>900,000,000,000,000</td><td>90,000,000,000,000</td><td>900,000,000,000,000,000</td></tr><tr><td>24 → 25</td><td>9,000,000,000,000,000</td><td>900,000,000,000,000</td><td>9,000,000,000,000,000,000</td></tr></tbody></table></div></section>
     <footer class="footer">벌떼 시뮬레이터 비공식 한국어 팬 위키</footer>
   </main>
 </div>

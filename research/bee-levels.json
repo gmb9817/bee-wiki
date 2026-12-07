@@ -4,9 +4,25 @@
   "treat_bond": 10,
   "maximum_treat_price_honey": 10000,
   "maximum_treat_bond_percent": 133,
+  "treats": [
+    {"name_en": "Treat", "name_ko": "일반 간식", "bond": 10},
+    {"name_en": "Blueberry", "name_ko": "블루베리", "bond": 25},
+    {"name_en": "Strawberry", "name_ko": "딸기", "bond": 25},
+    {"name_en": "Pineapple", "name_ko": "파인애플", "bond": 25},
+    {"name_en": "Sunflower Seed", "name_ko": "해바라기씨", "bond": 25},
+    {"name_en": "Neonberry", "name_ko": "네온베리", "bond": 500},
+    {"name_en": "Bitterberry", "name_ko": "비터베리", "bond": 100},
+    {"name_en": "Moon Charm", "name_ko": "문 참", "bond": 250},
+    {"name_en": "Gingerbread Bear", "name_ko": "진저브레드 베어", "bond": 250},
+    {"name_en": "Aged Gingerbread Bear", "name_ko": "숙성 진저브레드 베어", "bond": 500},
+    {"name_en": "Atomic Treat", "name_ko": "아토믹 트릿", "bond": 1000},
+    {"name_en": "Star Treat", "name_ko": "스타 트릿", "bond": 1000}
+  ],
   "source_urls": [
     "https://beeswarmsimulatorwiki.com/wiki/bond/",
     "https://beeswarmsimulatorwiki.com/wiki/treat-shop/",
-    "https://bss-tools.com/tools/bond-calculator"
+    "https://bss-tools.com/tools/bond-calculator",
+    "https://beeswarmsimulatorwiki.com/wiki/items/#Bee_Treats",
+    "https://beeswarmsimulatorwiki.com/wiki/system-page/#Bond_From_Treats"
   ]
 }

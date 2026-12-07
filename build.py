@@ -203,6 +203,11 @@ def attr_url(url):
     return h(url) if urlsplit(url).scheme == "https" else ""
 
 
+def versioned_asset(path):
+    content = (ROOT / path).read_text(encoding="utf-8").encode("utf-8")
+    return path + "?v=" + sha256(content).hexdigest()[:12]
+
+
 @dataclass
 class Page:
     route: str
@@ -230,8 +235,8 @@ class Wiki:
         self.entities = {}
         self.source_routes = {}
         self.icons = (ASSETS / "icons.inc").read_text(encoding="utf-8")
-        css_bytes = (ASSETS / "wiki.css").read_text(encoding="utf-8").encode("utf-8")
-        self.stylesheet_url = "assets/wiki.css?v=" + sha256(css_bytes).hexdigest()[:12]
+        self.stylesheet_url = versioned_asset("assets/wiki.css")
+        self.level_script_url = versioned_asset("assets/bee-level.js")
 
     def add(self, route, title, section, **kwargs):
         if route in self.pages:
@@ -297,7 +302,7 @@ class Wiki:
         js = page.relative("assets/wiki.js")
         index = page.relative("assets/search-index.js")
         search_script = f'<script defer src="{index}"></script>' if page.route == "search" else ""
-        tool_script = f'<script defer src="{page.relative("assets/bee-level.js")}"></script>' if page.route == "tools/bee-level" else ""
+        tool_script = f'<script defer src="{page.relative(self.level_script_url)}"></script>' if page.route == "tools/bee-level" else ""
         search_path = page.relative(self.pages["search"].path)
         image = page.relative("bee-swarm.jpg")
         title = f"{page.title} · 벌심 위키" if page.route else "벌심 위키"
@@ -1006,12 +1011,27 @@ def build_system_guides(wiki):
     return pages
 
 
-def add_tools(wiki):
+def add_tools(wiki, bees):
     page = wiki.add("tools/bee-level", "벌 레벨업 계산기", "tools", english="Bee Level Calculator",
-                    aliases=("유대감 계산기", "간식 계산기", "꿀 계산", "Bond Calculator", "Treat"),
-                    subtitle="현재 레벨부터 목표까지 필요한 간식과 꿀")
+                    aliases=("유대감 계산기", "먹이 계산기", "간식 계산기", "Bond Calculator", "선호 먹이"),
+                    subtitle="벌 한 마리의 먹이 조합과 도달 레벨")
     data = load("bee-levels")
     levels = data["bond_per_level_up"]
+    bee_groups = defaultdict(list)
+    for bee in bees:
+        favorite = slug(singular(bee.get("favorite_treat_en", "")))
+        bee_groups[RARITY.get(bee["rarity"], bee["rarity"])].append(
+            f'<option value="{h(bee["id"])}" data-favorite="{h(favorite)}">{h(bee["name_ko"])} · {h(bee["name_en"])}</option>')
+    bee_selector = "".join(f'<optgroup label="{h(rarity)}">{"".join(options)}</optgroup>' for rarity, options in bee_groups.items())
+    feed_rows = []
+    for treat in data["treats"]:
+        key = slug(treat["name_en"])
+        name = h(treat["name_ko"])
+        feed_rows.append(f'''<li class="feed-row" data-feed="{h(key)}" data-name="{name}" data-unit-bond="{treat["bond"]}">
+          <label for="feed-{h(key)}">{name}<small data-feed-unit></small><small class="feed-favorite" data-favorite-label hidden>선호 먹이</small></label>
+          <input id="feed-{h(key)}" name="{h(key)}" type="text" inputmode="numeric" maxlength="24" placeholder="0">
+          <output data-feed-gain aria-label="{name}로 얻는 유대감">0</output>
+        </li>''')
     choices = []
     for selected in (9, 10):
         choices.append("".join(f'<option value="{level}"{" selected" if level == selected else ""}>{level}레벨</option>'
@@ -1022,29 +1042,37 @@ def add_tools(wiki):
     cost = number(data["maximum_treat_price_honey"])
     form = f'''<form class="level-calculator" data-level-calculator data-bond="{bonds}" data-treat-bond="{data['treat_bond']}" data-shop-price="{data['maximum_treat_price_honey']}">
       <div class="calculator-inputs">
+        <label class="calculator-bee">벌 종류<select name="bee">{bee_selector}</select></label>
         <label>현재 레벨<select name="current">{choices[0]}</select></label>
         <label>목표 레벨<select name="target">{choices[1]}</select></label>
-        <label>벌 수<input type="number" name="bees" value="1" min="1" max="50" step="1" required></label>
         <label>간식 유대감 배율<select name="bonus">{selector}</select></label>
         <label>현재 레벨에서 쌓은 유대감<input type="text" name="progress" inputmode="numeric" value="0" maxlength="24" aria-describedby="level-progress-note"></label>
-        <label>보유 간식<input type="text" name="owned" inputmode="numeric" value="0" maxlength="24"></label>
       </div>
       <p id="level-progress-note" class="status"></p>
-      <button type="submit" class="calculator-button">계산하기</button>
+      <p id="level-status" class="status" role="status"></p>
+      <div class="feeding-layout">
+        <fieldset class="feed-list">
+          <legend>먹일 간식</legend>
+          <div class="feed-columns"><span>간식 · 1개 유대감</span><span>수량</span><span>획득 유대감</span></div>
+          <ul>{"".join(feed_rows)}</ul>
+        </fieldset>
+        <div id="level-result" class="calculator-result" aria-live="polite" aria-atomic="true" hidden>
+          <h3>예상 결과</h3>
+          <dl class="facts">
+            <div><dt>간식으로 얻는 유대감</dt><dd><output data-result="gain"></output></dd></div>
+            <div><dt>예상 도달 레벨</dt><dd><output data-result="level"></output></dd></div>
+            <div><dt>예상 유대감 진행도</dt><dd><output data-result="progress"></output></dd></div>
+            <div><dt>다음 레벨까지</dt><dd><output data-result="next"></output></dd></div>
+            <div><dt>목표 레벨까지</dt><dd><output data-result="target"></output></dd></div>
+            <div><dt>목표까지 추가 일반 간식</dt><dd><output data-result="treats"></output>개</dd></div>
+            <div><dt>추가 간식 구매 비용</dt><dd><output data-result="honey"></output> 꿀</dd></div>
+          </dl>
+        </div>
+      </div>
     </form>
-    <p id="level-status" class="status" role="status"></p>
-    <div id="level-result" class="calculator-result" aria-live="polite" aria-atomic="true" hidden>
-      <dl class="facts">
-        <div><dt>벌 한 마리에 더 필요한 유대감</dt><dd><output data-result="bond"></output></dd></div>
-        <div><dt>벌 한 마리당 간식</dt><dd><output data-result="perBee"></output>개</dd></div>
-        <div><dt>전체 필요 간식</dt><dd><output data-result="treats"></output>개</dd></div>
-        <div><dt>추가 구매할 간식</dt><dd><output data-result="buy"></output>개</dd></div>
-        <div><dt>추가 구매 비용</dt><dd><output data-result="honey"></output> 꿀</dd></div>
-      </dl>
-    </div>
     <noscript><p>계산 기능에는 JavaScript가 필요하다. 레벨별 기준표는 아래에 있다.</p></noscript>
-    <p class="status">여러 마리를 계산할 때는 시작 레벨과 유대감 진행도가 모두 같다고 가정한다. 일반 간식은 1개당 유대감 10이며, 구매 비용은 상점 최고 단가인 {cost} 꿀을 기준으로 한다.</p>
-    <p class="status">간식 유대감 배율에는 게임의 Bond from Treats 값을 입력한다. 영재 강아지벌의 +20%만 적용되는 경우 120%다.</p>'''
+    <p class="status">선호 먹이는 기본 유대감의 두 배를 지급한다. 간식 유대감 배율에는 게임의 Bond from Treats 값을 입력한다. 영재화·돌연변이 효과는 레벨 계산에 포함되지 않는다.</p>
+    <p class="status">추가 구매 비용은 목표까지 남은 유대감을 일반 간식으로 채울 경우의 금액이며, 상점 최고 단가 {cost} 꿀을 기준으로 한다.</p>'''
     table_rows = ([h(f"{level} → {level + 1}"), h(number(bond)), h(number(bond // data["treat_bond"])),
                    h(number(bond // data["treat_bond"] * data["maximum_treat_price_honey"]))]
                   for level, bond in enumerate(levels, 1))
@@ -1214,7 +1242,7 @@ def main():
     add_fields(wiki, fields, encounters, planters["nectar"], quests)
     add_mobs(wiki, fields, encounters, quests)
     add_planters(wiki, planters)
-    add_tools(wiki)
+    add_tools(wiki, bees)
     add_macro(wiki)
     systems = build_system_guides(wiki)
     add_guides(wiki, load("activities"))
