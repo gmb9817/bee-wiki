@@ -28,7 +28,7 @@ NAV = {
     "gear": ("장비와 재료", "gear"),
     "fields": ("밭", "field"),
     "mobs": ("몹과 보스", "mob"),
-    "planters": ("화분과 넥타", "planter"),
+    "planters": ("화분과 넥타르", "planter"),
     "tools": ("도구", "calculator"),
     "macro": ("매크로", "automation"),
     "guides": ("공략", "tip"),
@@ -40,7 +40,7 @@ GEAR = {
     "Belts": "벨트", "Boots": "부츠", "Amulets": "아뮬렛", "Glider Tools": "활공 도구",
     "Sprinklers": "스프링클러", "Sub-Inventory": "보관함", "Misc. Items": "기타 아이템",
     "Dice": "주사위", "Challenge Passes": "챌린지 입장권", "Bee Treats": "벌 간식",
-    "Drives": "드라이브", "Nectar Vials": "넥타 병", "Balloons": "풍선", "Waxes": "왁스",
+    "Drives": "드라이브", "Nectar Vials": "넥타르 병", "Balloons": "풍선", "Waxes": "왁스",
     "Eggs/Jelly": "알과 젤리", "Non-Event": "상시 비큅", "Beesmas": "비즈마스 비큅",
 }
 NAMES = {
@@ -531,7 +531,7 @@ def field_section(wiki, page, data, extra, mobs, nectars, blooms, quests):
     color = {**COLOR, "Assorted": "혼합"}.get(extra.get("color_en"), extra.get("color_en") or "")
     details = facts([("위치", h(extra.get("location_ko", ""))), ("입장 구역", h(area)), ("밭 색상", h(color)),
                      ("크기", h(display_english_stat(extra.get("dimensions_en")))), ("꽃 칸 수", h(display_english_stat(extra.get("flower_count_en")))),
-                     ("기본 넥타", wiki.link(page, f'planters/nectar/{slug(nectar["type_en"])}') if nectar else ""),
+                     ("기본 넥타르", wiki.link(page, f'planters/nectar/{slug(nectar["type_en"])}') if nectar else ""),
                      ("화분", "사용 가능" if extra["planter_available"] else "사용 불가")])
     colors = ["white", "red", "blue", "total"]
     flowers = table(("꽃 단계", "흰색", "빨강", "파랑", "합계"), (
@@ -1009,7 +1009,7 @@ def add_planters(wiki, data):
                     link = wiki.link(page, f'planters/nectar/{slug(nectar["type_en"])}')
                     bonuses.append(link + " · " + h(boost.split(" from ", 1)[0]))
         known_drops = [d for d in drops if d["planter"] == data_item["id"]]
-        page.body = item_heading(page) + growth + section("구매 재료", rewards(wiki, page, data_item.get("cost", []))) + section("넥타 보너스", bullets(bonuses)) + section("확정 드롭", render_drops(page, known_drops))
+        page.body = item_heading(page) + growth + section("구매 재료", rewards(wiki, page, data_item.get("cost", []))) + section("넥타르 보너스", bullets(bonuses)) + section("확정 드롭", render_drops(page, known_drops))
     overview.body = pills(wiki.link(overview, r) for r in (nectars_page.route, drops_page.route)) + wiki.directory("화분 목록", [("", planter_rows)])
     nectar_rows = []
     for nectar in data["nectar"]:
@@ -1021,7 +1021,7 @@ def add_planters(wiki, data):
             amount, sep, planter = boost.partition(" from ")
             planter_bonus.append(h(amount) + (" · " + wiki.term(page, planter) if sep else ""))
         page.body = section("효과", bullets(h(v) for v in nectar["buffs"])) + section("얻을 수 있는 밭", fields) + section("화분 보너스", bullets(planter_bonus))
-    directory_page(wiki, nectars_page, "넥타 목록", [("", nectar_rows)])
+    directory_page(wiki, nectars_page, "넥타르 목록", [("", nectar_rows)])
     drops_page.body = render_drops(drops_page, drops)
 
 
@@ -1251,7 +1251,7 @@ def register_entities(wiki, quests, bees, gear, fields, planters, encounters):
         wiki.entity(page, record["source_url"])
     for record in planters["nectar"]:
         name = record["type_en"]
-        wiki.add(f"planters/nectar/{slug(name)}", name + " 넥타", "planters", english=name,
+        wiki.add(f"planters/nectar/{slug(name)}", name + " 넥타르", "planters", english=name,
                  keywords=localize(record["fields"]))
 
 
@@ -1263,7 +1263,7 @@ def add_special(wiki):
         ("fields/bloom", "Bloom과 꽃잎", "fields", "꽃잎 색별 출현 지역과 효과", ("핑크 페탈", "분홍 꽃잎", "Pink Petal")),
         ("mobs/stick-bug-challenge", "대벌레 챌린지", "mobs", "다른 플레이어가 개설한 회차에도 참가할 수 있는 10분 제한 보스전", ("스틱버그", "Stick Bug Challenge")),
         ("fields/sprouts", "스프라우트", "fields", "스프라우트 종류별 보상표야.", ("새싹", "Sprout")),
-        ("planters/nectar", "넥타", "planters", "넥타별 효과와 수확 가능한 지역", ("Nectar",)),
+        ("planters/nectar", "넥타르", "planters", "넥타르별 효과와 수확 가능한 지역", ("Nectar",)),
         ("planters/drops", "화분 확정 드롭", "planters", "화분과 밭의 조합별 확정 보상 및 재수확 시간", ("왁스", "글루", "확정 드롭")),
         ("guides/memory-match", "메모리 매치", "guides", "짝 맞추기 기계별 위치와 비용을 정리했어.", ("Memory Match", "메모리 게임")),
         ("guides/wind-shrine", "바람 신사", "guides", "기부 재료별 평판과 꿀", ("Wind Shrine", "바람병")),
@@ -1309,9 +1309,9 @@ def main():
         "quests": "NPC별 퀘스트 목표, 보상, 해금 순서",
         "bees": "희귀도, 색상, 능력과 영재 보너스",
         "gear": "장비 비용, 제작 재료와 비큅 옵션",
-        "fields": "밭별 꽃 구성, 넥타, 채집 토큰과 출현 몹",
+        "fields": "밭별 꽃 구성, 넥타르, 채집 토큰과 출현 몹",
         "mobs": "출현 위치, 전투 점수, 체력과 처치 보상",
-        "planters": "화분별 성장 시간과 수확 보상, 밭별 넥타",
+        "planters": "화분별 성장 시간과 수확 보상, 밭별 넥타르",
         "tools": "벌 레벨업에 필요한 간식과 꿀 계산",
         "macro": "Natro 및 Revolution의 PC·Android 지원 환경과 설정",
         "guides": "성장, 자원 수급, 전투와 수집 공략",
