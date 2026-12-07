@@ -1126,6 +1126,36 @@ def add_play_notes(wiki):
         page.body += "".join(parts)
 
 
+def add_beginner_reference(wiki):
+    collections = load("beginner-reference")["collections"]
+    for collection in collections:
+        route = f'guides/{collection["id"]}'
+        wiki.add(route, collection["title"], "guides", subtitle=collection["summary"], aliases=tuple(collection["aliases"]))
+        for group in collection["groups"]:
+            for entry in group["entries"]:
+                wiki.add(f'{route}/{entry["id"]}', entry["title"], "guides",
+                         aliases=tuple(entry["aliases"]), keywords=" ".join(entry["body"]))
+
+    guides = wiki.pages["guides"]
+    references = []
+    for collection in collections:
+        overview = wiki.pages[f'guides/{collection["id"]}']
+        groups = []
+        for group in collection["groups"]:
+            rows = []
+            for entry in group["entries"]:
+                page = wiki.pages[f'{overview.route}/{entry["id"]}']
+                prose = "".join(f'<p class="editorial-text">{h(paragraph)}</p>' for paragraph in entry["body"])
+                page.body = section(page.title, prose)
+                page.body += section("관련 문서", pills(wiki.link(page, route) for route in [overview.route, *entry["links"]]))
+                rows.append(wiki.row(overview, page.route))
+            groups.append((group["title"], rows))
+        overview.body = wiki.directory(overview.title, groups)
+        references.append(wiki.row(guides, overview.route, overview.subtitle))
+
+    guides.body = section("처음 시작할 때", '<ul class="entry-list">' + "".join(references) + "</ul>") + guides.body
+
+
 def build_system_guides(wiki):
     overview = wiki.pages["guides/systems"]
     pages = []
@@ -1422,6 +1452,7 @@ def main():
     add_macro(wiki)
     build_system_guides(wiki)
     add_guides(wiki, load("activities"))
+    add_beginner_reference(wiki)
     add_play_notes(wiki)
     community = "".join(f'<li><a href="{attr_url(url)}"><span>{h(label)}</span>{icon("arrow")}</a></li>'
                         for label, url in COMMUNITY_LINKS)
