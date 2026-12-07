@@ -3,7 +3,9 @@ import re
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
+from posixpath import dirname, join, normpath
 from unicodedata import normalize
+from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,10 +19,16 @@ class ArticleText(HTMLParser):
         super().__init__()
         self.parts = []
         self.inside_form = False
+        self.links = []
 
     def handle_starttag(self, tag, attrs):
         if tag == "form":
             self.inside_form = True
+        elif tag == "a" and not self.inside_form:
+            href = dict(attrs).get("href") or ""
+            url = urlsplit(href)
+            if not url.scheme and not url.netloc and url.path:
+                self.links.append(url.path)
 
     def handle_data(self, data):
         if not self.inside_form and data.strip():
@@ -51,6 +59,7 @@ def save(path, value):
 def main():
     index_file = (ROOT / "assets/search-index.js").read_text(encoding="utf-8").strip()
     entries = json.loads(index_file.removeprefix("window.BEE_SEARCH_INDEX = ").removesuffix(";"))
+    ids_by_path = {entry["path"]: index for index, entry in enumerate(entries)}
     npcs = json.loads((ROOT / "research/quests.json").read_text(encoding="utf-8"))["npcs"]
     quest_info = {}
     for npc in npcs.values():
@@ -96,7 +105,18 @@ def main():
         for key, weight in headings.items():
             postings[key].append((len(documents), weight))
         aliases = list(dict.fromkeys(name for name in titles[1:] if name and name != entry["title"]))
-        documents.append({"title": entry["title"], "aliases": aliases, "path": path, "lines": lines})
+        related = []
+        for href in dict.fromkeys(article.links):
+            target = normpath(join(dirname(path), href))
+            target_id = ids_by_path.get(target)
+            if target_id is None or target == path:
+                continue
+            entry_target = entries[target_id]
+            label = " ".join(filter(None, (entry_target["title"], entry_target["english"], *entry_target["aliases"])))
+            related.append([target_id, label[:180]])
+            if len(related) == 24:
+                break
+        documents.append({"title": entry["title"], "aliases": aliases, "path": path, "lines": lines, "related": related})
 
     pages = DATA / "pages"
     pages.mkdir(parents=True, exist_ok=True)

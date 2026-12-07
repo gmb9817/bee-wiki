@@ -252,6 +252,14 @@
       "sources": ["https://beeswarmsimulatorwiki.com/wiki/stick-bug/index.html", "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/"]
     }
   ],
+  "gear/items/royal-jelly": [
+    {
+      "title": "벌 종류를 바꿔도 유지되는 수치",
+      "body": "로얄젤리로 벌 종류를 바꿔도 그 슬롯의 레벨과 유대감은 유지된다. 9레벨 벌에 로얄젤리를 쓰면 바뀐 벌도 9레벨이고, 다음 레벨까지 쌓아 둔 유대감도 그대로 남는다.",
+      "links": ["guides/systems/hive-and-bees", "tools/bee-level"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/bond/index.html", "https://beeswarmsimulatorwiki.com/wiki/mother-bear/"]
+    }
+  ],
   "gear/items/diamond-egg": [
     {
       "title": "다이아몬드 알 획득처",
