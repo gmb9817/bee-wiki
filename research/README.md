@@ -30,4 +30,14 @@
 | 늑대인간 전투 점수 | [상단 능력치 표](https://beeswarmsimulatorwiki.com/wiki/werewolf/)에는 25점, 그 아래 드롭 문단에는 50점으로 표기되어 두 값을 같이 보여준다. |
 | 상시 NPC 이외 퀘스트 | 허브 상점의 스티커 탐색 과제와 일부 특수 이벤트는 퀘스트별로 구조화된 원자료가 없어 전체 목록에 포함하지 않았다. [허브 상점](https://beeswarmsimulatorwiki.com/wiki/hub-field-shop/) |
 
-주요 출처는 [Bee Swarm Simulator Wiki](https://beeswarmsimulatorwiki.com/), 교차 확인에는 [BSSMeta](https://bssmeta.org/about)를 사용했다. 숫자·보상은 공개 자료에서 확인한 값이며, 게임 내에서 항목 전부를 직접 재현한 결과는 아니다.
+주요 게임 수치는 [Bee Swarm Simulator Wiki](https://beeswarmsimulatorwiki.com/)와 [Fandom 원문](https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki)을 바탕으로 재구성했다. 원자료의 CC BY-SA 4.0 표기와 저자·이미지 정보는 원문을 따른다. 문서별 근거의 URL은 데이터에 보관한다.
+
+## 주제별 교차 확인
+
+| 분야 | 확인한 사이트와 적용 |
+| --- | --- |
+| 거래 | [BSSMValues](https://bssmvalues.com/)의 시세 범위, 수요, 거래 계산기, 마켓, 왁스 확률 도구를 확인했다. [BSS Index](https://bss-index.vercel.app/), [LootTiers](https://loottiers.com/bee-swarm-simulator/sources/), [eggvalues](https://eggvalues.com/methodology/)는 BSSM 자료를 일부 공유하므로, 동일 시세가 보인다고 독립적인 검증이 된 것으로 보지 않는다. [Reddit 거래 논의](https://www.reddit.com/r/BeeSwarmSimulator/comments/1toxekx/sticker_values/)에서는 시세표 사용처와 선호가 갈리는 사례를 확인했다. |
+| 거래 해금과 왁스 | [게임 위키의 거래 조건](https://beeswarmsimulatorwiki.com/wiki/trading/), [비큅 생성 방식](https://beeswarmsimulatorwiki.com/wiki/beequip/generation/), [BSSMeta 비큅 도감](https://bssmeta.org/guides/beequips), [나무위키 아이템](https://m.namu.moe/w/Bee%20Swarm%20Simulator/%EC%95%84%EC%9D%B4%ED%85%9C)을 대조했다. |
+| 성장과 시스템 | [BSSMeta 진행 공략](https://bssmeta.org/guides/progression), [BSS Tools](https://bss-tools.com/), [Reddit 커뮤니티 가이드](https://www.reddit.com/r/BeeSwarmSimulator/comments/1vwjfsa/guides_tips_and_frequently_asked_questions/)를 비교했다. 진행 순서는 커뮤니티 전략으로, 해금 가격과 등급은 게임 규칙으로 취급한다. |
+| 도감과 퀘스트 | [나무위키 NPC](https://namu.moe/w/Bee%20Swarm%20Simulator/NPC), [OP.GG 벌 도감](https://op.gg/ko/roblox/wiki/bee-swarm-simulator/bees), [Bloxodes 몹 도감](https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses), [BSSMeta 데이터베이스](https://bssmeta.org/database/)를 항목별로 참고했다. |
+| 매크로 | [Natro Macro 릴리스](https://github.com/NatroTeam/NatroMacro/releases)와 해당 버전의 코드를 기준으로 삼았다. 공개 이슈의 환경별 현상은 게임 규칙과 구분한다. |

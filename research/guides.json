@@ -519,7 +519,8 @@
         "gear/items/sticker-book",
         "gear/items/honey-mask",
         "gear/items/diamond-mask",
-        "fields/hub-field"
+        "fields/hub-field",
+        "guides/trading"
       ]
     },
     {
@@ -645,6 +646,196 @@
         "guides/gifted-and-amulets",
         "mobs/tunnel-bear",
         "quests/onett"
+      ]
+    },
+    {
+      "id": "trading",
+      "group": "전투와 수집",
+      "title": "스티커·비큅 거래",
+      "summary": "거래 해금, 스타 사인 단위, 비큅 옵션 비교",
+      "aliases": [
+        "거래 시세",
+        "스티커 거래",
+        "비큅 거래",
+        "BSSMValues",
+        "BSS Values",
+        "Trade Calculator",
+        "스타 사인",
+        "WFL",
+        "왁스 계산기"
+      ],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "거래 해금과 대상",
+          "body": "거래에는 벌 20마리, 플레이타임 Cadet, 능력 Cadet, 전투 Hotshot 배지가 필요하다. 기준은 각각 플레이 시간 8시간, 능력 토큰 2,500개, 전투 점수 1,000점이다. 거래 요청은 게임의 설정 메뉴에서 보낼 수 있다.",
+          "table": [
+            [
+              "거래 대상",
+              "비교 기준"
+            ],
+            [
+              "스티커",
+              "정확한 이름과 종류, 현재 수요"
+            ],
+            [
+              "비큅",
+              "이름, 잠재력, 실제 옵션과 왁스 적용 상태"
+            ],
+            [
+              "스킨·바우처",
+              "아이템 이름과 교환 가능 상태"
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/trading/",
+            "https://beeswarmsimulatorwiki.com/wiki/sticker/"
+          ]
+        },
+        {
+          "title": "시세표 읽는 법",
+          "body": "거래 커뮤니티에서는 별자리 스티커 한 장에 해당하는 값을 1사인으로 표시한다. 예를 들어 0.5–0.7은 그 항목의 추정 가치 범위다. Demand는 거래 수요를 나타내므로, 시세 합계가 같아도 같은 속도로 교환되는 것은 아니다. 거래 계산기의 결과는 선택한 시세표 기준의 비교값이며 게임에서 정한 가격이나 확정 체결가는 아니다.",
+          "sources": [
+            "https://bssmvalues.com/values/stickers",
+            "https://bssmvalues.com/calculator",
+            "https://bssmvalues.com/market",
+            "https://bss-index.vercel.app/api/",
+            "https://eggvalues.com/methodology/"
+          ]
+        },
+        {
+          "title": "비큅은 이름보다 옵션으로 비교",
+          "body": "같은 비큅도 벌집 보너스와 개별 벌 능력치, 잠재력에 따라 다른 항목으로 거래된다. 시세표에서 자신의 비큅과 옵션 조합이 같은 행을 찾고, 조건이 맞는 행이 없으면 가장 가까운 항목을 범위 참고용으로만 사용한다. 왁스 계산기는 특정 옵션이 붙을 확률을 확인하는 용도이며, 이미 완성된 비큅의 거래 가격과는 별개다.",
+          "sources": [
+            "https://bssmvalues.com/values/beequips",
+            "https://bssmvalues.com/wax",
+            "https://beeswarmsimulatorwiki.com/wiki/beequip/"
+          ]
+        },
+        {
+          "title": "거래 제안 확인",
+          "body": "시세표의 범위와 실제로 올라온 제안을 비교할 때는 대상 아이템, 수량, 옵션, 게시 시점이 같은지 확인한다. 마켓에 등록된 제안은 이미 체결된 거래와 구분해야 한다. 최종 수락 전에는 게임 내 교환 창의 실제 물품을 기준으로 확인한다.",
+          "sources": [
+            "https://bssmvalues.com/market",
+            "https://beeswarmsimulatorwiki.com/wiki/trading/",
+            "https://www.reddit.com/r/BeeSwarmSimulator/comments/1toxekx/sticker_values/"
+          ]
+        }
+      ],
+      "links": [
+        "guides/stickers",
+        "gear/beequips",
+        "gear/badges/battle",
+        "fields/hub-field",
+        "guides/beequip-wax"
+      ],
+      "actions": [
+        [
+          "스티커 시세",
+          "https://bssmvalues.com/values/stickers"
+        ],
+        [
+          "비큅 시세",
+          "https://bssmvalues.com/values/beequips"
+        ],
+        [
+          "거래 계산기",
+          "https://bssmvalues.com/calculator"
+        ],
+        [
+          "거래 마켓",
+          "https://bssmvalues.com/market"
+        ],
+        [
+          "왁스 확률 계산기",
+          "https://bssmvalues.com/wax"
+        ]
+      ]
+    },
+    {
+      "id": "beequip-wax",
+      "group": "자원과 제작",
+      "title": "비큅 잠재력과 왁스",
+      "summary": "기본 옵션, 왁스 포인트, 강화 확률",
+      "aliases": [
+        "Beequip Wax",
+        "왁싱",
+        "코스틱 왁스",
+        "카스틱 왁스",
+        "하드 왁스",
+        "잠재력",
+        "Wax calculator"
+      ],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "잠재력과 실제 옵션",
+          "body": "잠재력은 비큅에 붙는 별 0~5개로 표시된다. 벌 개인 효과와 벌집 효과를 나누어 비교한다. 별이 높으면 유리한 옵션이 나올 가능성이 커질 수 있지만, 표시된 잠재력만으로 특정 옵션이 보장되지는 않는다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/beequip/",
+            "https://bssmeta.org/guides/beequips"
+          ]
+        },
+        {
+          "title": "왁스 적용 결과",
+          "body": "비큅 하나에 적용할 수 있는 왁스는 최대 5개다. 성공한 왁스의 포인트는 업그레이드 대상 옵션을 고르는 데 사용된다. 표의 성공률은 왁스 자체의 성공률이며 특정 옵션이 오를 확률과는 다르다.",
+          "table": [
+            [
+              "왁스",
+              "성공률",
+              "결과"
+            ],
+            [
+              "소프트 왁스",
+              "100%",
+              "왁스 포인트 1"
+            ],
+            [
+              "하드 왁스",
+              "60%",
+              "성공 시 왁스 포인트 2"
+            ],
+            [
+              "코스틱 왁스",
+              "25%",
+              "성공 시 왁스 포인트 4. 실패 시 비큅 파괴"
+            ],
+            [
+              "스월드 왁스",
+              "100%",
+              "기본 옵션과 강화 결과를 다시 결정한다. 추가 왁스 포인트 없음."
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/beequip/generation/",
+            "https://bssmeta.org/guides/beequips",
+            "https://m.namu.moe/w/Bee%20Swarm%20Simulator/%EC%95%84%EC%9D%B4%ED%85%9C"
+          ]
+        },
+        {
+          "title": "강화 확률과 시세",
+          "body": "왁스가 성공해도 목표 옵션을 선택할지는 옵션의 가중치와 현재 강화 상태에 따라 달라진다. BSSMValues 왁스 계산기는 비큅 종류와 목표 옵션, 잠재력 등의 조건을 입력해 그 확률을 비교할 때 사용한다. 강화 후 시세를 볼 때는 확률이 아니라 최종적으로 붙은 옵션 조합을 대조한다.",
+          "sources": [
+            "https://bssmvalues.com/wax",
+            "https://bssmvalues.com/values/beequips",
+            "https://beeswarmsimulatorwiki.com/wiki/beequip/"
+          ]
+        }
+      ],
+      "links": [
+        "gear/beequips",
+        "planters/drops",
+        "guides/trading"
+      ],
+      "actions": [
+        [
+          "왁스 확률 계산기",
+          "https://bssmvalues.com/wax"
+        ],
+        [
+          "비큅 시세",
+          "https://bssmvalues.com/values/beequips"
+        ]
       ]
     }
   ]

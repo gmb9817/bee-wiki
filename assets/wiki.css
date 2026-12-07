@@ -86,7 +86,7 @@
 .skip-link:focus { transform: translateY(0); }
 .main:focus { outline: none; }
 .side nav a[aria-current="location"] { background: var(--honey); font-weight: 800; }
-.source-line a, .footer a, .prose a, td a, .fact-list a,
+.prose a, td a, .fact-list a,
 .objectives a, .facts a {
   color: #765012;
   text-decoration: underline;
@@ -122,7 +122,7 @@
   font-weight: 650;
 }
 .entry-list a:hover, .sequence a:hover { color: #784e00; }
-.entry-list small, .row-note, .status, .source-line {
+.entry-list small, .row-note, .status {
   color: var(--muted);
   font-size: 13px;
 }
@@ -203,7 +203,6 @@
   gap: 4px 8px;
 }
 .reference-photo strong { color: var(--ink); font-size: 14px; }
-.reference-photo figcaption a { margin-left: auto; text-decoration: underline; }
 .facts dd .related-links { margin: 3px 0; }
 .fact-list > li { padding: 3px 0; }
 .fact-list small { color: var(--muted); }
@@ -239,7 +238,6 @@ td .fact-list > li { padding: 0; }
 .prose { max-width: 68ch; line-height: 1.85; padding-bottom: 24px; }
 .editorial-text { max-width: 72ch; line-height: 1.85; margin-bottom: 14px; }
 .article-heading { padding: 0 0 18px; }
-.source-line { margin: 11px 0 22px; }
 .load-more {
   align-self: start;
   margin: 15px 0;

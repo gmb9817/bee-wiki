@@ -16,4 +16,4 @@ GitHub Pages는 `main` 브랜치 루트의 정적 HTML을 제공한다. 생성�
 
 ## 출처
 
-게임과 게임 아트는 Onett의 [Bee Swarm Simulator](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator)를 참조한다. 게임 자료의 원문 링크와 확인 기준은 [출처 안내](sources/index.html)와 각 문서 하단에 있다.
+게임과 게임 아트는 Onett의 [Bee Swarm Simulator](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator)를 참조한다. 문서 제작에 사용한 자료와 라이선스 기록은 [자료 관리 문서](research/README.md) 및 데이터 파일에 있다.
