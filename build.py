@@ -240,6 +240,8 @@ class Wiki:
         self.stylesheet_url = versioned_asset("assets/wiki.css")
         self.level_script_url = versioned_asset("assets/bee-level.js")
         self.site_script_url = versioned_asset("assets/wiki.js")
+        self.ask_script_url = versioned_asset("assets/wiki-ask.js")
+        self.ask_style_url = versioned_asset("assets/wiki-ask.css")
 
     def add(self, route, title, section, **kwargs):
         if route in self.pages:
@@ -313,6 +315,8 @@ class Wiki:
         index = page.relative(self.search_index_url)
         search_script = f'<script defer src="{index}"></script>' if page.route == "search" else ""
         tool_script = f'<script defer src="{page.relative(self.level_script_url)}"></script>' if page.route == "tools/bee-level" else ""
+        ask_assets = (f'\n<link rel="stylesheet" href="{self.ask_style_url}">\n'
+                      f'<script defer src="{self.ask_script_url}"></script>') if not page.route else ""
         search_path = page.relative(self.pages["search"].path)
         image = page.relative("bee-swarm.jpg")
         title = f"{page.title} · 벌심 위키" if page.route else "벌심 위키"
@@ -330,7 +334,7 @@ class Wiki:
 <meta name="theme-color" content="#fffdf7">
 <title>{h(title)}</title>
 <link rel="stylesheet" href="{css}">
-{search_script}<script defer src="{js}"></script>{tool_script}
+{search_script}<script defer src="{js}"></script>{tool_script}{ask_assets}
 </head>
 <body>
 {self.icons}
@@ -1317,6 +1321,28 @@ def verify(wiki):
 SEARCH_ALIASES = search_aliases()
 
 
+def home_ask():
+    config = ROOT / "worker/endpoint.txt"
+    endpoint = config.read_text(encoding="utf-8").strip() if config.exists() else ""
+    if endpoint and not re.fullmatch(r"https://[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/ask", endpoint):
+        raise ValueError("Invalid Workers AI endpoint")
+    return f'''<section class="section wiki-ask" aria-labelledby="wiki-ask-title">
+  <h2 id="wiki-ask-title">위키에 물어보기</h2>
+  <form class="wiki-ask-form" data-wiki-ask="{h(endpoint)}" action="search/index.html">
+    <label class="visually-hidden" for="wiki-question">벌떼 시뮬레이터 질문</label>
+    <input id="wiki-question" name="q" type="text" placeholder="예: 스타 트릿은 어떻게 얻어요?" minlength="2" maxlength="300" autocomplete="off" required>
+    <button type="submit">질문하기</button>
+  </form>
+  <p class="wiki-ask-hint">퀘스트, 벌, 장비, 공략 등 위키 문서를 바탕으로 답해요.</p>
+  <div class="wiki-ask-result" hidden>
+    <p data-wiki-answer role="status" aria-live="polite"></p>
+    <ul data-wiki-links aria-label="참고한 위키 문서" hidden></ul>
+    <a data-wiki-search href="search/index.html" hidden>위키에서 검색하기</a>
+  </div>
+  <noscript><p class="wiki-ask-hint">질문하기 기능에는 JavaScript가 필요합니다. 입력한 내용은 위키 검색으로 이동합니다.</p></noscript>
+</section>'''
+
+
 def main():
     wiki = Wiki()
     home = wiki.add("", "벌심 위키", "")
@@ -1365,7 +1391,7 @@ def main():
         '<p class="editorial-text">꿀과 재료는 채집 도구, 가방, 벌집 슬롯을 구매하는 데 쓰인다. '
         '벌이 늘어날수록 산 위쪽 구역이 열리며, 새 밭과 곰 NPC의 퀘스트, 몹과 보스에 접근할 수 있다.</p>'
     )
-    home.body = (section("커뮤니티", f'<ul class="guide-list community-list">{community}</ul>')
+    home.body = (home_ask() + section("커뮤니티", f'<ul class="guide-list community-list">{community}</ul>')
                  + section("What is 벌떼 시뮬레이터?", introduction, "what-is"))
     if any(not page.body for page in wiki.pages.values()):
         raise ValueError("Empty page generated")

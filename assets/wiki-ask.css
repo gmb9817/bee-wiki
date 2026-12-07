@@ -1,0 +1,51 @@
+.wiki-ask-form {
+  display: flex;
+  gap: 8px;
+  max-inline-size: 680px;
+  margin-block: 14px 8px;
+}
+
+.wiki-ask-form input {
+  flex: 1;
+  inline-size: 0;
+  min-inline-size: 0;
+  min-block-size: 48px;
+  padding: 9px 12px;
+  border: 1px solid #ccba91;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.wiki-ask-form input::placeholder { color: var(--muted); }
+
+.wiki-ask-form button {
+  flex: none;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--honey);
+  font-weight: 800;
+}
+
+.wiki-ask-form button:hover:not(:disabled) { background: #f2bc26; }
+.wiki-ask-form button:disabled { background: var(--rail); cursor: wait; }
+.wiki-ask-hint { color: var(--muted); font-size: 13px; }
+
+.wiki-ask-result {
+  max-inline-size: 680px;
+  margin-block-start: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff8e4;
+  overflow-wrap: anywhere;
+}
+
+.wiki-ask-result p { white-space: pre-wrap; }
+.wiki-ask-result ul { margin: 8px 0 0; padding-inline-start: 20px; }
+.wiki-ask-result a { color: #694900; text-decoration: underline; text-underline-offset: 3px; }
+.wiki-ask-result > a { display: inline-block; margin-block-start: 8px; }
+
+@media (max-width: 380px) {
+  .wiki-ask-form button { padding-inline: 10px; }
+}

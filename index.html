@@ -7,6 +7,8 @@
 <title>벌심 위키</title>
 <link rel="stylesheet" href="assets/wiki.css?v=05f5ce04f58e">
 <script defer src="assets/wiki.js?v=a617e5e23eb3"></script>
+<link rel="stylesheet" href="assets/wiki-ask.css?v=eb1c19388c5b">
+<script defer src="assets/wiki-ask.js?v=4b71cd88a9fb"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -45,7 +47,21 @@
       </form>
     </div>
     <div class="home-heading"><h1 class="home-title">벌심 위키입니다</h1><a class="play-link" href="https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator" aria-label="Roblox에서 벌떼 시뮬레이터 플레이"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4v16L20 12z"/></svg></a></div>
-    <section class="section"><h2>커뮤니티</h2><ul class="guide-list community-list"><li><a href="https://discord.com/invite/bee"><span>벌떼 시뮬레이터 공식 디스코드</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a></li><li><a href="https://open.kakao.com/o/pUjfvLYi"><span>벌떼 시뮬레이터 오픈채팅</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a></li></ul></section><section class="section" id="what-is" ><h2>What is 벌떼 시뮬레이터?</h2><p class="editorial-text">벌떼 시뮬레이터(Bee Swarm Simulator)는 Onett이 개발한 Roblox 양봉 게임이다. 알을 부화시켜 벌집을 키우고, 벌과 함께 밭에서 꽃가루를 모아 벌집에서 꿀로 바꾼다.</p><p class="editorial-text">꿀과 재료는 채집 도구, 가방, 벌집 슬롯을 구매하는 데 쓰인다. 벌이 늘어날수록 산 위쪽 구역이 열리며, 새 밭과 곰 NPC의 퀘스트, 몹과 보스에 접근할 수 있다.</p></section>
+    <section class="section wiki-ask" aria-labelledby="wiki-ask-title">
+  <h2 id="wiki-ask-title">위키에 물어보기</h2>
+  <form class="wiki-ask-form" data-wiki-ask="https://bee-wiki-ask.gmb9817.workers.dev/ask" action="search/index.html">
+    <label class="visually-hidden" for="wiki-question">벌떼 시뮬레이터 질문</label>
+    <input id="wiki-question" name="q" type="text" placeholder="예: 스타 트릿은 어떻게 얻어요?" minlength="2" maxlength="300" autocomplete="off" required>
+    <button type="submit">질문하기</button>
+  </form>
+  <p class="wiki-ask-hint">퀘스트, 벌, 장비, 공략 등 위키 문서를 바탕으로 답해요.</p>
+  <div class="wiki-ask-result" hidden>
+    <p data-wiki-answer role="status" aria-live="polite"></p>
+    <ul data-wiki-links aria-label="참고한 위키 문서" hidden></ul>
+    <a data-wiki-search href="search/index.html" hidden>위키에서 검색하기</a>
+  </div>
+  <noscript><p class="wiki-ask-hint">질문하기 기능에는 JavaScript가 필요합니다. 입력한 내용은 위키 검색으로 이동합니다.</p></noscript>
+</section><section class="section"><h2>커뮤니티</h2><ul class="guide-list community-list"><li><a href="https://discord.com/invite/bee"><span>벌떼 시뮬레이터 공식 디스코드</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a></li><li><a href="https://open.kakao.com/o/pUjfvLYi"><span>벌떼 시뮬레이터 오픈채팅</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a></li></ul></section><section class="section" id="what-is" ><h2>What is 벌떼 시뮬레이터?</h2><p class="editorial-text">벌떼 시뮬레이터(Bee Swarm Simulator)는 Onett이 개발한 Roblox 양봉 게임이다. 알을 부화시켜 벌집을 키우고, 벌과 함께 밭에서 꽃가루를 모아 벌집에서 꿀로 바꾼다.</p><p class="editorial-text">꿀과 재료는 채집 도구, 가방, 벌집 슬롯을 구매하는 데 쓰인다. 벌이 늘어날수록 산 위쪽 구역이 열리며, 새 밭과 곰 NPC의 퀘스트, 몹과 보스에 접근할 수 있다.</p></section>
     <footer class="footer">벌떼 시뮬레이터 비공식 한국어 팬 위키</footer>
   </main>
 </div>
