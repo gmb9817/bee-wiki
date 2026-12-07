@@ -1,0 +1,662 @@
+{
+  "source": "https://beeswarmsimulatorwiki.com/wiki/sticker-printer/",
+  "eggs": [
+    {
+      "id": "basic-egg",
+      "name_en": "Basic Egg",
+      "aliases": [
+        "기본알",
+        "기본 알"
+      ],
+      "odds": [
+        {
+          "percent": "11.1486",
+          "rewards": [
+            "Yellow Coffee Mug",
+            "Simple Sun",
+            "Green Check Mark",
+            "Rubber Duck",
+            "Green Plus Sign"
+          ]
+        },
+        {
+          "percent": "6.6892",
+          "rewards": [
+            "Yellow Hi",
+            "Red X",
+            "Baseball Bat"
+          ]
+        },
+        {
+          "percent": "3.1216",
+          "rewards": [
+            "Green SELL",
+            "Giraffe",
+            "Simple Cloud",
+            "Colorful Buttons",
+            "Wishbone",
+            "Launching Rocket",
+            "Simple Skyscraper"
+          ]
+        },
+        {
+          "percent": "0.4459",
+          "rewards": [
+            "Green Circle",
+            "Eighth Note",
+            "Red Palm Hand",
+            "Window"
+          ]
+        },
+        {
+          "percent": "0.1114",
+          "rewards": [
+            "Rhubarb",
+            "Blue Square",
+            "Yellow Sticky Hand",
+            "Pink Chair"
+          ]
+        },
+        {
+          "percent": "0.0445",
+          "rewards": [
+            "Wall Crack"
+          ]
+        },
+        {
+          "percent": "0.0178",
+          "rewards": [
+            "Basic Red Hive Skin",
+            "Basic Blue Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.0089",
+          "rewards": [
+            "Basic Green Hive Skin",
+            "Basic Pink Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.0044",
+          "rewards": [
+            "Basic White Hive Skin",
+            "Basic Black Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.0008",
+          "rewards": [
+            "Round Basic Bee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silver-egg",
+      "name_en": "Silver Egg",
+      "aliases": [
+        "은알",
+        "은색 알",
+        "실버 에그",
+        "일반 은알"
+      ],
+      "odds": [
+        {
+          "percent": "10.288",
+          "rewards": [
+            "Flying Rad Bee",
+            "Fork and Knife",
+            "Barcode",
+            "Bomber Bee Bear",
+            "Flying Brave Bee",
+            "Grey Diamond Logo"
+          ]
+        },
+        {
+          "percent": "5.144",
+          "rewards": [
+            "Basic Blue Hive Skin",
+            "Basic Red Hive Skin",
+            "Pink Chair",
+            "Green Circle"
+          ]
+        },
+        {
+          "percent": "4.1152",
+          "rewards": [
+            "Yellow Swirled Marble",
+            "Orange Swirled Marble",
+            "Blue and Green Marble"
+          ]
+        },
+        {
+          "percent": "2.0576",
+          "rewards": [
+            "Blue Square"
+          ]
+        },
+        {
+          "percent": "1.0288",
+          "rewards": [
+            "Basic Pink Hive Skin",
+            "Basic Green Hive Skin",
+            "Moai"
+          ]
+        },
+        {
+          "percent": "0.1028",
+          "rewards": [
+            "Blob Bumble Bee",
+            "Round Rascal Bee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gold-egg",
+      "name_en": "Gold Egg",
+      "aliases": [
+        "금알",
+        "황금알",
+        "골드 에그"
+      ],
+      "odds": [
+        {
+          "percent": "7.5888",
+          "rewards": [
+            "Uplooking Bear",
+            "Simple Sun",
+            "Giraffe",
+            "Window",
+            "Pyramid",
+            "Sitting Green Shirt Bear",
+            "Small Blue Chick"
+          ]
+        },
+        {
+          "percent": "4.5457",
+          "rewards": [
+            "Basic Blue Hive Skin",
+            "Basic Red Hive Skin"
+          ]
+        },
+        {
+          "percent": "3.7944",
+          "rewards": [
+            "Shocked Hive Slot",
+            "Alert Icon",
+            "Pink Cupcake",
+            "Rhubarb",
+            "Happy Fish",
+            "Green Circle"
+          ]
+        },
+        {
+          "percent": "2.2766",
+          "rewards": [
+            "Orange Step Array",
+            "Orange Green Tri Deco"
+          ]
+        },
+        {
+          "percent": "1.5177",
+          "rewards": [
+            "Blue Square"
+          ]
+        },
+        {
+          "percent": "1.5101",
+          "rewards": [
+            "Basic Green Hive Skin",
+            "Basic Pink Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.7588",
+          "rewards": [
+            "Hourglass",
+            "Shy Brown Bear",
+            "Honey Bee Bear",
+            "Yellow Sticky Hand",
+            "Sitting Mother Bear"
+          ]
+        },
+        {
+          "percent": "0.7512",
+          "rewards": [
+            "Basic White Hive Skin",
+            "Basic Black Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.3794",
+          "rewards": [
+            "Wavy Yellow Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.0843",
+          "rewards": [
+            "Left Gold Swirl Fleuron",
+            "Right Gold Swirl Fleuron"
+          ]
+        },
+        {
+          "percent": "0.0758",
+          "rewards": [
+            "Tabby From Behind"
+          ]
+        },
+        {
+          "percent": "0.0075",
+          "rewards": [
+            "Pearl Girl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diamond-egg",
+      "name_en": "Diamond Egg",
+      "aliases": [
+        "다이아알",
+        "다이아몬드 알",
+        "다이아 에그"
+      ],
+      "odds": [
+        {
+          "percent": "10",
+          "rewards": [
+            "Flying Ninja Bee",
+            "Basic Red Hive Skin",
+            "Diamond Cluster",
+            "Blue and Green Marble",
+            "Yellow Swirled Marble",
+            "Basic Blue Hive Skin",
+            "Orange Swirled Marble"
+          ]
+        },
+        {
+          "percent": "6",
+          "rewards": [
+            "Basic Green Hive Skin",
+            "Basic Pink Hive Skin"
+          ]
+        },
+        {
+          "percent": "5",
+          "rewards": [
+            "Cyan Decorative Border",
+            "Diamond Trim"
+          ]
+        },
+        {
+          "percent": "3",
+          "rewards": [
+            "Basic White Hive Skin",
+            "Basic Black Hive Skin"
+          ]
+        },
+        {
+          "percent": "1",
+          "rewards": [
+            "Wavy Cyan Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.5",
+          "rewards": [
+            "Left Shining Diamond Fleuron",
+            "Right Shining Diamond Fleuron"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mythic-egg",
+      "name_en": "Mythic Egg",
+      "note_ko": "확인한 표의 개별 확률 합계는 약 99.82%다. 차이의 원인은 확인되지 않아 게임의 프린터 메뉴를 함께 확인한다.",
+      "aliases": [
+        "신화알",
+        "신화 알",
+        "미식 에그"
+      ],
+      "odds": [
+        {
+          "percent": "17.6991",
+          "rewards": [
+            "Precise Eye",
+            "Purple Fleuron",
+            "Purple 4-Point Flower"
+          ]
+        },
+        {
+          "percent": "12.3893",
+          "rewards": [
+            "Basic Black Hive Skin"
+          ]
+        },
+        {
+          "percent": "8.8495",
+          "rewards": [
+            "Fuzz Bomb",
+            "Royal Bear",
+            "Mythic M"
+          ]
+        },
+        {
+          "percent": "3.3598",
+          "rewards": [
+            "4-Pronged Vector Bee"
+          ]
+        },
+        {
+          "percent": "1.7699",
+          "rewards": [
+            "Left Mythic Gem Fleuron",
+            "Right Mythic Gem Fleuron"
+          ]
+        },
+        {
+          "percent": "0.8849",
+          "rewards": [
+            "Wavy Purple Hive Skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "star-egg",
+      "name_en": "Star Egg",
+      "aliases": [
+        "스타 알",
+        "스타 에그",
+        "별의 알"
+      ],
+      "odds": [
+        {
+          "percent": "16.0965",
+          "rewards": [
+            "Cyan Star",
+            "Shining Star",
+            "Pearl Girl"
+          ]
+        },
+        {
+          "percent": "12.8772",
+          "rewards": [
+            "Basic White Hive Skin"
+          ]
+        },
+        {
+          "percent": "3.2193",
+          "rewards": [
+            "Sagittarius Star Sign",
+            "Scorpio Star Sign",
+            "Taurus Star Sign",
+            "Leo Star Sign",
+            "Virgo Star Sign",
+            "Aquarius Star Sign",
+            "Capricorn Star Sign",
+            "Gemini Star Sign",
+            "Pisces Star Sign",
+            "Libra Star Sign",
+            "Cancer Star Sign",
+            "Aries Star Sign"
+          ]
+        },
+        {
+          "percent": "0.2012",
+          "rewards": [
+            "Star Cub Skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gifted-silver-egg",
+      "name_en": "Gifted Silver Egg",
+      "aliases": [
+        "영재 은알",
+        "영재 은색 알",
+        "영재 실버 에그"
+      ],
+      "odds": [
+        {
+          "percent": "11.1098",
+          "rewards": [
+            "Moai",
+            "Cyan Decorative Border",
+            "Atom Symbol"
+          ]
+        },
+        {
+          "percent": "8.8879",
+          "rewards": [
+            "Basic White Hive Skin"
+          ]
+        },
+        {
+          "percent": "6.6659",
+          "rewards": [
+            "Cyan Star",
+            "Shining Star",
+            "Black Star"
+          ]
+        },
+        {
+          "percent": "5.5549",
+          "rewards": [
+            "Blob Bumble Bee",
+            "Round Rascal Bee"
+          ]
+        },
+        {
+          "percent": "2.2219",
+          "rewards": [
+            "Sagittarius Star Sign",
+            "Scorpio Star Sign",
+            "Taurus Star Sign",
+            "Leo Star Sign",
+            "Virgo Star Sign",
+            "Aquarius Star Sign",
+            "Capricorn Star Sign",
+            "Gemini Star Sign",
+            "Pisces Star Sign",
+            "Libra Star Sign",
+            "Cancer Star Sign",
+            "Aries Star Sign"
+          ]
+        },
+        {
+          "percent": "0.0111",
+          "rewards": [
+            "Star Cub Skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gifted-gold-egg",
+      "name_en": "Gifted Gold Egg",
+      "aliases": [
+        "영재 금알",
+        "영재 황금알",
+        "영재 골드 에그"
+      ],
+      "odds": [
+        {
+          "percent": "13.8768",
+          "rewards": [
+            "Prehistoric Hand",
+            "Basic Black Hive Skin",
+            "Red Palm Hand",
+            "Prehistoric Boar",
+            "Honey Bee Bear"
+          ]
+        },
+        {
+          "percent": "6.9384",
+          "rewards": [
+            "Shining Star",
+            "Cyan Star"
+          ]
+        },
+        {
+          "percent": "5.5507",
+          "rewards": [
+            "Wavy Yellow Hive Skin"
+          ]
+        },
+        {
+          "percent": "1.3876",
+          "rewards": [
+            "Cancer Star Sign",
+            "Taurus Star Sign",
+            "Aries Star Sign",
+            "Gemini Star Sign",
+            "Virgo Star Sign",
+            "Leo Star Sign",
+            "Tabby From Behind"
+          ]
+        },
+        {
+          "percent": "0.6938",
+          "rewards": [
+            "Left Gold Swirled Fleuron",
+            "Right Gold Swirled Fleuron"
+          ]
+        },
+        {
+          "percent": "0.0867",
+          "rewards": [
+            "Star Cub Skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gifted-diamond-egg",
+      "name_en": "Gifted Diamond Egg",
+      "aliases": [
+        "영재 다이아알",
+        "영재 다이아몬드 알",
+        "영재 다이아 에그"
+      ],
+      "odds": [
+        {
+          "percent": "10.2564",
+          "rewards": [
+            "Basic Pink Hive Skin",
+            "Cyan Star",
+            "Diamond Diamond Bee",
+            "Diamond Trim",
+            "Diamond Cluster",
+            "Shining Star",
+            "Cyan Decorative Border",
+            "Basic White Hive Skin"
+          ]
+        },
+        {
+          "percent": "3.0769",
+          "rewards": [
+            "Wavy Cyan Hive Skin"
+          ]
+        },
+        {
+          "percent": "2.0512",
+          "rewards": [
+            "Aquarius Star Sign",
+            "Libra Star Sign",
+            "Pisces Star Sign",
+            "Capricorn Star Sign",
+            "Scorpio Star Sign",
+            "Sagittarius Star Sign"
+          ]
+        },
+        {
+          "percent": "1.0256",
+          "rewards": [
+            "Left Shining Diamond Fleuron",
+            "Right Shining Diamond Fleuron"
+          ]
+        },
+        {
+          "percent": "0.5128",
+          "rewards": [
+            "Star Cub Skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gifted-mythic-egg",
+      "name_en": "Gifted Mythic Egg",
+      "aliases": [
+        "영재 신화알",
+        "영재 신화 알",
+        "영재 미식 에그"
+      ],
+      "odds": [
+        {
+          "percent": "25.8064",
+          "rewards": [
+            "Basic Black Hive Skin"
+          ]
+        },
+        {
+          "percent": "12.9032",
+          "rewards": [
+            "Royal Symbol"
+          ]
+        },
+        {
+          "percent": "5.1612",
+          "rewards": [
+            "Royal Bear",
+            "Purple Fleuron",
+            "4-Pronged Vector Bee",
+            "Mythic M"
+          ]
+        },
+        {
+          "percent": "3.8709",
+          "rewards": [
+            "Left Mythic Gem Fleuron",
+            "Right Mythic Gem Fleuron"
+          ]
+        },
+        {
+          "percent": "2.5806",
+          "rewards": [
+            "Sagittarius Star Sign",
+            "Scorpio Star Sign",
+            "Taurus Star Sign",
+            "Leo Star Sign",
+            "Virgo Star Sign",
+            "Aquarius Star Sign",
+            "Capricorn Star Sign",
+            "Gemini Star Sign",
+            "Pisces Star Sign",
+            "Libra Star Sign",
+            "Cancer Star Sign",
+            "Aries Star Sign"
+          ]
+        },
+        {
+          "percent": "1.2903",
+          "rewards": [
+            "Wavy Purple Hive Skin"
+          ]
+        },
+        {
+          "percent": "0.6451",
+          "rewards": [
+            "Star Cub Skin"
+          ]
+        }
+      ]
+    }
+  ]
+}

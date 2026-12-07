@@ -1040,6 +1040,7 @@ def add_guides(wiki, activities):
                                       *(cell for row in part.get("table", []) for cell in row))) for part in article["sections"])
         wiki.add(route, article["title"], "guides", subtitle=article["summary"],
                  aliases=tuple(article["aliases"]), keywords=keywords)
+    printer = add_sticker_printer(wiki)
     for article in articles:
         page = wiki.pages["guides/" + article["id"]]
         groups[article["group"]].append(wiki.row(overview, page.route, page.subtitle))
@@ -1059,6 +1060,7 @@ def add_guides(wiki, activities):
         page.body += section("관련 문서", pills(wiki.link(page, route) for route in article["links"]))
         for number in article["legacy"]:
             wiki.redirects[f"guides/tip-{number:02}"] = page.route
+    groups["전투와 수집"].append(wiki.row(overview, printer.route, printer.subtitle))
     wiki.redirects["guides/tip-22"] = "gear/beequips"
     wiki.redirects["guides/tip-28"] = "guides/memory-match"
     beequips = wiki.pages["gear/beequips"]
@@ -1079,6 +1081,34 @@ def add_guides(wiki, activities):
     overview.body = section("진행 단계와 목표", '<ul class="entry-list">' + choices + "</ul>")
     overview.body += wiki.directory("전체 공략", groups.items()) + section("게임 시스템과 활동", pills(
         wiki.link(overview, route) for route in (systems.route, memory.route, wind.route)))
+
+
+def add_sticker_printer(wiki):
+    data = load("sticker-printer")
+    overview = wiki.add("guides/sticker-printer", "스티커 프린터 보상표", "guides",
+                        english="Sticker Printer", aliases=("알 스티커", "스티커 확률"),
+                        subtitle="일반 알과 영재 알 10종의 스티커·스킨 확률")
+    rows = []
+    for egg in data["eggs"]:
+        item = wiki.pages[f'gear/items/{egg["id"]}']
+        page = wiki.add(f'{overview.route}/{egg["id"]}', f"{item.title} 스티커 보상", "guides",
+                        english=f'{egg["name_en"]} Sticker Printer',
+                        aliases=tuple(f"{name} 스티커" for name in egg["aliases"]),
+                        keywords=" ".join(name for row in egg["odds"] for name in row["rewards"]))
+        probabilities = table(("스티커·스킨", "항목당 확률"), (
+            [h(", ".join(row["rewards"])), h(row["percent"] + "%")] for row in egg["odds"]
+        ), page.title)
+        summary = "알 한 개를 넣으면 표의 결과물 중 하나가 나온다. 한 줄에 나온 각 항목에 표시된 확률이 따로 적용된다."
+        if egg.get("note_ko"):
+            summary += " " + egg["note_ko"]
+        page.body = section(page.title, f'<p class="prose">{h(summary)}</p>' + probabilities)
+        page.body += section("관련 문서", pills([wiki.link(page, overview.route), wiki.link(page, item.route)]))
+        item.body += section("스티커 프린터", pills([wiki.link(item, page.route)]))
+        rows.append(wiki.row(overview, page.route, f'{sum(len(row["rewards"]) for row in egg["odds"])}개 보상'))
+    overview.body = section("알별 스티커 프린터 보상표", '<p class="prose">마운틴탑 근처에서 알 한 개를 써서 스티커나 스킨을 뽑는다. 같은 알이라도 영재 여부에 따라 보상표가 다르다.</p>')
+    overview.body += wiki.directory("알별 목록", [("", rows)])
+    overview.body += f'<p class="status">확률 참고 <a href="{attr_url(data["source"])}">Bee Swarm Simulator Wiki</a></p>'
+    return overview
 
 
 def add_play_notes(wiki):

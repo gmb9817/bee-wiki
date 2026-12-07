@@ -18,6 +18,8 @@
     connecting: [10, '질문을 보내고 있어요'],
     retrieving: [30, '관련 위키 문서를 찾고 있어요'],
     generating: [65, '근거를 바탕으로 답변을 작성하고 있어요'],
+    'searching-web': [74, '위키에 빠진 내용을 외부 위키에서 찾고 있어요'],
+    'synthesizing-web': [84, '검색한 자료와 위키 내용을 확인하고 있어요'],
     finalizing: [90, '답변과 참고 문서를 정리하고 있어요'],
     complete: [100, '답변 완료']
   };
@@ -117,12 +119,18 @@
         updateProgress('complete');
         showUsage(data.usage);
         answer.textContent = data.answer;
+        if (!data.links.length && data.webSearch === 'limit') answer.textContent += '\n오늘의 외부 위키 검색 한도에 도달했어요.';
+        if (!data.links.length && data.webSearch === 'unavailable') answer.textContent += '\n외부 위키 검색을 잠시 사용할 수 없어요.';
         for (const row of data.links) {
-          if (typeof row?.title !== 'string' || typeof row.path !== 'string' || !/^(?:[a-z0-9-]+\/)+index\.html$/.test(row.path)) continue;
+          if (typeof row?.title !== 'string') continue;
+          const validLocal = typeof row.path === 'string' && /^(?:[a-z0-9-]+\/)+index\.html$/.test(row.path);
+          const validWeb = typeof row.url === 'string' && /^https:\/\/(?:bee-swarm-simulator\.fandom\.com|beeswarmsimulatorwiki\.com)\/wiki\/[a-z0-9_%.'()!~*,-]+\/?$/i.test(row.url);
+          if (!validLocal && !validWeb) continue;
           const item = document.createElement('li');
           const link = document.createElement('a');
-          link.href = row.path;
-          link.textContent = row.title;
+          link.href = validLocal ? row.path : row.url;
+          link.textContent = validWeb ? `${row.title} · 외부 위키` : row.title;
+          if (validWeb) link.rel = 'noreferrer';
           item.append(link);
           links.append(item);
         }
