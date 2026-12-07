@@ -41,4 +41,4 @@
 | 거래 해금과 왁스 | [게임 위키의 거래 조건](https://beeswarmsimulatorwiki.com/wiki/trading/), [비큅 생성 방식](https://beeswarmsimulatorwiki.com/wiki/beequip/generation/), [BSSMeta 비큅 도감](https://bssmeta.org/guides/beequips), [나무위키 아이템](https://m.namu.moe/w/Bee%20Swarm%20Simulator/%EC%95%84%EC%9D%B4%ED%85%9C)을 대조했다. |
 | 성장과 시스템 | [BSSMeta 진행 공략](https://bssmeta.org/guides/progression), [BSS Tools](https://bss-tools.com/), [Reddit 커뮤니티 가이드](https://www.reddit.com/r/BeeSwarmSimulator/comments/1vwjfsa/guides_tips_and_frequently_asked_questions/)를 비교했다. 진행 순서는 커뮤니티 전략으로, 해금 가격과 등급은 게임 규칙으로 취급한다. |
 | 도감과 퀘스트 | [나무위키 NPC](https://namu.moe/w/Bee%20Swarm%20Simulator/NPC), [OP.GG 벌 도감](https://op.gg/ko/roblox/wiki/bee-swarm-simulator/bees), [Bloxodes 몹 도감](https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses), [BSSMeta 데이터베이스](https://bssmeta.org/database/)를 항목별로 참고했다. |
-| 매크로 | [Natro Macro 릴리스](https://github.com/NatroTeam/NatroMacro/releases)와 해당 버전의 코드를 기준으로 삼았다. 공개 이슈의 환경별 현상은 게임 규칙과 구분한다. |
+| 매크로 | [Natro Macro 릴리스](https://github.com/NatroTeam/NatroMacro/releases)와 해당 버전의 코드, [Revolution 데스크톱·모바일 배포 정보](revolution.json)를 기준으로 삼았다. 공개 이슈의 환경별 현상은 게임 규칙과 구분한다. |

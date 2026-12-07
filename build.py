@@ -1118,6 +1118,7 @@ def add_tools(wiki, bees):
 def add_macro(wiki):
     overview = wiki.pages["macro"]
     data = load("macro")
+    revolution = load("revolution")
     for article in data["articles"]:
         route = "macro/" + article["id"]
         page = wiki.add(route, article["title"], "macro", subtitle=article["summary"], aliases=tuple(article["aliases"]),
@@ -1128,9 +1129,25 @@ def add_macro(wiki):
         ]) if article["id"] == "install" else ""
         sections = (section(item["title"], f'<p class="prose">{h(item["body"])}</p>') for item in article["sections"])
         page.body = '<p class="status">Natro ' + h(data["version"]) + ' 기준</p>' + install_links + "".join(sections)
-    links = "".join(wiki.row(overview, "macro/" + item["id"], item["summary"]) for item in data["articles"])
-    overview.body = section("Natro 매크로", '<ul class="entry-list">' + links + "</ul>")
-    overview.body += '<p class="status">확인 버전 ' + h(data["version"]) + ' · 확인일 ' + h(data["checked"]) + '</p>'
+    for article in revolution["articles"]:
+        page = wiki.add("macro/" + article["id"], article["title"], "macro", subtitle=article["summary"],
+                        aliases=tuple(article["aliases"]),
+                        keywords=" ".join(part["body"] for part in article["sections"]))
+        links = pills(f'<a href="{attr_url(url)}">{h(label)}</a>' for label, url in article["links"])
+        sections = "".join(section(part["title"], f'<p class="editorial-text">{h(part["body"])}</p>') for part in article["sections"])
+        page.body = (f'<header class="article-heading"><h2>{h(page.title)}</h2>'
+                     f'<p class="status">{h(article["version"])} 기준 · {h(revolution["checked"])}</p></header>'
+                     + links + sections)
+    compatibility = [
+        (wiki.link(overview, "macro/install", "Natro Macro"), h("Windows"), h(data["version"])),
+        (wiki.link(overview, "macro/revolution-desktop"), h("Windows · macOS · Linux"), h(revolution["desktop_release"]["tag"])),
+        (wiki.link(overview, "macro/revolution-mobile"), h("Android 11 이상 · iOS/iPadOS 미지원"), h(revolution["mobile_release"]["tag"])),
+    ]
+    natro_links = "".join(wiki.row(overview, "macro/" + item["id"], item["summary"]) for item in data["articles"])
+    revolution_links = "".join(wiki.row(overview, "macro/" + item["id"], item["summary"]) for item in revolution["articles"])
+    overview.body = section("지원 환경", table(("매크로", "지원 기기", "확인 버전"), compatibility, "매크로 지원 환경"))
+    overview.body += section("Natro", '<ul class="entry-list">' + natro_links + "</ul>")
+    overview.body += section("Revolution", '<ul class="entry-list">' + revolution_links + "</ul>")
 
 
 def register_entities(wiki, quests, bees, gear, fields, planters, encounters):
@@ -1252,7 +1269,7 @@ def main():
         "mobs": "출현 위치, 전투 점수, 체력과 처치 보상",
         "planters": "화분별 성장 시간과 수확 보상, 밭별 넥타",
         "tools": "벌 레벨업에 필요한 간식과 꿀 계산",
-        "macro": "Natro 매크로의 설정과 상태 로그",
+        "macro": "Natro 및 Revolution의 PC·Android 지원 환경과 설정",
         "guides": "성장, 자원 수급, 전투와 수집 공략",
     }
     for route, description in descriptions.items():

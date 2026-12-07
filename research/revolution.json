@@ -1,0 +1,147 @@
+{
+  "checked": "2026-12-07",
+  "desktop_release": {
+    "tag": "v0.9d-hotfix3",
+    "published_kst": "2026-12-07",
+    "url": "https://github.com/nosyliam/revolution-macro/releases/tag/v0.9d-hotfix3"
+  },
+  "mobile_first": {
+    "tag": "v0.3.0",
+    "published_kst": "2026-11-28",
+    "url": "https://github.com/nosyliam/RevolutionMobile/releases/tag/v0.3.0"
+  },
+  "mobile_release": {
+    "tag": "v0.4.2",
+    "published_kst": "2026-12-07",
+    "url": "https://github.com/nosyliam/RevolutionMobile/releases/tag/v0.4.2"
+  },
+  "articles": [
+    {
+      "id": "revolution-desktop",
+      "title": "Revolution Macro 데스크톱",
+      "version": "v0.9d-hotfix3",
+      "summary": "Windows · macOS · Linux",
+      "aliases": [
+        "Revo",
+        "레볼루션 매크로",
+        "리볼루션 매크로",
+        "AI Gather",
+        "Revolution PC",
+        "Sober"
+      ],
+      "links": [
+        [
+          "데스크톱 공식 다운로드",
+          "https://github.com/nosyliam/revolution-macro/releases/latest"
+        ],
+        [
+          "데스크톱 설정 문서",
+          "https://revolutionmacro.com/docs/"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "지원 환경",
+          "body": "Revolution Macro는 화면을 인식하고 입력을 보내는 벌떼 시뮬레이터용 매크로다. 데스크톱 릴리스는 Windows용 EXE, macOS용 DMG, Linux용 Flatpak을 배포한다. 모바일판은 별도 앱이다.",
+          "sources": [
+            "https://github.com/nosyliam/revolution-macro/releases/tag/v0.9d-hotfix3",
+            "https://revolutionmacro.com/"
+          ]
+        },
+        {
+          "title": "채집 방법",
+          "body": "밭별 고정 패턴과 화면의 토큰을 평가해 이동하는 AI Gather를 사용할 수 있다. 모드와 요금제에 따라 사용할 수 있는 기능이 다르며, 특정 모드가 항상 더 높은 수익을 내는 것은 아니다.",
+          "sources": [
+            "https://revolutionmacro.com/docs/",
+            "https://revolutionmacro.com/docs/ai-studio/",
+            "https://revolutionmacro.com/"
+          ]
+        },
+        {
+          "title": "첫 채집 설정",
+          "body": "Gather → Fields에서 밭을 하나 추가한 뒤 게임에서 사용하는 스프링클러와, 이동 속도 버프가 없는 상태의 Player Movespeed를 입력한다. 첫 실행에서 밭 도착, 채집, 복귀와 가방 변환을 차례로 확인한다.",
+          "sources": [
+            "https://revolutionmacro.com/docs/getting-started/first-gathering-session/"
+          ]
+        },
+        {
+          "title": "프리셋",
+          "body": "데스크톱에서 만든 Revolution 프리셋은 모바일판으로 가져올 수 있다. 모바일 앱에 구현된 옵션은 가져온 뒤 기기에서 다시 확인한다.",
+          "sources": [
+            "https://revolutionmacro.com/docs/getting-started/migrating-presets/",
+            "https://github.com/nosyliam/RevolutionMobile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revolution-mobile",
+      "title": "Revolution Mobile",
+      "version": "v0.4.2",
+      "summary": "Android 11 이상 · 휴대폰·태블릿",
+      "aliases": [
+        "폰 매크로",
+        "모바일 매크로",
+        "안드로이드 매크로",
+        "레볼루션 모바일",
+        "Revo Mobile",
+        "APK",
+        "아이폰",
+        "iOS"
+      ],
+      "links": [
+        [
+          "Android APK 공식 다운로드",
+          "https://github.com/nosyliam/RevolutionMobile/releases/latest"
+        ],
+        [
+          "모바일 설치 안내",
+          "https://github.com/nosyliam/RevolutionMobile/blob/main/docs/SETUP.md"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "공개 내역",
+          "body": "GitHub 첫 공개판 v0.3.0은 2026년 11월 28일, v0.4.2는 2026년 12월 7일에 배포되었다. 날짜는 한국시간 기준이며, 공개판은 베타다.",
+          "sources": [
+            "https://github.com/nosyliam/RevolutionMobile/releases/tag/v0.3.0",
+            "https://github.com/nosyliam/RevolutionMobile/releases/tag/v0.4.2",
+            "https://github.com/nosyliam/RevolutionMobile"
+          ]
+        },
+        {
+          "title": "지원 기기와 요구 사항",
+          "body": "Android 11 이상을 사용하는 휴대폰과 태블릿이 대상이다. 공식 배포 형식은 APK이며 PC, 루팅, 에뮬레이터 없이 작동한다. Wi-Fi와 Discord 또는 Patreon 로그인, 앱의 무선 디버깅 연결 설정이 필요하다. 공식 문서 기준으로 iPhone·iPad, 에뮬레이터, 클라우드 폰은 지원하지 않는다.",
+          "sources": [
+            "https://github.com/nosyliam/RevolutionMobile",
+            "https://github.com/nosyliam/RevolutionMobile/blob/main/docs/SETUP.md"
+          ]
+        },
+        {
+          "title": "채집과 수집 기능",
+          "body": "벌집 확보, 밭 이동, 스프링클러 설치, 패턴 채집, 복귀와 가방·풍선 변환을 지원한다. 공식 문서 기준으로 17개 밭과 15개 패턴을 제공하고 최대 3개 밭을 순환할 수 있다. v0.4.2에서는 몹 순회, 몬도 버프, 그룹 찾기, 핫바 아이템 기능이 추가되었다.",
+          "sources": [
+            "https://github.com/nosyliam/RevolutionMobile",
+            "https://github.com/nosyliam/RevolutionMobile/releases/tag/v0.4.2"
+          ]
+        },
+        {
+          "title": "데스크톱판과 차이",
+          "body": "모바일판의 기본 채집은 공개 문서에서 패턴 방식으로 안내한다. 데스크톱의 AI Gather 문서를 그대로 적용할 수 없으며, 공식 모바일 README에서는 퀘스트와 화분 자동화를 추후 기능으로 구분하고 있다.",
+          "sources": [
+            "https://github.com/nosyliam/RevolutionMobile",
+            "https://revolutionmacro.com/docs/"
+          ]
+        },
+        {
+          "title": "설치 후 확인",
+          "body": "공식 릴리스에서 APK를 받은 뒤 앱의 설치 안내를 따른다. Roblox 카메라를 Classic으로 맞추고 Gather에서 밭을 선택한 다음 Control에서 시작한다. 한 사이클로 벌집 확보, 밭 도착, 변환이 이어지는지 확인할 수 있다.",
+          "sources": [
+            "https://github.com/nosyliam/RevolutionMobile/blob/main/docs/SETUP.md",
+            "https://github.com/nosyliam/RevolutionMobile"
+          ]
+        }
+      ]
+    }
+  ]
+}
