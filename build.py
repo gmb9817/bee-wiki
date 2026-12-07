@@ -634,6 +634,7 @@ def add_quests(wiki, npcs, history):
             route = "quests/" + quest["id"]
             seq = quest.get("sequence")
             detail = wiki.add(route, quest["name_en"], "quests",
+                              aliases=SEARCH_ALIASES.get(quest["name_en"], ()),
                               subtitle=f'{data["name_ko"]} · {f"{seq}번째 일반 퀘스트" if seq else types[quest["type"]]}',
                               keywords=f'{data["name_ko"]} {NPC_EN[npc_id]} {keyword_data(quest)}')
             note = bullets(h(text) for text in quest.get("notes_ko", []))

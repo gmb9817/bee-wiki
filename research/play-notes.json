@@ -225,10 +225,39 @@
   ],
   "quests/polar-bear": [
     {
+      "title": "북극곰 버프의 효과",
+      "body": "북극곰 퀘스트를 제출하면 폴라 파워(Polar Power)가 1중첩 쌓인다. 중첩당 모든 벌의 최대 에너지가 5%씩 합산된다. 예를 들어 20중첩이면 기본 최대 에너지에 100%가 추가돼 두 배가 된다.",
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/polar-bear/index.html"]
+    },
+    {
       "title": "전투와 채집을 한 바퀴에 처리",
       "body": "북극곰 퀘스트는 반복되고 제출하면 Polar Power가 누적돼 벌의 에너지가 늘어난다. 처치 목표가 붙은 퀘스트는 필요한 몹이 다시 나올 시간을 기준으로 잡고, 같은 밭의 꽃가루를 요구하는 검은곰·정령곰 퀘스트가 있을 때 함께 간다.",
       "links": ["mobs", "guides/combat-routes"],
       "sources": ["https://beeswarmsimulatorwiki.com/wiki/polar-bear/", "https://beeswarmsimulatorwiki.com/wiki/stats/"]
+    }
+  ],
+  "mobs/rogue-vicious-bee": [
+    {
+      "title": "자연 발생과 밤의 종",
+      "body": "자연스럽게 밤이 될 때마다 야생 비셔스비가 나오는 것은 아니다. 밤에는 가시가 나타날 확률이 높아지고, 밤의 종을 사용하면 야생 비셔스비가 확정으로 생성된다.",
+      "links": ["gear/items/night-bell"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/rogue-vicious-bee/", "https://beeswarmsimulatorwiki.com/wiki/mobs/"]
+    }
+  ],
+  "mobs/stick-bug": [
+    {
+      "title": "대벌레에게 번역기를 주면",
+      "body": "번역기를 주면 대벌레와 직접 대화하고 대벌레 챌린지를 열 수 있다. 무료로 여는 데에는 36시간의 대기 시간이 있으며, 티켓 50장을 내면 다시 시작할 수 있다. 다른 사람이 연 챌린지에는 자신의 번역기 없이도 참가할 수 있다.",
+      "links": ["mobs/stick-bug-challenge", "gear/items/translator"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/stick-bug/index.html", "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/"]
+    }
+  ],
+  "gear/items/diamond-egg": [
+    {
+      "title": "다이아몬드 알 획득처",
+      "body": "티켓 텐트에서 400티켓으로 살 수 있다. 퀘스트에서는 검은곰의 Quest Of Legends, 판다곰의 Colossal Combat, 댑퍼곰의 The Long Haul이 확정 보상으로 준다. 메모리 매치와 일부 몹, 전설·슈프림 스프라우트에서도 얻을 수 있다.",
+      "links": ["gear/items/diamond-mask", "guides/memory-match"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/items/index.html", "https://bee-swarm-simulator.fandom.com/wiki/Ticket_Tent"]
     }
   ],
   "gear/items/cog-amulet": [

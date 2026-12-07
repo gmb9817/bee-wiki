@@ -53,7 +53,7 @@ def main():
             notes = [npc["name_ko"], group]
             if quest.get("sequence") is not None:
                 groups[group] += 1
-                notes.append(f'이 NPC의 전체 퀘스트 순서 {quest["sequence"]}번째')
+                notes.append(f'{npc["name_ko"]}의 전체 퀘스트 순서 {quest["sequence"]}번째')
                 if group:
                     notes.append(f"해당 퀘스트 계열의 {groups[group]}번째")
             quest_info[f'quests/{quest["id"]}/index.html'] = " · ".join(filter(None, notes))
@@ -73,24 +73,34 @@ def main():
             lines.insert(0, "시즌 기록 문서. 당시 내용이며 현재 수락 가능 여부를 보장하지 않음.")
         titles = (entry["title"], entry["english"], *entry["aliases"])
         headings = Counter()
+        discount = 0.8 if entry["archive"] else 1
         for title in titles:
+            compact_title = "".join(WORD.findall(normalize("NFKC", title).lower()))
+            if len(compact_title) > 1:
+                    weight = 52 if title in (entry["title"], entry["english"]) else 25
+                    headings["@" + compact_title] = max(headings["@" + compact_title], weight * discount)
             phrases, words, fragments = terms(title)
             for keys, weight in ((phrases, 16), (words, 8), (fragments, 3)):
                 for key in keys:
-                    headings[key] = max(headings[key], weight * (0.8 if entry["archive"] else 1))
+                    headings[key] = max(headings[key], weight * discount)
         phrases, words, fragments = terms(entry["keywords"][:2400])
         for key in (*phrases, *words, *fragments):
             headings[key] = max(headings[key], 1)
         for key, weight in headings.items():
             postings[key].append((len(documents), weight))
-        documents.append({"title": entry["title"], "path": path, "lines": lines})
+        aliases = list(dict.fromkeys(name for name in titles[1:] if name and name != entry["title"]))
+        documents.append({"title": entry["title"], "aliases": aliases, "path": path, "lines": lines})
 
     pages = DATA / "pages"
     pages.mkdir(parents=True, exist_ok=True)
     for start in range(0, len(documents), BATCH_SIZE):
         save(pages / f"{start // BATCH_SIZE}.json", documents[start:start + BATCH_SIZE])
     compact = {key: sorted(values, key=lambda row: -row[1])[:48] for key, values in postings.items()}
-    (DATA / "postings.mjs").write_text("export default " + json.dumps(compact, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    mob_ids = [index for index, doc in enumerate(documents) if doc["path"].startswith("mobs/")]
+    (DATA / "postings.mjs").write_text(
+        "export default " + json.dumps(compact, ensure_ascii=False, separators=(",", ":")) + ";\n"
+        + "export const mobIds = " + json.dumps(mob_ids) + ";\n", encoding="utf-8"
+    )
     print(f"Indexed {len(documents)} wiki pages for Workers AI.")
 
 
