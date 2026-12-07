@@ -1041,7 +1041,6 @@ def build_system_guides(wiki):
         page.body += section("관련 도감과 표", pills(wiki.link(page, route) for route in record["links"]))
         pages.append(page)
     directory_page(wiki, overview, "게임 시스템", [("", [wiki.row(overview, page.route, page.subtitle) for page in pages])])
-    return pages
 
 
 def add_tools(wiki, bees):
@@ -1279,12 +1278,18 @@ def main():
     add_planters(wiki, planters)
     add_tools(wiki, bees)
     add_macro(wiki)
-    systems = build_system_guides(wiki)
+    build_system_guides(wiki)
     add_guides(wiki, load("activities"))
-    links = "".join(f'<li><a href="{h(home.relative(page.path))}">{h(page.title)}<small>{h(page.subtitle)}</small>{icon("arrow")}</a></li>' for page in systems)
     community = "".join(f'<li><a href="{attr_url(url)}"><span>{h(label)}</span>{icon("arrow")}</a></li>'
                         for label, url in COMMUNITY_LINKS)
-    home.body = section("커뮤니티", f'<ul class="guide-list community-list">{community}</ul>') + section("게임 시스템", f'<ul class="guide-list">{links}</ul>')
+    introduction = (
+        '<p class="editorial-text">벌떼 시뮬레이터(Bee Swarm Simulator)는 Onett이 개발한 Roblox 양봉 게임이다. '
+        '알을 부화시켜 벌집을 키우고, 벌과 함께 밭에서 꽃가루를 모아 벌집에서 꿀로 바꾼다.</p>'
+        '<p class="editorial-text">꿀과 재료는 채집 도구, 가방, 벌집 슬롯을 구매하는 데 쓰인다. '
+        '벌이 늘어날수록 산 위쪽 구역이 열리며, 새 밭과 곰 NPC의 퀘스트, 몹과 보스에 접근할 수 있다.</p>'
+    )
+    home.body = (section("커뮤니티", f'<ul class="guide-list community-list">{community}</ul>')
+                 + section("What is 벌떼 시뮬레이터?", introduction, "what-is"))
     if any(not page.body for page in wiki.pages.values()):
         raise ValueError("Empty page generated")
     wiki.write()
