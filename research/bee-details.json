@@ -2,7 +2,7 @@
   "checked": "2026-12-07",
   "profiles": {
     "basic-bee": {
-      "description_ko": "특별한 재주는 없으나 여러 일에 두루 능하고 부지런한 벌이다.",
+      "description_ko": "평범한 벌. 어느 한쪽에 치우치지 않고 뭐든 두루 해내며, 일도 열심히 합니다!",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/0257312cf281d384ae4896fcce4b3a3b.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/11e3c29197c4020df948ba127da035a9.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/basic-bee/",
@@ -14,7 +14,7 @@
       ]
     },
     "bomber-bee": {
-      "description_ko": "주변 꽃의 꽃가루를 한꺼번에 채집하는 폭탄을 만드는 벌이다.",
+      "description_ko": "손재주가 좋은 벌입니다. 이 벌이 만든 폭탄은 주변의 모든 꽃에서 꽃가루를 모읍니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/6f047636d868d19273426eceb7330cb8.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/d329527ad28be1fe7dddf860e4ebc0d1.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
@@ -29,7 +29,7 @@
       ]
     },
     "brave-bee": {
-      "description_ko": "주인을 지키기 위해서라면 물러서지 않는 충직한 벌이다.",
+      "description_ko": "주인을 지키기 위해서라면 무슨 일이든 하는 충직한 벌입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/41358027013dbb8da93a77253df7a1b1.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/108496e511b7a3853734c495e3d27e71.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
@@ -41,7 +41,7 @@
       ]
     },
     "bumble-bee": {
-      "description_ko": "느긋하고 움직임이 느리지만 다른 벌보다 오래 일하는 벌이다.",
+      "description_ko": "느긋한 녀석입니다. 움직임은 조금 느리지만 다른 벌보다 더 힘써, 더 오래 일합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/714eae1f890853060f2ddf1f5d6a13b3.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/3d51d430a386aa8a3568ee888c157b48.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
@@ -56,7 +56,7 @@
       ]
     },
     "cool-bee": {
-      "description_ko": "빈정대는 성격의 벌로, 때때로 파란 꽃의 채집량을 높인다.",
+      "description_ko": "빈정거리기를 좋아하고, 다른 벌보다 조금 더 잘난 벌입니다. 가끔 파란 꽃에서 얻는 꽃가루를 늘려 줍니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/36dc1baa421c981ab64018874e216573.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/cabb8d85f3f2c3038e8d7bf71698d8cb.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
@@ -71,7 +71,7 @@
       ]
     },
     "hasty-bee": {
-      "description_ko": "쉴 새 없이 돌아다니고 때때로 플레이어의 걸음까지 빠르게 만드는 벌이다.",
+      "description_ko": "늘 이리저리 쏜살같이 날아다니는 벌입니다. 가끔은 당신까지 더 빨리 움직이게 합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/888cabf33a7ab17552a42d7aade63260.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/a462b4f0c32bda4674411fa2150121fe.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/hasty-bee/",
@@ -86,7 +86,7 @@
       ]
     },
     "looker-bee": {
-      "description_ko": "말없이 주위를 관찰하며 새로운 통찰을 얻는 벌이다.",
+      "description_ko": "이 조용한 벌은 늘 주위를 살피며 그 속에서 쓸모 있는 통찰을 얻습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/2d8f3d94b61006ddfe8192251d1a9dd9.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/e184b2f7ee90bf1d06a155b1b9e9a636.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
@@ -101,7 +101,7 @@
       ]
     },
     "rad-bee": {
-      "description_ko": "빨간 꽃을 즐겨 찾으며 다른 벌들의 선망을 받는 멋쟁이다.",
+      "description_ko": "빨간 꽃을 유난히 좋아하는 멋쟁이입니다. 다른 벌들도 모두 이 벌처럼 되고 싶어 합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/864b102a9c151d7b48e5174b504680b8.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/c037190eb21b826975f4902982491c86.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
@@ -116,7 +116,7 @@
       ]
     },
     "rascal-bee": {
-      "description_ko": "장난을 좋아하고, 재빠른 움직임과 강한 공격을 겸비한 벌이다.",
+      "description_ko": "재빨리 움직이고 세게 때리는 장난꾸러기입니다. 이 녀석에게서 눈을 떼지 마세요!",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/da716e8b51ab478b84a1287af571d979.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/5d466dfe0244cdce52b9641871a304fd.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rascal-bee/",
@@ -131,7 +131,7 @@
       ]
     },
     "stubborn-bee": {
-      "description_ko": "남이 시키는 일을 싫어하며 도리어 다른 이에게 갈 곳을 일러 주는 고집쟁이다.",
+      "description_ko": "누가 시키는 대로는 절대 움직이지 않는 고집쟁이입니다. 어디로 갈지 정하는 쪽은 언제나 이 벌입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/6255f59cf385579754c9fce3b7bd8eaa.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/592a7b4caff0fd780129a76346fae39f.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
@@ -146,7 +146,7 @@
       ]
     },
     "bubble-bee": {
-      "description_ko": "유충 시절을 바다에서 보냈다. 고향을 떠올리게 하는 파란 꽃을 좋아한다.",
+      "description_ko": "애벌레 때 바다에서 살았습니다. 고향이 생각난다며 파란 꽃을 무척 좋아합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/2512fb9482d8c13e9dc595be780d1fc0.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/2e479b7dfd35718f339872c1061df5f9.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bubble-bee/",
@@ -161,7 +161,7 @@
       ]
     },
     "bucko-bee": {
-      "description_ko": "파랑 벌을 이끄는 라일리 벌의 오랜 경쟁자로, 끈질긴 성격이 강점이다.",
+      "description_ko": "파랑 벌을 이끄는 우두머리이자 라일리 벌의 오랜 라이벌입니다. 끈기가 가장 큰 무기입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/6513711a5baa64f84f2ab43950b3194e.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/d78f18ba212c95efe0b5878bba6881eb.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bucko-bee/",
@@ -176,7 +176,7 @@
       ]
     },
     "commander-bee": {
-      "description_ko": "위험한 상황에서도 침착함을 유지하는 강인하고 엄격한 벌이다.",
+      "description_ko": "강하고 군더더기 없는 벌입니다. 상황이 험해져도 냉정을 잃지 않습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/636b3cdad15888afac4ea1c15f8f30c2.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/768a2b481308ee6524b63380569522e0.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/commander-bee/",
@@ -194,7 +194,7 @@
       ]
     },
     "demo-bee": {
-      "description_ko": "폭탄 벌에서 실력을 인정받아 올라온 정예 폭파 전문가다.",
+      "description_ko": "차근차근 승진해 정예가 된 폭탄 벌입니다. 폭발물이라면 이 벌의 전문이죠.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/ddb23ec944609e362566423eb9768167.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/73ed6d31ebf58d6579ef5aaba90eb9e9.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/demo-bee/",
@@ -209,7 +209,7 @@
       ]
     },
     "exhausted-bee": {
-      "description_ko": "불면증이 있어 느리게 움직이지만 잠을 자러 돌아갈 필요가 없다.",
+      "description_ko": "불면증에 시달리는 벌입니다. 움직임은 느리지만 잠을 잘 필요가 없습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/ef783501d01724e383ad42bebcd890e2.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/fe0b7b5d4481c6e9d197c52599395d50.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
@@ -227,7 +227,7 @@
       ]
     },
     "fire-bee": {
-      "description_ko": "알이었을 때 한여름 자동차 트렁크에 사흘 넘게 놓여 있었다는 벌이다.",
+      "description_ko": "아직 알일 때, 한여름 자동차 트렁크에 실수로 사흘 넘게 방치되었습니다!",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/e641459ad4920f7346064aed7a30840d.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/aa2370ffa2ca2460aeeff256ae65e732.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/fire-bee/",
@@ -242,7 +242,7 @@
       ]
     },
     "frosty-bee": {
-      "description_ko": "눈으로 만든 벌에 누군가 실크해트를 씌우자 마법처럼 살아났다.",
+      "description_ko": "눈으로 만든 벌입니다. 누군가 머리에 실크해트를 씌운 순간 마법처럼 살아났습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/f4a615d7c8ced82e905335c85919b857.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/df4046ce51f03e960251237a168cb51f.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
@@ -260,7 +260,7 @@
       ]
     },
     "honey-bee": {
-      "description_ko": "좋은 꿀을 배불리 먹고 있으며, 운이 좋으면 그 꿀을 나누어 준다.",
+      "description_ko": "최고급 꿀로 늘 배가 든든한 벌입니다. 운이 좋으면 그 꿀을 조금 나눠 줄지도 모릅니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/27de66bc4424ee64b02e3f0dcaf5bda9.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/6a6f434f7e1902219ce956bdb26cc60e.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/honey-bee/",
@@ -278,7 +278,7 @@
       ]
     },
     "rage-bee": {
-      "description_ko": "평생 억울한 일을 겪어 화가 많으며, 그 분노를 힘으로 바꾼다.",
+      "description_ko": "평생 억울한 일을 당해 몹시 화가 난 벌입니다. 그 분노를 제 힘으로 바꿉니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/9ac62239060c43dc54c25d769bdbd558.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/96d8b49b3996ce2475b0df6528058787.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
@@ -296,7 +296,7 @@
       ]
     },
     "riley-bee": {
-      "description_ko": "빨강 벌을 이끄는 벅코 벌의 오랜 경쟁자로, 불같은 기질 덕에 두각을 드러냈다.",
+      "description_ko": "빨강 벌을 이끄는 우두머리이자 벅코 벌의 오랜 라이벌입니다. 불같은 기질 덕에 다른 벌보다 앞서 나갔습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/3a42afca8ae4bea99971f01707323541.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/80117ce714081056e3cee612a65556b2.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
@@ -311,7 +311,7 @@
       ]
     },
     "shocked-bee": {
-      "description_ko": "마주치는 것마다 깜짝 놀라며, 그 성격에 적응하기 위해 특별한 재주를 익혔다.",
+      "description_ko": "마주치는 것마다 깜짝 놀라는 벌입니다. 그렇게 놀라면서도 살아가기 위해 특별한 재주를 익혔습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/2cc230d86b774385cf256ecba58f61db.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/015b7b807ad374601666f0dda7c1c623.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/shocked-bee/",
@@ -329,7 +329,7 @@
       ]
     },
     "baby-bee": {
-      "description_ko": "벌로서 맡은 일에는 아직 서툴지만 기쁨과 행운을 가져다준다.",
+      "description_ko": "아직 벌의 일에는 서툰 꼬마입니다. 그래도 기쁨을, 그리고 행운도 틀림없이 가져다줍니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/fa9be9881d4cb1757c9ff83688dbb9c0.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/14878cbec1061abf9445cbd228ba83a4.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
@@ -344,7 +344,7 @@
       ]
     },
     "carpenter-bee": {
-      "description_ko": "물건을 만드는 솜씨가 뛰어나 자신의 몸도 나무로 만들어 낸 벌이다.",
+      "description_ko": "건축에 재능이 있는 벌입니다. 자기 몸도 나무로 직접 만들었습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/9ea4107eb349640df51606d1ccd9a722.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/70fcb4f2f6a22b8cdb4b2db62bba47c8.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
@@ -362,7 +362,7 @@
       ]
     },
     "demon-bee": {
-      "description_ko": "증오를 원동력으로 삼아 강력한 마법을 쓰는 벌이다.",
+      "description_ko": "순수한 증오를 원동력으로 삼아 마법을 부리는 강력한 벌입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/f85bcffb7c5731da15c72d7c101b71ad.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/cdfbc31c71333730979a6f93f2d7e6f2.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
@@ -380,7 +380,7 @@
       ]
     },
     "diamond-bee": {
-      "description_ko": "매우 부유하고 거만하지만 그 태도를 뒷받침할 재산과 실력이 있는 벌이다.",
+      "description_ko": "엄청나게 부유하고 거만한 벌입니다. 다만 그런 태도를 뒷받침할 돈도 재능도 갖췄습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/a4253aee55b43c02c6b2fd16a3388a43.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/028aadeb0864bc96bf3ac2506a1f6a68.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
@@ -398,7 +398,7 @@
       ]
     },
     "lion-bee": {
-      "description_ko": "사자의 반쪽과 벌의 반쪽이 합쳐진 존재로, 밀림과 벌집 양쪽의 왕을 자처한다.",
+      "description_ko": "절반은 사자, 절반은 벌입니다. 밀림의 왕이자 벌집의 왕이기도 합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/37bf0aca4cc28c26da89183dd981260f.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/13d8324cb2245a1f3341a6d79665e204.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
@@ -413,7 +413,7 @@
       ]
     },
     "music-bee": {
-      "description_ko": "아름다운 날갯소리로 감동을 주며 그 재능으로 다른 벌을 북돋운다.",
+      "description_ko": "날갯소리가 어찌나 아름다운지 누구든 눈물을 흘릴 수 있습니다. 그 재능으로 동료를 북돋웁니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/8aa1a73508dc3794ccfb1397e599e2d5.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/fe740cfcc42bf8817f5074ac8d51cbb5.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
@@ -434,7 +434,7 @@
       ]
     },
     "ninja-bee": {
-      "description_ko": "가장 재빠른 벌이 되기 위해 오랜 세월 혹독하게 수련했다.",
+      "description_ko": "역대 가장 빠른 벌이 되기 위해 몇 년 동안 혹독한 훈련을 거쳤습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/4e2b6f2aa3ec248139bb28cbce09081b.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/73b6e18e27b74bf6dcd7508e6ef5207a.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
@@ -452,7 +452,7 @@
       ]
     },
     "shy-bee": {
-      "description_ko": "재능은 뛰어나지만 무리에 섞이기보다 방해받지 않고 혼자 일하기를 즐긴다.",
+      "description_ko": "재주가 뛰어나지만 다른 벌과 어울리기를 싫어합니다. 방해받지 않고 혼자 일하기를 바랍니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/71b8785cac99cab01f1d918abea6df8c.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/b97bebf9a3f0834ffaeef9c7348eb0b3.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
@@ -470,7 +470,7 @@
       ]
     },
     "buoyant-bee": {
-      "description_ko": "풍선처럼 가라앉지 않으며 언제든 잔치를 벌일 준비가 되어 있다.",
+      "description_ko": "풍선처럼 아무도 이 벌을 눌러 가라앉힐 수 없습니다. 언제든 파티를 열 준비가 되어 있습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/1ae9a9a8e4743e032689245667aa6a5d.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/7b8179829c4ec9dae025ee379dc8773a.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/buoyant-bee/",
@@ -492,7 +492,7 @@
       ]
     },
     "fuzzy-bee": {
-      "description_ko": "털뭉치처럼 보이는 벌로, 온몸의 털이 꽃의 수분을 돕는다.",
+      "description_ko": "덥수룩한 털뭉치처럼 보이지만 사실 벌입니다. 그 털이 꽃의 수분을 돕습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/9eaf095421107ba66ce27d30a1e3bb54.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/28f07226f23570bc4917b44a7049658a.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/",
@@ -514,7 +514,7 @@
       ]
     },
     "precise-bee": {
-      "description_ko": "조준에 빈틈이 없는 명사수로, 플레이어에게도 같은 정확함을 요구한다.",
+      "description_ko": "언제나 정확하게 겨누는 명사수입니다. 당신에게도 그만한 정확함을 기대합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/f8b72c42e66103edc51b9bb9e3992f05.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/533697c063b55eb9d4ca4084d52b70a9.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/precise-bee/",
@@ -529,7 +529,7 @@
       ]
     },
     "spicy-bee": {
-      "description_ko": "뜨거운 정도를 넘어 불타는 열기를 좋아해 만드는 꿀마저 맵다.",
+      "description_ko": "뜨거운 정도로는 이 벌을 만족시킬 수 없습니다. 불에 델 듯한 열기를 좋아하고, 이 벌의 꿀조차 맵습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/c2fdbc5663221c9eeaf1f2bd146d12e5.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/a682715c96c9a4f1a306d578067d03dc.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
@@ -551,7 +551,7 @@
       ]
     },
     "tadpole-bee": {
-      "description_ko": "자라면 개구리가 되기를 바라는 조그만 양서류 벌이다.",
+      "description_ko": "양서류처럼 물과 땅을 오가는 조그만 벌입니다. 다 자라면 개구리가 되고 싶어 합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/a3976199d8b0c9ff368c697176c0e7de.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/489b86176daa6cf4f8630a5be615f7bd.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/tadpole-bee/",
@@ -573,7 +573,7 @@
       ]
     },
     "vector-bee": {
-      "description_ko": "복잡한 삼각함수 방정식에서 생명을 얻었다는 벌이다.",
+      "description_ko": "엄청나게 복잡한 삼각함수 방정식으로 생명을 얻은 벌입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/482529d6ca1227a33ed7e7181e3e6564.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/840a9634c0ecc984540c04e4c58224dc.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
@@ -595,7 +595,7 @@
       ]
     },
     "bear-bee": {
-      "description_ko": "때때로 플레이어를 곰으로 변신시키는 다정한 벌이다.",
+      "description_ko": "일정한 간격으로 당신을 곰으로 바꾸어 주는 다정한 벌입니다!",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/c317d81370a544879d8d014d6a112832.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/f15c405617d76e629b8438e4d0ba80b2.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bear-bee/",
@@ -610,7 +610,7 @@
       ]
     },
     "cobalt-bee": {
-      "description_ko": "파랑을 지키는 영웅으로, 크림슨 벌과 함께 서로 다른 색의 벌을 하나로 묶으려 한다.",
+      "description_ko": "파랑이라면 무엇이든 지키는 슈퍼히어로입니다! 크림슨 벌과 함께 모든 색의 벌을 하나로 모으려 합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/832a377f004447c6831dec07ea560f22.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/940dc05af0a141d512ade10bfd96ff8b.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/cobalt-bee/",
@@ -628,7 +628,7 @@
       ]
     },
     "crimson-bee": {
-      "description_ko": "빨강을 지키는 영웅으로, 코발트 벌과 힘을 합쳐 모든 색의 벌이 어울리도록 돕는다.",
+      "description_ko": "빨강이라면 무엇이든 지키는 슈퍼히어로입니다! 코발트 벌과 함께 모든 색의 벌을 하나로 모으려 합니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/b0cd076c77fe886c05c19c5e8cf6fa52.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/44505e5d69c107efd4e027233230f760.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/crimson-bee/",
@@ -646,7 +646,7 @@
       ]
     },
     "digital-bee": {
-      "description_ko": "인공지능이 오작동하는 가상 벌로, 게임 자체를 오염시킨다는 설정이다.",
+      "description_ko": "인공지능이 오작동하는 가상의 벌입니다. 게임 자체를 오염시킵니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/388e5a7f6b7de265b7e9c09bc4b3fbff.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/804716311dbdce2766494d2da83167ba.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/digital-bee/",
@@ -672,7 +672,7 @@
       ]
     },
     "festive-bee": {
-      "description_ko": "다른 이들이 기뻐하는 모습을 보기 위해 선물을 나누는 유쾌한 벌이다.",
+      "description_ko": "선물 나누기를 좋아하는 유쾌한 벌입니다. 남이 기뻐하는 모습만으로도 일할 힘을 얻습니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/bfb8ced6f9a2062bc311773d2e4b2bb1.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/d13b17c0e9a0a628ce09abf95d098645.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/festive-bee/",
@@ -705,7 +705,7 @@
       ]
     },
     "gummy-bee": {
-      "description_ko": "말랑하고 달콤한 벌이다. 꽃을 Goo로 덮어 추가 꿀을 얻게 해 준다.",
+      "description_ko": "설탕처럼 달고 말랑말랑한 벌입니다. 꽃에 Goo를 덮어 추가 꿀을 얻게 해 줍니다!",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/85ba880827371f49ba8518c507deca96.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/b222c8d91ae94aeb115e1bc18915f8bf.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/",
@@ -723,7 +723,7 @@
       ]
     },
     "photon-bee": {
-      "description_ko": "순수한 빛으로 이루어진 존재가 잠시 벌의 형태를 취한 모습이다.",
+      "description_ko": "순수한 빛으로 이루어진 존재가 잠시 벌의 형태를 취한 모습입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/3fd246ce9bf2b516b3296520ddb1b156.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/e32e9c5e87ec39d031052fe10a49910a.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/photon-bee/",
@@ -741,7 +741,7 @@
       ]
     },
     "puppy-bee": {
-      "description_ko": "테니스공과 플레이어만 있으면 만족하는 장난기 많은 벌이다.",
+      "description_ko": "장난을 좋아하며 딱 두 가지에만 관심이 있는 벌입니다. 테니스공, 그리고 당신입니다!",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/65628084cecede298a9795bf772bb39f.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/ec4b2b6e6864b1aacd6d0f4a71412f36.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/puppy-bee/",
@@ -767,7 +767,7 @@
       ]
     },
     "tabby-bee": {
-      "description_ko": "고양이에게 길러진 다정한 벌이다. 플레이어와 가까워질수록 일솜씨가 좋아진다.",
+      "description_ko": "고양이들이 길러 준 다정한 벌입니다. 당신에게 마음을 열어 갈수록 일솜씨가 좋아집니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/adaf6477248afe8938b0e3b2fdb7db22.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/dff80b5c949e99b23959f2dcff5eb3d7.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/",
@@ -785,7 +785,7 @@
       ]
     },
     "vicious-bee": {
-      "description_ko": "상대에게 고통을 주는 것을 즐기는 냉혹한 벌이다.",
+      "description_ko": "아주 냉혹한 벌입니다. 상대에게 고통을 주는 일을 몹시 즐깁니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/20d2ed8ae7a87173d399cc516014e622.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/ea60a8349b024951124a337c9176af89.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/",
@@ -803,7 +803,7 @@
       ]
     },
     "windy-bee": {
-      "description_ko": "날씨처럼 강력하고 예측하기 어려운, 실체가 희미한 벌이다.",
+      "description_ko": "실체가 희미하면서도 날씨만큼 강력하고, 날씨만큼이나 예측하기 어려운 벌입니다.",
       "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/bf84eb6f6fc08228bc90781a307f8fb8.webp",
       "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/ff1b4f5e63f7a2e94e8ca67fe6c814d1.webp",
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/windy-bee/",

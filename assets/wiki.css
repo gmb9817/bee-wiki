@@ -140,6 +140,8 @@ td .entry-english{display:block}
 .catalogue-row .bee-render{flex:0 0 40px;width:40px;height:40px;object-fit:contain}
 .bee-profile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:24px;align-items:center;margin:0 0 24px}
 .bee-profile h3{margin:10px 0 5px;font-size:15px}
+.bee-description-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px}
+.bee-description-heading a{color:#765012;text-decoration:underline;text-underline-offset:.2em;font-size:12px}
 .bee-profile .catalog-entry-name{margin-bottom:4px}
 .bee-profile .editorial-text{margin:0}
 .bee-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}

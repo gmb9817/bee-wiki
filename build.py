@@ -714,7 +714,9 @@ def add_bees(wiki, directory, details):
                           for gifted, label in [(False, "일반"), (True, "영재")])
         description = (f'<div class="bee-profile"><div class="bee-gallery">{gallery}</div><div>'
                        + item_heading(page)
-                       + f'<p class="status">{h(rarity)} · {h(color)}</p><h3>게임 내 설명 <small>(한국어 요약)</small></h3>'
+                       + f'<p class="status">{h(rarity)} · {h(color)}</p>'
+                       + '<div class="bee-description-heading"><h3>게임 내 설명 <small>(한국어 번역)</small></h3>'
+                       + f'<a href="{attr_url(profile["source_url"])}" aria-label="{h(page.title)} 게임 내 영문 설명 보기">영문 설명 보기</a></div>'
                        + f'<p class="editorial-text">{h(profile["description_ko"])}</p></div></div>')
         stat_labels = {"energy": "에너지", "speed": "이동 속도", "attack": "기본 공격력", "gather_amount": "채집량",
                        "gather_time": "채집 간격", "convert_amount": "변환량", "convert_time": "변환 간격", "other": "기타"}
