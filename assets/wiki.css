@@ -15,7 +15,6 @@
     .mobile-menu{display:none;background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 11px;align-items:center;gap:7px}
     .search-area{padding:36px 0 28px}
     h1,h2,p{margin:0}
-    h1{font-size:clamp(46px,6.2vw,87px);font-weight:900;letter-spacing:-.04em;line-height:1.13}
     .search{display:flex;align-items:center;max-width:680px;background:#fff;border:1px solid #d7c49a;border-radius:12px;padding:5px 5px 5px 16px;min-height:57px}
     .search:focus-within{border-color:#946b16}
     .search svg{color:#765d2e}
@@ -84,52 +83,12 @@
 .skip-link:focus { transform: translateY(0); }
 .main:focus { outline: none; }
 .side nav a[aria-current="location"] { background: var(--honey); font-weight: 800; }
-.breadcrumb {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin: 0 0 14px;
-  font-size: 13px;
-  color: var(--muted);
-}
-.breadcrumb a, .source-line a, .footer a, .prose a, td a, .fact-list a,
+.source-line a, .footer a, .prose a, td a, .fact-list a,
 .objectives a, .facts a {
   color: #765012;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .2em;
-}
-.page-intro {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 24px;
-  padding: 6px 0 24px;
-}
-.page-intro h1 {
-  max-width: 32ch;
-  font-size: clamp(30px, 4vw, 51px);
-  line-height: 1.18;
-  overflow-wrap: anywhere;
-}
-.page-intro .english {
-  margin-top: 7px;
-  color: #705b32;
-  font-size: 14px;
-}
-.page-intro .description {
-  max-width: 66ch;
-  margin-top: 10px;
-  color: var(--muted);
-}
-.entity-image {
-  width: 112px;
-  height: 112px;
-  object-fit: contain;
-  padding: 10px;
-  border-radius: 12px;
-  background: #fff6d7;
-  flex: none;
 }
 .section { min-width: 0; }
 .section h2 { margin-bottom: 11px; }
@@ -262,9 +221,6 @@ td .fact-list > li { padding: 0; }
 }
 
 @media (max-width: 620px) {
-  .page-intro { gap: 12px; padding-bottom: 17px; }
-  .entity-image { width: 72px; height: 72px; padding: 5px; }
-  .page-intro h1 { font-size: clamp(27px, 8.3vw, 36px); }
   .section { padding: 20px 0 23px; }
   .directory-tools { gap: 8px; }
   .directory-tools label { flex: 1 1 132px; min-width: 0; }

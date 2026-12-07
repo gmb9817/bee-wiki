@@ -22,11 +22,6 @@
     }
   });
 
-  for (const image of document.querySelectorAll('.entity-image')) {
-    if (image.complete) image.hidden = !image.naturalWidth;
-    else image.addEventListener('load', () => { image.hidden = false; }, {once: true});
-  }
-
   for (const section of document.querySelectorAll('[data-directory]')) {
     const input = section.querySelector('[data-filter-text]');
     const select = section.querySelector('[data-filter-group]');

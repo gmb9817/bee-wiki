@@ -174,7 +174,6 @@ class Page:
     section: str
     english: str = ""
     subtitle: str = ""
-    parent: str = ""
     aliases: tuple = ()
     keywords: str = ""
     archive: bool = False
@@ -263,10 +262,6 @@ class Wiki:
         image = page.relative("bee-swarm.jpg")
         about = self.link(page, "sources", "출처와 확인 기준")
         title = f"{page.title} · 벌심 위키" if page.route else "벌심 위키"
-        breadcrumb = ""
-        if page.route and page.parent in self.pages and page.route not in ("search", "sources"):
-            back = self.link(page, page.parent)
-            breadcrumb = f'<nav class="breadcrumb" aria-label="상위 페이지">{back}<span aria-hidden="true">/</span><span>{h(page.title)}</span></nav>'
         return f'''<!doctype html>
 <html lang="ko">
 <head>
@@ -298,7 +293,7 @@ class Wiki:
         <button type="submit">검색</button>
       </form>
     </div>
-    {breadcrumb}
+    <h1 class="visually-hidden">{h(page.title)}</h1>
     {page.body}
     <footer class="footer">벌떼 시뮬레이터 비공식 한국어 팬 위키 <span aria-hidden="true">·</span> {about}</footer>
   </main>
@@ -323,13 +318,6 @@ class Wiki:
 
 def icon(name):
     return f'<svg aria-hidden="true"><use href="#icon-{name}"></use></svg>'
-
-
-def intro(page, image=""):
-    english = f'<p class="english" lang="en">{h(page.english)}</p>' if page.english and page.english != page.title else ""
-    desc = f'<p class="description">{h(page.subtitle)}</p>' if page.subtitle else ""
-    art = f'<img class="entity-image" src="{attr_url(image)}" alt="" width="112" height="112" hidden referrerpolicy="no-referrer">' if attr_url(image) else ""
-    return f'<header class="page-intro"><div><h1>{h(page.title)}</h1>{english}{desc}</div>{art}</header>'
 
 
 def section(title, content, ident=""):
@@ -423,7 +411,7 @@ def field_section(wiki, page, data, mobs, nectars, blooms):
         for row in data.get("flower_composition", []) if all(isinstance(row.get(color), dict) for color in colors)), "꽃 구성")
     entries = pills(wiki.link(page, f'fields/mobs/{slug(m["name_en"])}') for m in matching)
     petals = bullets(h(row[0][0]) for row in blooms if any(name in v for v in row[1]))
-    return intro(page) + details + section("꽃 구성", flowers) + section("이 밭에 등장하는 몹", entries) + section("나올 수 있는 꽃잎", petals) + source_block(data["source_url"])
+    return details + section("꽃 구성", flowers) + section("이 밭에 등장하는 몹", entries) + section("나올 수 있는 꽃잎", petals) + source_block(data["source_url"])
 
 
 def archive_name(npcs, key):
@@ -478,12 +466,12 @@ def keyword_data(quest):
 
 
 def directory_page(wiki, page, title, groups):
-    page.body = intro(page) + wiki.directory(title, groups)
+    page.body = wiki.directory(title, groups)
 
 
 def add_quests(wiki, npcs, history):
     overview = wiki.pages["quests"]
-    archive = wiki.add("quests/archive", "시즌과 과거 퀘스트", "quests", parent="quests",
+    archive = wiki.add("quests/archive", "시즌과 과거 퀘스트", "quests",
                        subtitle="비즈마스와 과거 이벤트에 등장했던 퀘스트를 찾아볼 수 있어.", archive=True)
     by_edition = defaultdict(list)
     archive_slugs = Counter()
@@ -496,9 +484,9 @@ def add_quests(wiki, npcs, history):
         base = f'quests/archive/{record["npc"]}/{slug(group) or "event"}/{slug(title) or "quest"}'
         archive_slugs[base] += 1
         route = f"{base}-{archive_slugs[base]}" if archive_slugs[base] > 1 else base
-        page = wiki.add(route, title, "quests", parent=archive.route,
+        page = wiki.add(route, title, "quests",
                         subtitle=f"{npc} · {edition}", archive=True, keywords=keyword_data(record))
-        page.body = intro(page) + section("목표", objectives(wiki, page, record["objectives"])) + section("보상", rewards(wiki, page, record["rewards"])) + source_block(record.get("source_url"))
+        page.body = section("목표", objectives(wiki, page, record["objectives"])) + section("보상", rewards(wiki, page, record["rewards"])) + source_block(record.get("source_url"))
         by_edition[group].append(wiki.row(archive, page.route, npc, f"{npc} {page.keywords}"))
     directory_page(wiki, archive, "시즌 기록", sorted(by_edition.items(), reverse=True))
     npc_rows = []
@@ -512,7 +500,7 @@ def add_quests(wiki, npcs, history):
         for quest in quests:
             route = "quests/" + quest["id"]
             seq = quest.get("sequence")
-            detail = wiki.add(route, quest["name_en"], "quests", parent=page.route,
+            detail = wiki.add(route, quest["name_en"], "quests",
                               subtitle=f'{data["name_ko"]} · {f"{seq}번째 일반 퀘스트" if seq else types[quest["type"]]}',
                               keywords=f'{data["name_ko"]} {NPC_EN[npc_id]} {keyword_data(quest)}')
             note = bullets(h(text) for text in quest.get("notes_ko", []))
@@ -532,7 +520,7 @@ def add_quests(wiki, npcs, history):
                 sequence = '<nav class="sequence" aria-label="퀘스트 순서">' + "".join(
                     f'<a href="{h(detail.relative(path + "/index.html"))}"><small>{label}</small>{h(main[seq - 2 if label == "이전 퀘스트" else seq]["name_en"])}</a>'
                     for path, label in adjacent) + "</nav>" if adjacent else ""
-            detail.body = intro(detail) + section("수락 조건", note) + section("목표", objectives(wiki, detail, quest["objectives"])) + section("보상", loot) + section("관련 문서", wiki.refs(detail, quest.get("related_sources", []))) + sequence + source_block(data["source_url"])
+            detail.body = section("수락 조건", note) + section("목표", objectives(wiki, detail, quest["objectives"])) + section("보상", loot) + section("관련 문서", wiki.refs(detail, quest.get("related_sources", []))) + sequence + source_block(data["source_url"])
             grouped[types[quest["type"]]].append(wiki.row(page, route, f"{seq}번째" if seq else "", detail.keywords))
         location = NPC_LOCATIONS.get(npc_id, localize(data.get("location_en", [])))
         access = localize(data.get("access_en", []))
@@ -550,8 +538,8 @@ def add_quests(wiki, npcs, history):
             else:
                 continue
             repeatable.append(f'<details class="disclosure"><summary>{h(label)}</summary>{reward_table}</details>')
-        page.body = intro(page, data.get("image_reference_url", "")) + details + wiki.directory("퀘스트 목록", grouped.items()) + section("반복·누적 보상", "".join(repeatable)) + source_block(data["source_url"])
-    overview.body = intro(overview) + wiki.directory("퀘스트 NPC", [("", npc_rows)]) + section("시즌 기록", pills([wiki.link(overview, archive.route, f"시즌·과거 퀘스트 {len(history)}개")]))
+        page.body = details + wiki.directory("퀘스트 목록", grouped.items()) + section("반복·누적 보상", "".join(repeatable)) + source_block(data["source_url"])
+    overview.body = wiki.directory("퀘스트 NPC", [("", npc_rows)]) + section("시즌 기록", pills([wiki.link(overview, archive.route, f"시즌·과거 퀘스트 {len(history)}개")]))
 
 
 def add_bees(wiki, bees):
@@ -569,7 +557,7 @@ def add_bees(wiki, bees):
                        (("영재 벌집 보너스", "gifted_bonus"), ("능력 토큰", "ability_tokens"), ("패시브", "passives"))])
         fields = facts([("좋아하는 밭", h(localize(record.get("likes", [])))), ("싫어하는 밭", h(localize(record.get("dislikes", []))))])
         discrepancy = '<p class="notice">기본 공격력은 자료마다 8과 9로 달라. 아래 값은 벌 전체 표 기준이야.</p>' if record["id"] == "vicious-bee" else ""
-        page.body = intro(page, record.get("image_reference_url", "")) + discrepancy + section("기본 능력치", stats) + section("능력과 영재 효과", bonus) + section("선호 밭", fields) + source_block(record["source_url"], WIKI+"bees/")
+        page.body = discrepancy + section("기본 능력치", stats) + section("능력과 영재 효과", bonus) + section("선호 밭", fields) + source_block(record["source_url"], WIKI+"bees/")
     directory_page(wiki, overview, "벌 목록", grouped.items())
 
 
@@ -590,8 +578,8 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables):
             cost += facts([("획득처", h(localize(record["shop_en"])))])
         recipe = recipes_by_name.get(record["name_en"])
         recipe_html = rewards(wiki, page, recipe["ingredients"]) if recipe else ""
-        page.body = intro(page, record.get("image_reference_url", "")) + section("효과", stats) + section("가격과 획득처", cost) + section("블렌더 재료", recipe_html) + source_block(record["source_url"], *record.get("acquisition_refs", []))
-    overview.body = intro(overview) + pills(wiki.link(overview, route) for route in (catalog.route, recipe_page.route, badge_page.route)) + wiki.directory("장비와 재료 목록", groups.items())
+        page.body = section("효과", stats) + section("가격과 획득처", cost) + section("블렌더 재료", recipe_html) + source_block(record["source_url"], *record.get("acquisition_refs", []))
+    overview.body = pills(wiki.link(overview, route) for route in (catalog.route, recipe_page.route, badge_page.route)) + wiki.directory("장비와 재료 목록", groups.items())
     equip_groups = defaultdict(list)
     for record in bees:
         page = wiki.pages[f'gear/beequips/{record["id"]}']
@@ -605,18 +593,18 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables):
         stats_table = table(("범위", "옵션", "가능한 수치"),
                             ([h({"Bee stats": "장착한 벌", "Hive Bonus": "벌집 전체", "Ability": "능력"}.get(stat["scope_en"], stat["scope_en"])),
                               h(stat["stat_en"]), h(stat["range_en"])] for stat in record.get("possible_stats", [])), "비큅 옵션")
-        page.body = intro(page, record.get("image_reference_url", "")) + section("장착 조건", restrictions + wiki.refs(page, record.get("allowed_bee_links", []))) + section("옵션 범위", stats_table) + source_block(record["source_url"], *record.get("acquisition_refs", []))
-    catalog.body = intro(catalog) + wiki.directory("비큅 목록", equip_groups.items()) + "".join(fact_table(record) for record in equip_tables)
-    recipe_page.body = intro(recipe_page) + table(("결과물", "재료"),
+        page.body = section("장착 조건", restrictions + wiki.refs(page, record.get("allowed_bee_links", []))) + section("옵션 범위", stats_table) + source_block(record["source_url"], *record.get("acquisition_refs", []))
+    catalog.body = wiki.directory("비큅 목록", equip_groups.items()) + "".join(fact_table(record) for record in equip_tables)
+    recipe_page.body = table(("결과물", "재료"),
         ([wiki.term(recipe_page, r["item_en"]), rewards(wiki, recipe_page, r["ingredients"])] for r in recipes), "블렌더 레시피") + source_block(WIKI + "blender/")
     groups = defaultdict(list)
     for data in badges:
         title = data["badge_en"]
-        page = wiki.add(f'gear/badges/{slug(title)}', f"{localize(title)} 뱃지", "gear", english=f"{title} Badges", parent=badge_page.route,
+        page = wiki.add(f'gear/badges/{slug(title)}', f"{localize(title)} 뱃지", "gear", english=f"{title} Badges",
                         keywords=" ".join(localize(r["requirements"]) for r in data["tiers"]))
         levels = table(("등급", "조건", "보상"),
             ([h(t["rank_en"]), h(localize(t["requirements"])), rewards(wiki, page, t["rewards"], multiplier=True)] for t in data["tiers"]), "등급별 조건과 보상")
-        page.body = intro(page) + levels + source_block(data["source_url"])
+        page.body = levels + source_block(data["source_url"])
         groups[""].append(wiki.row(badge_page, page.route))
     directory_page(wiki, badge_page, "종류별 뱃지", groups.items())
 
@@ -632,7 +620,7 @@ def add_fields(wiki, data, nectars):
         area = "시작 구역" if zone == 0 else f"벌 {zone}마리 구역" if zone else "특수 구역"
         groups[area].append(wiki.row(overview, page.route))
         page.body = field_section(wiki, page, record, data["mobs"], nectars, blooms)
-    overview.body = intro(overview) + pills(wiki.link(overview, path) for path in
+    overview.body = pills(wiki.link(overview, path) for path in
         ("fields/mobs", "fields/bloom", "fields/stick-bug", "fields/sprouts")) + wiki.directory("밭 목록", groups.items())
     boss_data = {slug(record["name_en"]): record for record in data["bosses"]}
     mobs = defaultdict(list)
@@ -652,16 +640,16 @@ def add_fields(wiki, data, nectars):
         extra = []
         if code == "stick-bug":
             extra.append(wiki.link(page, "fields/stick-bug"))
-        page.body = intro(page) + details + section("전투 수치", stats) + section("보상", drops) + section("처치 횟수별 보상", milestones) + "".join(progression) + pills(extra) + source_block(record["source_url"])
+        page.body = details + section("전투 수치", stats) + section("보상", drops) + section("처치 횟수별 보상", milestones) + "".join(progression) + pills(extra) + source_block(record["source_url"])
     directory_page(wiki, catalog, "몹과 보스 목록", mobs.items())
     bloom = wiki.pages["fields/bloom"]
-    bloom.body = intro(bloom) + "".join(fact_table(record) for record in reversed(data["bloom_tables"]))
+    bloom.body = "".join(fact_table(record) for record in reversed(data["bloom_tables"]))
     challenges = wiki.pages["fields/stick-bug"]
-    challenges.body = intro(challenges) + "".join(fact_table(record) for record in sorted(
+    challenges.body = "".join(fact_table(record) for record in sorted(
         (row for row in data["challenge_and_sprout_tables"] if "stick-bug-challenge" in row["source_url"]),
         key=lambda row: row["heading_en"] != "Amulets"))
     sprouts = wiki.pages["fields/sprouts"]
-    sprouts.body = intro(sprouts) + "".join(fact_table(record) for record in data["challenge_and_sprout_tables"] if record["heading_en"] == "Drops Table")
+    sprouts.body = "".join(fact_table(record) for record in data["challenge_and_sprout_tables"] if record["heading_en"] == "Drops Table")
 
 
 def add_planters(wiki, data):
@@ -699,8 +687,8 @@ def add_planters(wiki, data):
                     link = wiki.link(page, f'planters/nectar/{slug(nectar["type_en"])}')
                     bonuses.append(link + " · " + h(boost.split(" from ", 1)[0]))
         known_drops = [d for d in drops if d["planter"] == data_item["id"]]
-        page.body = intro(page, data_item.get("image_reference_url", "")) + growth + section("구매 재료", rewards(wiki, page, data_item.get("cost", []))) + section("넥타 보너스", bullets(bonuses)) + section("확정 드롭", render_drops(page, known_drops)) + source_block(data_item["source_url"], *(d["source_url"] for d in known_drops))
-    overview.body = intro(overview) + pills(wiki.link(overview, r) for r in (nectars_page.route, drops_page.route)) + wiki.directory("화분 목록", [("", planter_rows)])
+        page.body = growth + section("구매 재료", rewards(wiki, page, data_item.get("cost", []))) + section("넥타 보너스", bullets(bonuses)) + section("확정 드롭", render_drops(page, known_drops)) + source_block(data_item["source_url"], *(d["source_url"] for d in known_drops))
+    overview.body = pills(wiki.link(overview, r) for r in (nectars_page.route, drops_page.route)) + wiki.directory("화분 목록", [("", planter_rows)])
     nectar_rows = []
     for nectar in data["nectar"]:
         page = wiki.pages[f'planters/nectar/{slug(nectar["type_en"])}']
@@ -710,9 +698,9 @@ def add_planters(wiki, data):
         for boost in nectar["planter_bonuses"]:
             amount, sep, planter = boost.partition(" from ")
             planter_bonus.append(h(amount) + (" · " + wiki.term(page, planter) if sep else ""))
-        page.body = intro(page) + section("효과", bullets(h(v) for v in nectar["buffs"])) + section("얻을 수 있는 밭", fields) + section("화분 보너스", bullets(planter_bonus)) + source_block(nectar["source_url"])
+        page.body = section("효과", bullets(h(v) for v in nectar["buffs"])) + section("얻을 수 있는 밭", fields) + section("화분 보너스", bullets(planter_bonus)) + source_block(nectar["source_url"])
     directory_page(wiki, nectars_page, "넥타 목록", [("", nectar_rows)])
-    drops_page.body = intro(drops_page) + render_drops(drops_page, drops) + source_block(WIKI + "planter/")
+    drops_page.body = render_drops(drops_page, drops) + source_block(WIKI + "planter/")
 
 
 def add_guides(wiki, guides, activities):
@@ -727,32 +715,32 @@ def add_guides(wiki, guides, activities):
         14: ["fields/stump-field"], 15: ["fields/mobs/commando-chick"], 16: ["fields/stick-bug"],
     }
     for i, (group, title, text) in enumerate(guides, 1):
-        page = wiki.add(f"guides/tip-{i:02}", title, "guides", parent="guides",
+        page = wiki.add(f"guides/tip-{i:02}", title, "guides",
                         aliases=tuple(alias for term, values in SEARCH_ALIASES.items() if term.casefold() in text.casefold() for alias in values),
                         keywords=plain_markdown(text), subtitle=group)
         groups[group].append(wiki.row(overview, page.route, "", plain_markdown(text)))
-        page.body = intro(page) + '<div class="prose">' + markdown_link_paragraph(text) + "</div>" + section(
+        page.body = '<div class="prose">' + markdown_link_paragraph(text) + "</div>" + section(
             "관련 문서", pills(wiki.link(page, route) for route in shortcuts.get(i, []) if route in wiki.pages))
     memory = wiki.pages["guides/memory-match"]
-    memory.body = intro(memory) + table(("종류", "위치", "비용", "쿨타임", "보드"), (
+    memory.body = table(("종류", "위치", "비용", "쿨타임", "보드"), (
         [h(row[key]) for key in ("name_en", "location", "cost", "cooldown", "size")]
         for row in activities["memory_match"]), "메모리 매치") + source_block(WIKI + "memory-match/")
     wind = wiki.pages["guides/wind-shrine"]
-    wind.body = intro(wind) + "".join(fact_table(row) for row in activities["wind_shrine_tables"])
-    overview.body = intro(overview) + pills([wiki.link(overview, memory.route), wiki.link(overview, wind.route)]) + wiki.directory("꿀팁 목록", groups.items())
+    wind.body = "".join(fact_table(row) for row in activities["wind_shrine_tables"])
+    overview.body = pills([wiki.link(overview, memory.route), wiki.link(overview, wind.route)]) + wiki.directory("꿀팁 목록", groups.items())
 
 
 def register_entities(wiki, quests, bees, gear, fields, planters):
     for npc, data in quests.items():
         english = NPC_EN[npc]
         aliases = ("과학곰",) if npc == "science-bear" else ()
-        page = wiki.add(f"quests/{npc}", data["name_ko"], "quests", english=english, parent="quests",
+        page = wiki.add(f"quests/{npc}", data["name_ko"], "quests", english=english,
                         subtitle=f'{len(data["quests"])}개의 퀘스트', aliases=aliases)
         wiki.entity(page, data["source_url"])
     for record in bees:
         name = record["name_en"]
         text = " ".join(localize(record.get(k, [])) for k in ("gifted_bonus", "ability_tokens", "passives"))
-        page = wiki.add(f'bees/{record["id"]}', record.get("name_ko", name), "bees", english=name, parent="bees",
+        page = wiki.add(f'bees/{record["id"]}', record.get("name_ko", name), "bees", english=name,
                         aliases=SEARCH_ALIASES.get(name, ()), keywords=text,
                         subtitle=f'{RARITY.get(record["rarity"], record["rarity"])} · {COLOR.get(record["color"], record["color"])}')
         wiki.entity(page, record["source_url"])
@@ -760,13 +748,13 @@ def register_entities(wiki, quests, bees, gear, fields, planters):
         name = record["name_en"]
         keywords = " ".join([*record.get("stats", []), *record.get("shop_en", []),
                              *(localize(entry.get("item_en", "")) for entry in record.get("cost", []))])
-        page = wiki.add(f'gear/items/{record["id"]}', localize(name), "gear", english=name, parent="gear",
+        page = wiki.add(f'gear/items/{record["id"]}', localize(name), "gear", english=name,
                         aliases=SEARCH_ALIASES.get(name, ()), keywords=keywords,
                         subtitle=GEAR.get(record["category_en"], record["category_en"]))
         wiki.entity(page, record["source_url"] if record["source_url"] != WIKI + "items/" else "")
     for record in gear["beequips"]:
         name = record["name_en"]
-        page = wiki.add(f'gear/beequips/{record["id"]}', name, "gear", parent="gear/beequips",
+        page = wiki.add(f'gear/beequips/{record["id"]}', name, "gear",
                         keywords=" ".join(r["stat_en"] for r in record.get("possible_stats", [])),
                         subtitle=GEAR.get(record["category_en"], record["category_en"]))
         wiki.entity(page, record["source_url"])
@@ -774,43 +762,43 @@ def register_entities(wiki, quests, bees, gear, fields, planters):
         name = record["name_en"]
         title = record["name_ko"]
         NAMES[name] = title
-        page = wiki.add(f'fields/{record["id"]}', title, "fields", english=name, parent="fields",
+        page = wiki.add(f'fields/{record["id"]}', title, "fields", english=name,
                         aliases=SEARCH_ALIASES.get(name, ()))
         wiki.entity(page, record["source_url"])
     for record in fields["mobs"]:
         name = record["name_en"]
         code = slug(name)
         aliases = SEARCH_ALIASES.get(name, ())
-        page = wiki.add(f"fields/mobs/{code}", localize(name), "fields", english=name, parent="fields/mobs",
+        page = wiki.add(f"fields/mobs/{code}", localize(name), "fields", english=name,
                         subtitle=MOB_GROUPS.get(record["category_en"], record["category_en"]),
                         aliases=aliases, keywords=localize(record.get("locations_en", [])))
         wiki.entity(page, record["source_url"])
     for record in planters["planters"]:
         name = record["name_en"]
-        page = wiki.add(f'planters/{record["id"]}', localize(name), "planters", english=name, parent="planters",
+        page = wiki.add(f'planters/{record["id"]}', localize(name), "planters", english=name,
                         aliases=SEARCH_ALIASES.get(name, ()), keywords=" ".join(record.get("shop_en", [])))
         wiki.entity(page, record["source_url"])
     for record in planters["nectar"]:
         name = record["type_en"]
-        wiki.add(f"planters/nectar/{slug(name)}", name + " 넥타", "planters", english=name, parent="planters/nectar",
+        wiki.add(f"planters/nectar/{slug(name)}", name + " 넥타", "planters", english=name,
                  keywords=localize(record["fields"]))
 
 
 def add_special(wiki):
-    for route, title, section_name, parent, subtitle, aliases in (
-        ("gear/beequips", "비큅", "gear", "gear", "벌에 장착하는 장비와 옵션을 찾아봐.", ("비큅 케이스", "Beequip", "비퀩")),
-        ("gear/blender", "블렌더 제작표", "gear", "gear", "제작 결과물 한 개에 필요한 재료를 정리했어.", ("블렌더", "믹서기", "Blender")),
-        ("gear/badges", "뱃지", "gear", "gear", "뱃지의 등급별 목표와 영구 보상을 볼 수 있어.", ("배지", "Ace", "Badge")),
-        ("fields/mobs", "몹과 보스", "fields", "fields", "", ()),
-        ("fields/bloom", "Bloom과 꽃잎", "fields", "fields", "꽃잎 색별로 나오는 밭과 효과를 확인해.", ("핑크 페탈", "분홍 꽃잎", "Pink Petal")),
-        ("fields/stick-bug", "대벌레 챌린지", "fields", "fields", "친구가 연 판에도 참가할 수 있는 10분 제한 보스전이야.", ("스틱버그", "Stick Bug Challenge")),
-        ("fields/sprouts", "스프라우트", "fields", "fields", "스프라우트 종류별 보상표야.", ("새싹", "Sprout")),
-        ("planters/nectar", "넥타", "planters", "planters", "넥타별 효과와 해당하는 밭을 확인해.", ("Nectar",)),
-        ("planters/drops", "화분 확정 드롭", "planters", "planters", "특정 화분과 밭을 조합해 얻는 보상과 쿨타임이야.", ("왁스", "글루", "확정 드롭")),
-        ("guides/memory-match", "메모리 매치", "guides", "guides", "짝 맞추기 기계별 위치와 비용을 정리했어.", ("Memory Match", "메모리 게임")),
-        ("guides/wind-shrine", "바람 신사", "guides", "guides", "기부 재료마다 얻는 평판과 꿀을 확인해.", ("Wind Shrine", "바람병")),
+    for route, title, section_name, subtitle, aliases in (
+        ("gear/beequips", "비큅", "gear", "벌에 장착하는 장비와 옵션을 찾아봐.", ("비큅 케이스", "Beequip", "비퀩")),
+        ("gear/blender", "블렌더 제작표", "gear", "제작 결과물 한 개에 필요한 재료를 정리했어.", ("블렌더", "믹서기", "Blender")),
+        ("gear/badges", "뱃지", "gear", "뱃지의 등급별 목표와 영구 보상을 볼 수 있어.", ("배지", "Ace", "Badge")),
+        ("fields/mobs", "몹과 보스", "fields", "", ()),
+        ("fields/bloom", "Bloom과 꽃잎", "fields", "꽃잎 색별로 나오는 밭과 효과를 확인해.", ("핑크 페탈", "분홍 꽃잎", "Pink Petal")),
+        ("fields/stick-bug", "대벌레 챌린지", "fields", "친구가 연 판에도 참가할 수 있는 10분 제한 보스전이야.", ("스틱버그", "Stick Bug Challenge")),
+        ("fields/sprouts", "스프라우트", "fields", "스프라우트 종류별 보상표야.", ("새싹", "Sprout")),
+        ("planters/nectar", "넥타", "planters", "넥타별 효과와 해당하는 밭을 확인해.", ("Nectar",)),
+        ("planters/drops", "화분 확정 드롭", "planters", "특정 화분과 밭을 조합해 얻는 보상과 쿨타임이야.", ("왁스", "글루", "확정 드롭")),
+        ("guides/memory-match", "메모리 매치", "guides", "짝 맞추기 기계별 위치와 비용을 정리했어.", ("Memory Match", "메모리 게임")),
+        ("guides/wind-shrine", "바람 신사", "guides", "기부 재료마다 얻는 평판과 꿀을 확인해.", ("Wind Shrine", "바람병")),
     ):
-        wiki.add(route, title, section_name, parent=parent, subtitle=subtitle, aliases=aliases)
+        wiki.add(route, title, section_name, subtitle=subtitle, aliases=aliases)
 
 
 class LocalLinks(HTMLParser):
@@ -854,9 +842,9 @@ def main():
     for route, description in descriptions.items():
         wiki.add(route, NAV[route][0], route, subtitle=description)
     search = wiki.add("search", "검색 결과", "_")
-    search.body = intro(search) + '<p class="status" role="status" data-search-status>검색 결과를 불러오는 중이야.</p><ul class="results" data-search-results></ul><button type="button" class="load-more" data-search-more hidden>결과 더 보기</button><noscript><p>사이트 검색을 쓰려면 브라우저에서 JavaScript를 켜줘. 왼쪽 메뉴로 자료를 둘러볼 수 있어.</p></noscript>'
+    search.body = '<p class="status" role="status" data-search-status>검색 결과를 불러오는 중이야.</p><ul class="results" data-search-results></ul><button type="button" class="load-more" data-search-more hidden>결과 더 보기</button><noscript><p>사이트 검색을 쓰려면 브라우저에서 JavaScript를 켜줘. 왼쪽 메뉴로 자료를 둘러볼 수 있어.</p></noscript>'
     sources = wiki.add("sources", "출처와 확인 기준", "_", subtitle=f"자료 수집 기준일 {CHECKED}")
-    sources.body = intro(sources) + '<div class="prose"><p>퀘스트 목표, 가격, 능력치와 보상은 아래 공개 게임 자료를 바탕으로 정리했어. 게임 내 영문 이름을 함께 표시했고, 값이 엇갈리는 경우에는 해당 페이지나 자료 목차에 적어뒀어.</p></div>' + section("참고 자료",
+    sources.body = '<div class="prose"><p>퀘스트 목표, 가격, 능력치와 보상은 아래 공개 게임 자료를 바탕으로 정리했어. 게임 내 영문 이름을 함께 표시했고, 값이 엇갈리는 경우에는 해당 페이지나 자료 목차에 적어뒀어.</p></div>' + section("참고 자료",
         bullets([f'<a href="{GAME}">Roblox 공식 게임 페이지 · Onett</a>', '<a href="https://beeswarmsimulatorwiki.com/">Bee Swarm Simulator Wiki</a>',
                  '<a href="https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki">Bee Swarm Simulator Fandom Wiki</a>',
                  '<a href="https://bssmeta.org/about">BSSMeta</a>',
@@ -876,7 +864,7 @@ def main():
     add_guides(wiki, GUIDES, load("activities"))
     featured = [(1, "첫 번역기는 누구에게 줄까?", "퀘스트"), (16, "대벌레 챌린지 처음 참가하기", "밭과 보스"), (11, "스팅어 빠르게 모으기", "장비와 재료")]
     links = "".join(f'<li><a href="{h(home.relative(wiki.pages[f"guides/tip-{i:02}"].path))}">{h(title)}<small>{h(category)}</small>{icon("arrow")}</a></li>' for i, title, category in featured)
-    home.body = '<h1 class="visually-hidden">벌심 위키</h1>' + section("바로 보는 꿀팁", f'<ul class="guide-list">{links}</ul>')
+    home.body = section("바로 보는 꿀팁", f'<ul class="guide-list">{links}</ul>')
     if any(not page.body for page in wiki.pages.values()):
         raise ValueError("Empty page generated")
     wiki.write()
