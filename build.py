@@ -203,6 +203,24 @@ def attr_url(url):
     return h(url) if urlsplit(url).scheme == "https" else ""
 
 
+def apply_item_names(records):
+    dictionary = load("item-names")["items"]
+    ids = {record["id"] for record in records}
+    if ids != dictionary.keys():
+        raise ValueError(f"Item names missing: {sorted(ids - dictionary.keys())}; unused names: {sorted(dictionary.keys() - ids)}")
+    for record in records:
+        original = record["name_en"]
+        english = original.removeprefix("thumbs ")
+        korean, *aliases = dictionary[record["id"]]
+        older_name = NAMES.get(english)
+        if older_name and older_name != korean:
+            aliases.append(older_name)
+        record["name_en"] = english
+        record["name_ko"] = korean
+        record["aliases_ko"] = tuple(dict.fromkeys(alias for alias in aliases if alias != korean))
+        NAMES[english] = korean
+
+
 def versioned_asset(path):
     content = (ROOT / path).read_text(encoding="utf-8").encode("utf-8")
     return path + "?v=" + sha256(content).hexdigest()[:12]
@@ -237,6 +255,7 @@ class Wiki:
         self.icons = (ASSETS / "icons.inc").read_text(encoding="utf-8")
         self.stylesheet_url = versioned_asset("assets/wiki.css")
         self.level_script_url = versioned_asset("assets/bee-level.js")
+        self.site_script_url = versioned_asset("assets/wiki.js")
 
     def add(self, route, title, section, **kwargs):
         if route in self.pages:
@@ -252,9 +271,12 @@ class Wiki:
         if source_url:
             self.source_routes.setdefault(urlsplit(source_url).path.rstrip("/"), page.route)
 
-    def link(self, page, route, label=None):
+    def link(self, page, route, label=None, english=False):
         target = self.pages[route]
-        return f'<a href="{h(page.relative(target.path))}">{h(label or target.title)}</a>'
+        name = h(label or target.title)
+        if english and target.english and target.english != target.title:
+            name += f'<small class="entry-english" lang="en">{h(target.english)}</small>'
+        return f'<a href="{h(page.relative(target.path))}">{name}</a>'
 
     def term(self, page, value):
         label = localize(value)
@@ -267,9 +289,7 @@ class Wiki:
 
     def row(self, page, target, side="", search=""):
         child = self.pages[target]
-        label = self.link(page, target)
-        text = f'<small>{h(child.english)}</small>' if child.english and child.english != child.title else ""
-        label = label.replace("</a>", f"{text}</a>")
+        label = self.link(page, target, english=True)
         side = f'<span class="row-note">{h(side)}</span>' if side else ""
         tokens = " ".join((search, child.english, *child.aliases))
         return f'<li data-entry="{h(tokens)}">{label}{side}</li>'
@@ -299,8 +319,8 @@ class Wiki:
             href = page.relative(self.pages[route].path)
             nav.append(f'<a href="{h(href)}"{active}>{icon(icon_id)}{h(label)}</a>')
         css = page.relative(self.stylesheet_url)
-        js = page.relative("assets/wiki.js")
-        index = page.relative("assets/search-index.js")
+        js = page.relative(self.site_script_url)
+        index = page.relative(self.search_index_url)
         search_script = f'<script defer src="{index}"></script>' if page.route == "search" else ""
         tool_script = f'<script defer src="{page.relative(self.level_script_url)}"></script>' if page.route == "tools/bee-level" else ""
         search_path = page.relative(self.pages["search"].path)
@@ -353,6 +373,13 @@ class Wiki:
 '''
 
     def write(self):
+        index = [{"path": page.path, "title": page.title, "english": page.english,
+                  "section": "시즌 기록" if page.archive else NAV[page.section][0], "aliases": page.aliases,
+                  "keywords": " ".join((page.subtitle, page.keywords)), "archive": page.archive}
+                 for page in self.pages.values() if page.section in NAV and page.route]
+        encoded = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
+        (ASSETS / "search-index.js").write_text(f"window.BEE_SEARCH_INDEX = {encoded};\n", encoding="utf-8", newline="\n")
+        self.search_index_url = versioned_asset("assets/search-index.js")
         for page in self.pages.values():
             path = ROOT / page.path
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -369,12 +396,6 @@ class Wiki:
                 f'</head><body><a href="{h(target)}">새 문서 열기</a></body></html>\n',
                 encoding="utf-8", newline="\n",
             )
-        index = [{"path": page.path, "title": page.title, "english": page.english,
-                  "section": "시즌 기록" if page.archive else NAV[page.section][0], "aliases": page.aliases,
-                  "keywords": " ".join((page.subtitle, page.keywords)), "archive": page.archive}
-                 for page in self.pages.values() if page.section in NAV and page.route]
-        encoded = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
-        (ASSETS / "search-index.js").write_text(f"window.BEE_SEARCH_INDEX = {encoded};\n", encoding="utf-8")
 
 
 def icon(name):
@@ -398,6 +419,10 @@ def bullets(items):
 def facts(entries):
     items = [(label, value) for label, value in entries if value is not None and value != ""]
     return '<dl class="facts">' + "".join(f"<div><dt>{h(label)}</dt><dd>{value}</dd></div>" for label, value in items) + "</dl>" if items else ""
+
+
+def item_heading(page):
+    return f'<p class="catalog-entry-name"><strong>{h(page.title)}</strong> <span lang="en">{h(page.english)}</span></p>'
 
 
 def table(headers, rows, caption):
@@ -744,7 +769,7 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
             collection = tool_data["collection"].get(record["id"])
             mechanic = tool_data["mechanics"].get(record["id"], "")
             stats = facts([("초당 꽃가루", h(collection) if collection else ""), ("고유 동작", h(mechanic))]) + stats
-            tool_rows.append([wiki.link(tool_page, page.route), h(collection or "조건에 따라 달라짐"),
+            tool_rows.append([wiki.link(tool_page, page.route, english=True), h(collection or "조건에 따라 달라짐"),
                               rewards(wiki, tool_page, record.get("cost", [])), h(localize(record.get("shop_en", [])))])
         cost = rewards(wiki, page, record.get("cost", []))
         if record.get("shop_en"):
@@ -756,7 +781,7 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
         reward_links = '<details class="disclosure"><summary>목록 펼치기</summary>' + bullets(
             f'{wiki.link(page, "quests/" + quest)} <small>{h(npc)} · {h(number(reward["quantity"])) if "quantity" in reward else "수량 미확인"}</small>'
             for npc, quest, reward in sources) + "</details>" if sources else ""
-        page.body = (section("사용법", f'<p>{h(note)}</p>' if note else "") + section("효과", stats)
+        page.body = (item_heading(page) + section("사용법", f'<p>{h(note)}</p>' if note else "") + section("효과", stats)
                      + section("가격과 획득처", cost) + section("블렌더 재료", recipe_html)
                      + section(f"상시 퀘스트 보상 {len(sources)}건", reward_links))
     overview.body = pills(wiki.link(overview, route) for route in (tool_page.route, catalog.route, recipe_page.route, badge_page.route)) + wiki.directory("장비와 재료 목록", groups.items())
@@ -776,7 +801,7 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
         stats_table = table(("범위", "옵션", "가능한 수치"),
                             ([h({"Bee stats": "장착한 벌", "Hive Bonus": "벌집 전체", "Ability": "능력"}.get(stat["scope_en"], stat["scope_en"])),
                               h(stat["stat_en"]), h(stat["range_en"])] for stat in record.get("possible_stats", [])), "비큅 옵션")
-        page.body = section("장착 조건", restrictions + wiki.refs(page, record.get("allowed_bee_links", []))) + section("옵션 범위", stats_table)
+        page.body = item_heading(page) + section("장착 조건", restrictions + wiki.refs(page, record.get("allowed_bee_links", []))) + section("옵션 범위", stats_table)
     catalog.body = wiki.directory("비큅 목록", equip_groups.items()) + "".join(fact_table(record) for record in equip_tables)
     recipe_page.body = table(("결과물", "재료"),
         ([wiki.term(recipe_page, r["item_en"]), rewards(wiki, recipe_page, r["ingredients"])] for r in recipes), "블렌더 레시피")
@@ -940,7 +965,7 @@ def add_planters(wiki, data):
                     link = wiki.link(page, f'planters/nectar/{slug(nectar["type_en"])}')
                     bonuses.append(link + " · " + h(boost.split(" from ", 1)[0]))
         known_drops = [d for d in drops if d["planter"] == data_item["id"]]
-        page.body = growth + section("구매 재료", rewards(wiki, page, data_item.get("cost", []))) + section("넥타 보너스", bullets(bonuses)) + section("확정 드롭", render_drops(page, known_drops))
+        page.body = item_heading(page) + growth + section("구매 재료", rewards(wiki, page, data_item.get("cost", []))) + section("넥타 보너스", bullets(bonuses)) + section("확정 드롭", render_drops(page, known_drops))
     overview.body = pills(wiki.link(overview, r) for r in (nectars_page.route, drops_page.route)) + wiki.directory("화분 목록", [("", planter_rows)])
     nectar_rows = []
     for nectar in data["nectar"]:
@@ -1119,13 +1144,14 @@ def register_entities(wiki, quests, bees, gear, fields, planters, encounters):
         name = record["name_en"]
         keywords = " ".join([*record.get("stats", []), *record.get("shop_en", []),
                              *(localize(entry.get("item_en", "")) for entry in record.get("cost", []))])
-        page = wiki.add(f'gear/items/{record["id"]}', localize(name), "gear", english=name,
-                        aliases=SEARCH_ALIASES.get(name, ()), keywords=keywords,
+        page = wiki.add(f'gear/items/{record["id"]}', record["name_ko"], "gear", english=name,
+                        aliases=SEARCH_ALIASES.get(name, ()) + record["aliases_ko"], keywords=keywords,
                         subtitle=GEAR.get(record["category_en"], record["category_en"]))
         wiki.entity(page, record["source_url"] if record["source_url"] != WIKI + "items/" else "")
     for record in gear["beequips"]:
         name = record["name_en"]
-        page = wiki.add(f'gear/beequips/{record["id"]}', name, "gear",
+        page = wiki.add(f'gear/beequips/{record["id"]}', record["name_ko"], "gear", english=name,
+                        aliases=record["aliases_ko"],
                         keywords=" ".join(r["stat_en"] for r in record.get("possible_stats", [])),
                         subtitle=GEAR.get(record["category_en"], record["category_en"]))
         wiki.entity(page, record["source_url"])
@@ -1152,8 +1178,8 @@ def register_entities(wiki, quests, bees, gear, fields, planters, encounters):
         wiki.entity(page, data["source_url"])
     for record in planters["planters"]:
         name = record["name_en"]
-        page = wiki.add(f'planters/{record["id"]}', localize(name), "planters", english=name,
-                        aliases=SEARCH_ALIASES.get(name, ()), keywords=" ".join(record.get("shop_en", [])))
+        page = wiki.add(f'planters/{record["id"]}', record["name_ko"], "planters", english=name,
+                        aliases=SEARCH_ALIASES.get(name, ()) + record["aliases_ko"], keywords=" ".join(record.get("shop_en", [])))
         wiki.entity(page, record["source_url"])
     for record in planters["nectar"]:
         name = record["type_en"]
@@ -1235,6 +1261,7 @@ def main():
     encounters = load("encounters")
     gear = load("gear-items")
     planters = load("planters-nectar")
+    apply_item_names(gear["items"] + gear["beequips"] + planters["planters"])
     register_entities(wiki, quests, bees, gear, fields, planters, encounters)
     add_quests(wiki, quests, load("quest-archive")["quests"])
     add_bees(wiki, bee_directory)

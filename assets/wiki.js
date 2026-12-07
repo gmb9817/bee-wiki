@@ -98,7 +98,7 @@
       const category = document.createElement('small');
       link.href = '../' + entry.path;
       name.textContent = entry.title;
-      if (entry.path.startsWith('bees/') && entry.english && entry.english !== entry.title) {
+      if (entry.english && entry.english !== entry.title) {
         const english = document.createElement('small');
         english.className = 'result-english';
         english.lang = 'en';

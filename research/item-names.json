@@ -1,0 +1,789 @@
+{
+  "name_basis": "한국어 게임·커뮤니티 표기를 우선한다. 통용되는 한글명이 확인되지 않는 일부 비큅과 재료에는 위키 번역·음역을 사용하며 공식 현지화로 간주하지 않는다.",
+  "source_urls": [
+    "https://namu.moe/w/Bee%20Swarm%20Simulator/%EC%9E%A5%EB%B9%84",
+    "https://namu.moe/w/Bee%20Swarm%20Simulator/%EC%95%84%EC%9D%B4%ED%85%9C",
+    "https://namu.moe/w/Bee%20Swarm%20Simulator/%EC%95%84%EC%9D%B4%ED%85%9C/%EB%B9%84%EC%9E%A5%EB%B9%84",
+    "https://beeswarmsimulatorwiki.com/wiki/items/"
+  ],
+  "items": {
+    "scooper": [
+      "삽"
+    ],
+    "rake": [
+      "갈퀴"
+    ],
+    "clippers": [
+      "작은 가위"
+    ],
+    "magnet": [
+      "자석"
+    ],
+    "vacuum": [
+      "진공청소기",
+      "청소기"
+    ],
+    "super-scooper": [
+      "거대 삽",
+      "슈퍼 스쿠퍼"
+    ],
+    "pulsar": [
+      "펄서"
+    ],
+    "electro-magnet": [
+      "전자석"
+    ],
+    "scissors": [
+      "가위"
+    ],
+    "honey-dipper": [
+      "꿀뜨개"
+    ],
+    "bubble-wand": [
+      "물방울 지팡이",
+      "버블 완드"
+    ],
+    "scythe": [
+      "낫"
+    ],
+    "sticker-seeker": [
+      "스티커 시커"
+    ],
+    "golden-rake": [
+      "황금 갈퀴"
+    ],
+    "spark-staff": [
+      "스파크 막대",
+      "스파크 스태프"
+    ],
+    "porcelain-dipper": [
+      "도자기 꿀뜨개",
+      "도자기 채집기",
+      "포슬린 디퍼"
+    ],
+    "petal-wand": [
+      "꽃잎 지팡이",
+      "페탈 완드"
+    ],
+    "tide-popper": [
+      "타이드 포퍼"
+    ],
+    "dark-scythe": [
+      "검은 낫",
+      "다크 사이드"
+    ],
+    "gummyballer": [
+      "구미볼러"
+    ],
+    "pouch": [
+      "주머니"
+    ],
+    "jar": [
+      "단지"
+    ],
+    "backpack": [
+      "가방"
+    ],
+    "canister": [
+      "통"
+    ],
+    "mega-jug": [
+      "거대 항아리"
+    ],
+    "compressor": [
+      "압축기"
+    ],
+    "elite-barrel": [
+      "최상급 우물통"
+    ],
+    "port-o-hive": [
+      "벌집 항아리",
+      "포트 오 하이브"
+    ],
+    "blue-port-o-hive": [
+      "파란 벌집 항아리"
+    ],
+    "red-port-o-hive": [
+      "빨간 벌집 항아리"
+    ],
+    "porcelain-port-o-hive": [
+      "도자기 벌집 항아리",
+      "도자기 가방",
+      "도자기 포트 오 하이브"
+    ],
+    "coconut-canister": [
+      "코코넛 가방",
+      "코코넛 캐니스터"
+    ],
+    "helmet": [
+      "헬멧"
+    ],
+    "propeller-hat": [
+      "프로펠러 모자"
+    ],
+    "beekeeper-s-mask": [
+      "양봉가의 가면",
+      "양봉가 마스크"
+    ],
+    "honey-mask": [
+      "꿀 마스크",
+      "꿀 가면",
+      "허니 마스크"
+    ],
+    "fire-mask": [
+      "불꽃 마스크",
+      "불 가면",
+      "파이어 마스크"
+    ],
+    "bubble-mask": [
+      "버블 마스크",
+      "물방울 가면"
+    ],
+    "gummy-mask": [
+      "구미 마스크",
+      "구미 가면"
+    ],
+    "demon-mask": [
+      "악마 마스크",
+      "악마 가면",
+      "데몬 마스크"
+    ],
+    "diamond-mask": [
+      "다이아몬드 마스크",
+      "다이아몬드 가면"
+    ],
+    "bubble-bee-man-mask": [
+      "버블 비 맨 가면",
+      "BBM 마스크"
+    ],
+    "mondo-bubble-bee-man-mask": [
+      "몬도 버블 비 맨 가면",
+      "몬도 BBM 마스크"
+    ],
+    "brave-guard": [
+      "용감한 보호대"
+    ],
+    "hasty-guard": [
+      "바쁜 보호대"
+    ],
+    "bomber-guard": [
+      "폭탄 보호대"
+    ],
+    "looker-guard": [
+      "관찰 보호대"
+    ],
+    "blue-guard": [
+      "파란 보호대"
+    ],
+    "elite-blue-guard": [
+      "최상급 파란 보호대"
+    ],
+    "bucko-guard": [
+      "벅코 보호대",
+      "버코 보호대"
+    ],
+    "red-guard": [
+      "빨간 보호대"
+    ],
+    "elite-red-guard": [
+      "최상급 빨간 보호대"
+    ],
+    "riley-guard": [
+      "라일리 보호대"
+    ],
+    "cobalt-guard": [
+      "코발트 보호대"
+    ],
+    "crimson-guard": [
+      "크림슨 보호대",
+      "진홍 보호대"
+    ],
+    "belt-pocket": [
+      "벨트 주머니"
+    ],
+    "belt-bag": [
+      "벨트 가방"
+    ],
+    "mondo-belt-bag": [
+      "몬도 벨트 가방"
+    ],
+    "honeycomb-belt": [
+      "벌집 벨트",
+      "벌집 허리띠",
+      "허니콤 벨트"
+    ],
+    "petal-belt": [
+      "꽃잎 벨트",
+      "페탈 벨트"
+    ],
+    "coconut-belt": [
+      "코코넛 벨트"
+    ],
+    "basic-boots": [
+      "기본 장화"
+    ],
+    "hiking-boots": [
+      "등산화"
+    ],
+    "beekeeper-s-boots": [
+      "양봉 장화"
+    ],
+    "coconut-clogs": [
+      "코코넛 나막신"
+    ],
+    "gummy-boots": [
+      "쫀득 장화",
+      "구미 부츠"
+    ],
+    "king-beetle-amulet": [
+      "왕딱정벌레 아뮬렛",
+      "킹비틀 아뮬렛"
+    ],
+    "moon-amulet": [
+      "달 아뮬렛",
+      "문 아뮬렛"
+    ],
+    "ant-amulet": [
+      "개미 아뮬렛"
+    ],
+    "star-amulet": [
+      "스타 아뮬렛",
+      "별 아뮬렛"
+    ],
+    "shell-amulet": [
+      "껍데기 아뮬렛",
+      "쉘 아뮬렛"
+    ],
+    "stick-bug-amulet": [
+      "대벌레 아뮬렛",
+      "스틱버그 아뮬렛",
+      "막대벌레 아뮬렛"
+    ],
+    "cog-amulet": [
+      "코그 아뮬렛",
+      "톱니바퀴 아뮬렛"
+    ],
+    "parachute": [
+      "낙하산"
+    ],
+    "glider": [
+      "글라이더"
+    ],
+    "basic-sprinkler": [
+      "기본 스프링클러"
+    ],
+    "silver-soakers": [
+      "은색 수도꼭지",
+      "실버 소커"
+    ],
+    "golden-gushers": [
+      "황금 분출대",
+      "골든 거셔"
+    ],
+    "diamond-drenchers": [
+      "다이아몬드 급수대"
+    ],
+    "the-supreme-saturator": [
+      "최상급 포화기",
+      "슈프림 새추레이터"
+    ],
+    "sticker-book": [
+      "스티커 북",
+      "스티커 책"
+    ],
+    "beequip-case": [
+      "비큅 케이스",
+      "비장비 케이스"
+    ],
+    "hive-slot": [
+      "벌집 슬롯",
+      "벌 슬롯"
+    ],
+    "ornaments": [
+      "비즈마스 장식"
+    ],
+    "snowflake": [
+      "눈송이"
+    ],
+    "ticket": [
+      "티켓"
+    ],
+    "cog": [
+      "코그",
+      "톱니바퀴"
+    ],
+    "sprinkler-builder": [
+      "스프링클러 설치기"
+    ],
+    "gumdrops": [
+      "검드롭",
+      "쫀득과자",
+      "껌방울"
+    ],
+    "thumbs-coconut": [
+      "코코넛"
+    ],
+    "stinger": [
+      "스팅어",
+      "벌침",
+      "침"
+    ],
+    "micro-converter": [
+      "마이크로 컨버터",
+      "소형 변환기"
+    ],
+    "honeysuckle": [
+      "인동",
+      "허니서클"
+    ],
+    "whirligig": [
+      "휘리릭"
+    ],
+    "jelly-beans": [
+      "젤리빈",
+      "젤리 콩"
+    ],
+    "red-extract": [
+      "빨간 추출물",
+      "빨강 추출물"
+    ],
+    "blue-extract": [
+      "파란 추출물",
+      "파랑 추출물"
+    ],
+    "glitter": [
+      "글리터",
+      "반짝이"
+    ],
+    "glue": [
+      "글루",
+      "풀"
+    ],
+    "oil": [
+      "오일",
+      "기름"
+    ],
+    "enzymes": [
+      "효소",
+      "엔자임"
+    ],
+    "thumbs-tropical-drink": [
+      "열대 음료",
+      "트로피컬 드링크"
+    ],
+    "purple-potion": [
+      "보라색 물약"
+    ],
+    "super-smoothie": [
+      "슈퍼 스무디"
+    ],
+    "marshmallow-bee": [
+      "마시멜로 벌"
+    ],
+    "magic-bean": [
+      "마법의 콩",
+      "매직빈"
+    ],
+    "festive-bean": [
+      "축제 콩",
+      "페스티브 빈"
+    ],
+    "thumbs-cloud-vial": [
+      "구름 병",
+      "바람병",
+      "클라우드 바이알"
+    ],
+    "night-bell": [
+      "밤의 종",
+      "나이트 벨"
+    ],
+    "box-o-frogs": [
+      "개구리 상자"
+    ],
+    "translator": [
+      "번역기"
+    ],
+    "present": [
+      "선물"
+    ],
+    "thumbs-spirit-petal": [
+      "정령 꽃잎",
+      "영혼 꽃잎",
+      "스피릿 페탈"
+    ],
+    "bloom-shaker": [
+      "꽃 셰이커",
+      "블룸 셰이커"
+    ],
+    "field-dice": [
+      "필드 주사위"
+    ],
+    "smooth-dice": [
+      "스무스 다이스",
+      "매끄러운 주사위"
+    ],
+    "loaded-dice": [
+      "로디드 다이스",
+      "편향 주사위"
+    ],
+    "ant-pass": [
+      "개미 입장권",
+      "개미 패스"
+    ],
+    "robo-pass": [
+      "로보 입장권",
+      "로보 패스"
+    ],
+    "treat": [
+      "일반 간식",
+      "트릿"
+    ],
+    "atomic-treat": [
+      "아토믹 트릿",
+      "원자 간식"
+    ],
+    "star-treat": [
+      "스타 트릿",
+      "별의 간식"
+    ],
+    "sunflower-seed": [
+      "해바라기씨"
+    ],
+    "strawberry": [
+      "딸기"
+    ],
+    "pineapple": [
+      "파인애플"
+    ],
+    "blueberry": [
+      "블루베리"
+    ],
+    "bitterberry": [
+      "비터베리"
+    ],
+    "neonberry": [
+      "네온베리"
+    ],
+    "moon-charm": [
+      "달의 부적",
+      "문 참",
+      "달조각"
+    ],
+    "aged-gingerbread-bear": [
+      "숙성 진저브레드 베어",
+      "오래된 진저브레드 곰"
+    ],
+    "gingerbread-bear": [
+      "진저브레드 베어",
+      "진저브레드 곰"
+    ],
+    "white-drive": [
+      "흰색 드라이브"
+    ],
+    "red-drive": [
+      "빨간 드라이브"
+    ],
+    "blue-drive": [
+      "파란 드라이브"
+    ],
+    "glitched-drive": [
+      "글리치 드라이브"
+    ],
+    "broken-drive": [
+      "고장 난 드라이브"
+    ],
+    "comforting-vial": [
+      "컴포팅 넥타 병",
+      "편안한 넥타 병"
+    ],
+    "invigorating-vial": [
+      "인비고레이팅 넥타 병",
+      "활력 넥타 병"
+    ],
+    "motivating-vial": [
+      "모티베이팅 넥타 병",
+      "동기 부여 넥타 병"
+    ],
+    "refreshing-vial": [
+      "리프레싱 넥타 병",
+      "상쾌한 넥타 병"
+    ],
+    "satisfying-vial": [
+      "새티스파잉 넥타 병",
+      "만족 넥타 병"
+    ],
+    "nectar-shower-vial": [
+      "넥타 샤워 병"
+    ],
+    "nectar-tester": [
+      "넥타 테스터"
+    ],
+    "pink-balloon": [
+      "분홍 풍선"
+    ],
+    "red-balloon": [
+      "빨간 풍선"
+    ],
+    "white-balloon": [
+      "흰 풍선"
+    ],
+    "black-balloon": [
+      "검은 풍선"
+    ],
+    "soft-wax": [
+      "소프트 왁스",
+      "부드러운 왁스"
+    ],
+    "hard-wax": [
+      "하드 왁스",
+      "딱딱한 왁스"
+    ],
+    "caustic-wax": [
+      "코스틱 왁스",
+      "부식성 왁스",
+      "카스틱 왁스"
+    ],
+    "debug-wax": [
+      "디버그 왁스"
+    ],
+    "swirled-wax": [
+      "스월드 왁스",
+      "뒤틀린 왁스"
+    ],
+    "turpentine": [
+      "테레빈",
+      "터펜타인"
+    ],
+    "basic-egg": [
+      "기본 알"
+    ],
+    "silver-egg": [
+      "은알",
+      "실버 알"
+    ],
+    "gifted-silver-egg": [
+      "영재 은알",
+      "영재 실버 알"
+    ],
+    "gold-egg": [
+      "황금알",
+      "금알",
+      "골드 알"
+    ],
+    "gifted-gold-egg": [
+      "영재 황금알",
+      "영재 금알"
+    ],
+    "diamond-egg": [
+      "다이아몬드 알"
+    ],
+    "gifted-diamond-egg": [
+      "영재 다이아몬드 알"
+    ],
+    "mythic-egg": [
+      "신화 알"
+    ],
+    "gifted-mythic-egg": [
+      "영재 신화 알"
+    ],
+    "choose-a-mythic-egg": [
+      "선택형 신화 알"
+    ],
+    "star-egg": [
+      "스타 에그",
+      "별의 알"
+    ],
+    "royal-jelly": [
+      "로얄젤리",
+      "로열젤리",
+      "RJ"
+    ],
+    "star-jelly": [
+      "스타 젤리"
+    ],
+    "thimble": [
+      "골무"
+    ],
+    "sweatband": [
+      "땀받이 밴드"
+    ],
+    "bandage": [
+      "붕대"
+    ],
+    "thumbtack": [
+      "압정"
+    ],
+    "camo-bandana": [
+      "위장무늬 반다나",
+      "카모 반다나"
+    ],
+    "bottle-cap": [
+      "병뚜껑"
+    ],
+    "kazoo": [
+      "카주",
+      "카주 악기"
+    ],
+    "smiley-sticker": [
+      "웃는 얼굴 스티커",
+      "스마일 스티커"
+    ],
+    "whistle": [
+      "호루라기"
+    ],
+    "charm-bracelet": [
+      "참 팔찌",
+      "장식 팔찌"
+    ],
+    "paperclip": [
+      "종이 클립"
+    ],
+    "beret": [
+      "베레모"
+    ],
+    "bang-snap": [
+      "딱총 폭죽",
+      "뱅 스냅"
+    ],
+    "bead-lizard": [
+      "구슬 도마뱀"
+    ],
+    "pink-shades": [
+      "분홍 선글라스"
+    ],
+    "lei": [
+      "레이 꽃목걸이"
+    ],
+    "demon-talisman": [
+      "악마 부적"
+    ],
+    "camphor-lip-balm": [
+      "캠퍼 립밤"
+    ],
+    "autumn-sunhat": [
+      "가을 햇빛 모자"
+    ],
+    "rose-headband": [
+      "장미 머리띠"
+    ],
+    "pink-eraser": [
+      "분홍 지우개"
+    ],
+    "candy-ring": [
+      "사탕 반지"
+    ],
+    "elf-cap": [
+      "엘프 모자"
+    ],
+    "single-mitten": [
+      "한 짝 벙어리장갑",
+      "싱글 미튼"
+    ],
+    "warm-scarf": [
+      "따뜻한 목도리",
+      "따뜻한 스카프"
+    ],
+    "peppermint-antennas": [
+      "페퍼민트 더듬이",
+      "페퍼민트 안테나"
+    ],
+    "beesmas-top": [
+      "비즈마스 팽이",
+      "비스마스 톱"
+    ],
+    "pinecone": [
+      "솔방울"
+    ],
+    "icicles": [
+      "고드름"
+    ],
+    "beesmas-tree-hat": [
+      "비즈마스 트리 모자",
+      "비스마스 트리 모자"
+    ],
+    "bubble-light": [
+      "버블 전구",
+      "버블 라이트"
+    ],
+    "snow-tiara": [
+      "눈 티아라",
+      "스노우 티아라"
+    ],
+    "snowglobe": [
+      "스노우 글로브"
+    ],
+    "reindeer-antlers": [
+      "순록 뿔",
+      "순록의 뿔"
+    ],
+    "toy-horn": [
+      "장난감 나팔",
+      "장난감 호른"
+    ],
+    "paper-angel": [
+      "종이 천사",
+      "페이퍼 엔젤"
+    ],
+    "toy-drum": [
+      "장난감 드럼",
+      "장난감 북"
+    ],
+    "lump-of-coal": [
+      "석탄 덩어리"
+    ],
+    "poinsettia": [
+      "포인세티아"
+    ],
+    "electric-candle": [
+      "전기 양초",
+      "일렉트릭 캔들"
+    ],
+    "festive-wreath": [
+      "축제 화환"
+    ],
+    "paper-planter": [
+      "종이 화분"
+    ],
+    "ticket-planter": [
+      "티켓 화분"
+    ],
+    "festive-planter": [
+      "축제 화분"
+    ],
+    "sticker-planter": [
+      "스티커 화분"
+    ],
+    "plastic-planter": [
+      "플라스틱 화분"
+    ],
+    "candy-planter": [
+      "캔디 화분"
+    ],
+    "tacky-planter": [
+      "태키 화분"
+    ],
+    "pesticide-planter": [
+      "농약 화분",
+      "방사능 화분",
+      "살충제 화분"
+    ],
+    "red-clay-planter": [
+      "빨간 점토 화분"
+    ],
+    "blue-clay-planter": [
+      "파란 점토 화분"
+    ],
+    "heat-treated-planter": [
+      "열처리 화분"
+    ],
+    "hydroponic-planter": [
+      "수경 화분"
+    ],
+    "petal-planter": [
+      "꽃잎 화분"
+    ],
+    "the-planter-of-plenty": [
+      "풍요의 화분"
+    ]
+  }
+}
