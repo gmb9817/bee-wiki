@@ -1,0 +1,1616 @@
+{
+  "checked": "2026-12-07",
+  "profiles": {
+    "basic-bee": {
+      "description_ko": "특별한 재주는 없으나 여러 일에 두루 능하고 부지런한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/0257312cf281d384ae4896fcce4b3a3b.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/11e3c29197c4020df948ba127da035a9.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/basic-bee/",
+      "tokens": [
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "bomber-bee": {
+      "description_ko": "주변 꽃의 꽃가루를 한꺼번에 채집하는 폭탄을 만드는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/6f047636d868d19273426eceb7330cb8.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/d329527ad28be1fe7dddf860e4ebc0d1.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
+      "tokens": [
+        {
+          "id": "buzz-bomb"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "brave-bee": {
+      "description_ko": "주인을 지키기 위해서라면 물러서지 않는 충직한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/41358027013dbb8da93a77253df7a1b1.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/108496e511b7a3853734c495e3d27e71.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
+      "tokens": [
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "bumble-bee": {
+      "description_ko": "느긋하고 움직임이 느리지만 다른 벌보다 오래 일하는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/714eae1f890853060f2ddf1f5d6a13b3.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/3d51d430a386aa8a3568ee888c157b48.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
+      "tokens": [
+        {
+          "id": "blue-bomb"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "cool-bee": {
+      "description_ko": "빈정대는 성격의 벌로, 때때로 파란 꽃의 채집량을 높인다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/36dc1baa421c981ab64018874e216573.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/cabb8d85f3f2c3038e8d7bf71698d8cb.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
+      "tokens": [
+        {
+          "id": "blue-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "hasty-bee": {
+      "description_ko": "쉴 새 없이 돌아다니고 때때로 플레이어의 걸음까지 빠르게 만드는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/888cabf33a7ab17552a42d7aade63260.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/a462b4f0c32bda4674411fa2150121fe.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/hasty-bee/",
+      "tokens": [
+        {
+          "id": "haste"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "looker-bee": {
+      "description_ko": "말없이 주위를 관찰하며 새로운 통찰을 얻는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/2d8f3d94b61006ddfe8192251d1a9dd9.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/e184b2f7ee90bf1d06a155b1b9e9a636.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
+      "tokens": [
+        {
+          "id": "focus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "rad-bee": {
+      "description_ko": "빨간 꽃을 즐겨 찾으며 다른 벌들의 선망을 받는 멋쟁이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/864b102a9c151d7b48e5174b504680b8.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/c037190eb21b826975f4902982491c86.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
+      "tokens": [
+        {
+          "id": "red-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "rascal-bee": {
+      "description_ko": "장난을 좋아하고, 재빠른 움직임과 강한 공격을 겸비한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/da716e8b51ab478b84a1287af571d979.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/5d466dfe0244cdce52b9641871a304fd.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rascal-bee/",
+      "tokens": [
+        {
+          "id": "red-bomb"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "stubborn-bee": {
+      "description_ko": "남이 시키는 일을 싫어하며 도리어 다른 이에게 갈 곳을 일러 주는 고집쟁이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/6255f59cf385579754c9fce3b7bd8eaa.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/592a7b4caff0fd780129a76346fae39f.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
+      "tokens": [
+        {
+          "id": "pollen-mark"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "bubble-bee": {
+      "description_ko": "유충 시절을 바다에서 보냈다. 고향을 떠올리게 하는 파란 꽃을 좋아한다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/2512fb9482d8c13e9dc595be780d1fc0.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/2e479b7dfd35718f339872c1061df5f9.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bubble-bee/",
+      "tokens": [
+        {
+          "id": "blue-bomb"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "bucko-bee": {
+      "description_ko": "파랑 벌을 이끄는 라일리 벌의 오랜 경쟁자로, 끈질긴 성격이 강점이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/6513711a5baa64f84f2ab43950b3194e.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/d78f18ba212c95efe0b5878bba6881eb.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bucko-bee/",
+      "tokens": [
+        {
+          "id": "blue-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "commander-bee": {
+      "description_ko": "위험한 상황에서도 침착함을 유지하는 강인하고 엄격한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/636b3cdad15888afac4ea1c15f8f30c2.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/768a2b481308ee6524b63380569522e0.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/commander-bee/",
+      "tokens": [
+        {
+          "id": "buzz-bomb"
+        },
+        {
+          "id": "focus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "demo-bee": {
+      "description_ko": "폭탄 벌에서 실력을 인정받아 올라온 정예 폭파 전문가다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/ddb23ec944609e362566423eb9768167.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/73ed6d31ebf58d6579ef5aaba90eb9e9.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/demo-bee/",
+      "tokens": [
+        {
+          "id": "buzz-bomb-plus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "exhausted-bee": {
+      "description_ko": "불면증이 있어 느리게 움직이지만 잠을 자러 돌아갈 필요가 없다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/ef783501d01724e383ad42bebcd890e2.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/fe0b7b5d4481c6e9d197c52599395d50.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
+      "tokens": [
+        {
+          "id": "buzz-bomb"
+        },
+        {
+          "id": "token-link"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "fire-bee": {
+      "description_ko": "알이었을 때 한여름 자동차 트렁크에 사흘 넘게 놓여 있었다는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/e641459ad4920f7346064aed7a30840d.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/aa2370ffa2ca2460aeeff256ae65e732.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fire-bee/",
+      "tokens": [
+        {
+          "id": "red-bomb-plus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "frosty-bee": {
+      "description_ko": "눈으로 만든 벌에 누군가 실크해트를 씌우자 마법처럼 살아났다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/f4a615d7c8ced82e905335c85919b857.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/df4046ce51f03e960251237a168cb51f.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
+      "tokens": [
+        {
+          "id": "blue-bomb-plus"
+        },
+        {
+          "id": "blue-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "honey-bee": {
+      "description_ko": "좋은 꿀을 배불리 먹고 있으며, 운이 좋으면 그 꿀을 나누어 준다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/27de66bc4424ee64b02e3f0dcaf5bda9.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/6a6f434f7e1902219ce956bdb26cc60e.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/honey-bee/",
+      "tokens": [
+        {
+          "id": "honey-gift"
+        },
+        {
+          "id": "honey-mark"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "rage-bee": {
+      "description_ko": "평생 억울한 일을 겪어 화가 많으며, 그 분노를 힘으로 바꾼다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/9ac62239060c43dc54c25d769bdbd558.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/96d8b49b3996ce2475b0df6528058787.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
+      "tokens": [
+        {
+          "id": "token-link"
+        },
+        {
+          "id": "rage"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "riley-bee": {
+      "description_ko": "빨강 벌을 이끄는 벅코 벌의 오랜 경쟁자로, 불같은 기질 덕에 두각을 드러냈다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/3a42afca8ae4bea99971f01707323541.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/80117ce714081056e3cee612a65556b2.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
+      "tokens": [
+        {
+          "id": "red-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "shocked-bee": {
+      "description_ko": "마주치는 것마다 깜짝 놀라며, 그 성격에 적응하기 위해 특별한 재주를 익혔다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/2cc230d86b774385cf256ecba58f61db.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/015b7b807ad374601666f0dda7c1c623.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/shocked-bee/",
+      "tokens": [
+        {
+          "id": "haste"
+        },
+        {
+          "id": "token-link"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "baby-bee": {
+      "description_ko": "벌로서 맡은 일에는 아직 서툴지만 기쁨과 행운을 가져다준다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/fa9be9881d4cb1757c9ff83688dbb9c0.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/14878cbec1061abf9445cbd228ba83a4.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
+      "tokens": [
+        {
+          "id": "baby-love"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "carpenter-bee": {
+      "description_ko": "물건을 만드는 솜씨가 뛰어나 자신의 몸도 나무로 만들어 낸 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/9ea4107eb349640df51606d1ccd9a722.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/70fcb4f2f6a22b8cdb4b2db62bba47c8.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
+      "tokens": [
+        {
+          "id": "pollen-mark"
+        },
+        {
+          "id": "honey-mark-plus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "demon-bee": {
+      "description_ko": "증오를 원동력으로 삼아 강력한 마법을 쓰는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/f85bcffb7c5731da15c72d7c101b71ad.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/cdfbc31c71333730979a6f93f2d7e6f2.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
+      "tokens": [
+        {
+          "id": "red-bomb"
+        },
+        {
+          "id": "red-bomb-plus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "diamond-bee": {
+      "description_ko": "매우 부유하고 거만하지만 그 태도를 뒷받침할 재산과 실력이 있는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/a4253aee55b43c02c6b2fd16a3388a43.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/028aadeb0864bc96bf3ac2506a1f6a68.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
+      "tokens": [
+        {
+          "id": "honey-gift-plus"
+        },
+        {
+          "id": "blue-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "lion-bee": {
+      "description_ko": "사자의 반쪽과 벌의 반쪽이 합쳐진 존재로, 밀림과 벌집 양쪽의 왕을 자처한다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/37bf0aca4cc28c26da89183dd981260f.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/13d8324cb2245a1f3341a6d79665e204.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
+      "tokens": [
+        {
+          "id": "buzz-bomb-plus"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "music-bee": {
+      "description_ko": "아름다운 날갯소리로 감동을 주며 그 재능으로 다른 벌을 북돋운다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/8aa1a73508dc3794ccfb1397e599e2d5.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/fe740cfcc42bf8817f5074ac8d51cbb5.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
+      "tokens": [
+        {
+          "id": "focus"
+        },
+        {
+          "id": "token-link"
+        },
+        {
+          "id": "melody"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "ninja-bee": {
+      "description_ko": "가장 재빠른 벌이 되기 위해 오랜 세월 혹독하게 수련했다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/4e2b6f2aa3ec248139bb28cbce09081b.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/73b6e18e27b74bf6dcd7508e6ef5207a.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
+      "tokens": [
+        {
+          "id": "blue-bomb-plus"
+        },
+        {
+          "id": "haste"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "shy-bee": {
+      "description_ko": "재능은 뛰어나지만 무리에 섞이기보다 방해받지 않고 혼자 일하기를 즐긴다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/71b8785cac99cab01f1d918abea6df8c.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/b97bebf9a3f0834ffaeef9c7348eb0b3.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
+      "tokens": [
+        {
+          "id": "red-bomb"
+        },
+        {
+          "id": "red-boost"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "buoyant-bee": {
+      "description_ko": "풍선처럼 가라앉지 않으며 언제든 잔치를 벌일 준비가 되어 있다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/1ae9a9a8e4743e032689245667aa6a5d.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/7b8179829c4ec9dae025ee379dc8773a.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/buoyant-bee/",
+      "tokens": [
+        {
+          "id": "blue-bomb"
+        },
+        {
+          "id": "inflate-balloon"
+        },
+        {
+          "id": "surprise-party",
+          "condition": "영재 전용"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "fuzzy-bee": {
+      "description_ko": "털뭉치처럼 보이는 벌로, 온몸의 털이 꽃의 수분을 돕는다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/9eaf095421107ba66ce27d30a1e3bb54.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/28f07226f23570bc4917b44a7049658a.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/",
+      "tokens": [
+        {
+          "id": "buzz-bomb-plus"
+        },
+        {
+          "id": "fuzz-bombs"
+        },
+        {
+          "id": "pollen-haze",
+          "condition": "영재 전용"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "precise-bee": {
+      "description_ko": "조준에 빈틈이 없는 명사수로, 플레이어에게도 같은 정확함을 요구한다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/f8b72c42e66103edc51b9bb9e3992f05.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/533697c063b55eb9d4ca4084d52b70a9.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/precise-bee/",
+      "tokens": [
+        {
+          "id": "target-practice"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "spicy-bee": {
+      "description_ko": "뜨거운 정도를 넘어 불타는 열기를 좋아해 만드는 꿀마저 맵다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/c2fdbc5663221c9eeaf1f2bd146d12e5.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/a682715c96c9a4f1a306d578067d03dc.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
+      "tokens": [
+        {
+          "id": "rage"
+        },
+        {
+          "id": "inferno"
+        },
+        {
+          "id": "flame-fuel",
+          "condition": "영재 전용"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "tadpole-bee": {
+      "description_ko": "자라면 개구리가 되기를 바라는 조그만 양서류 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/a3976199d8b0c9ff368c697176c0e7de.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/489b86176daa6cf4f8630a5be615f7bd.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tadpole-bee/",
+      "tokens": [
+        {
+          "id": "blue-boost"
+        },
+        {
+          "id": "baby-love",
+          "condition": "영재 전용"
+        },
+        {
+          "id": "summon-frog"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "vector-bee": {
+      "description_ko": "복잡한 삼각함수 방정식에서 생명을 얻었다는 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/482529d6ca1227a33ed7e7181e3e6564.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/840a9634c0ecc984540c04e4c58224dc.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
+      "tokens": [
+        {
+          "id": "pollen-mark-plus"
+        },
+        {
+          "id": "triangulate"
+        },
+        {
+          "id": "mark-surge",
+          "condition": "영재 전용"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "bear-bee": {
+      "description_ko": "때때로 플레이어를 곰으로 변신시키는 다정한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/c317d81370a544879d8d014d6a112832.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/f15c405617d76e629b8438e4d0ba80b2.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bear-bee/",
+      "tokens": [
+        {
+          "id": "bear-morph"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "cobalt-bee": {
+      "description_ko": "파랑을 지키는 영웅으로, 크림슨 벌과 함께 서로 다른 색의 벌을 하나로 묶으려 한다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/832a377f004447c6831dec07ea560f22.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/940dc05af0a141d512ade10bfd96ff8b.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cobalt-bee/",
+      "tokens": [
+        {
+          "id": "blue-pulse"
+        },
+        {
+          "id": "blue-bomb-sync"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "crimson-bee": {
+      "description_ko": "빨강을 지키는 영웅으로, 코발트 벌과 힘을 합쳐 모든 색의 벌이 어울리도록 돕는다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/b0cd076c77fe886c05c19c5e8cf6fa52.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/44505e5d69c107efd4e027233230f760.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/crimson-bee/",
+      "tokens": [
+        {
+          "id": "red-pulse"
+        },
+        {
+          "id": "red-bomb-sync"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "digital-bee": {
+      "description_ko": "인공지능이 오작동하는 가상 벌로, 게임 자체를 오염시킨다는 설정이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/388e5a7f6b7de265b7e9c09bc4b3fbff.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/804716311dbdce2766494d2da83167ba.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/digital-bee/",
+      "tokens": [
+        {
+          "id": "glitch"
+        },
+        {
+          "id": "mind-hack"
+        },
+        {
+          "id": "map-corruption",
+          "condition": "영재 전용"
+        },
+        {
+          "id": "smile",
+          "condition": "밭 오염 중 생성되는 복제 토큰"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "festive-bee": {
+      "description_ko": "다른 이들이 기뻐하는 모습을 보기 위해 선물을 나누는 유쾌한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/bfb8ced6f9a2062bc311773d2e4b2bb1.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/d13b17c0e9a0a628ce09abf95d098645.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/festive-bee/",
+      "tokens": [
+        {
+          "id": "honey-mark"
+        },
+        {
+          "id": "red-bomb-plus"
+        },
+        {
+          "id": "festive-gift"
+        },
+        {
+          "id": "festive-mark",
+          "condition": "비큅 · 축제 화환"
+        },
+        {
+          "id": "festive-blessing",
+          "condition": "축제 선물의 확률 보상"
+        },
+        {
+          "id": "beesmas-cheer",
+          "condition": "영재 벌의 축제 선물 보상"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "gummy-bee": {
+      "description_ko": "말랑하고 달콤한 벌이다. 꽃을 Goo로 덮어 추가 꿀을 얻게 해 준다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/85ba880827371f49ba8518c507deca96.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/b222c8d91ae94aeb115e1bc18915f8bf.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/",
+      "tokens": [
+        {
+          "id": "glob"
+        },
+        {
+          "id": "gumdrop-barrage"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "photon-bee": {
+      "description_ko": "순수한 빛으로 이루어진 존재가 잠시 벌의 형태를 취한 모습이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/3fd246ce9bf2b516b3296520ddb1b156.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/e32e9c5e87ec39d031052fe10a49910a.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/photon-bee/",
+      "tokens": [
+        {
+          "id": "haste"
+        },
+        {
+          "id": "beamstorm"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "puppy-bee": {
+      "description_ko": "테니스공과 플레이어만 있으면 만족하는 장난기 많은 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/65628084cecede298a9795bf772bb39f.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/ec4b2b6e6864b1aacd6d0f4a71412f36.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/puppy-bee/",
+      "tokens": [
+        {
+          "id": "puppy-love"
+        },
+        {
+          "id": "fetch"
+        },
+        {
+          "id": "reindeer-fetch",
+          "condition": "비큅 · 순록 뿔"
+        },
+        {
+          "id": "focus",
+          "condition": "비큅 · 순록 뿔"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "tabby-bee": {
+      "description_ko": "고양이에게 길러진 다정한 벌이다. 플레이어와 가까워질수록 일솜씨가 좋아진다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/adaf6477248afe8938b0e3b2fdb7db22.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/dff80b5c949e99b23959f2dcff5eb3d7.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/",
+      "tokens": [
+        {
+          "id": "scratch"
+        },
+        {
+          "id": "tabby-love"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "vicious-bee": {
+      "description_ko": "상대에게 고통을 주는 것을 즐기는 냉혹한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/20d2ed8ae7a87173d399cc516014e622.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/ea60a8349b024951124a337c9176af89.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/",
+      "tokens": [
+        {
+          "id": "blue-bomb-plus"
+        },
+        {
+          "id": "impale"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    },
+    "windy-bee": {
+      "description_ko": "날씨처럼 강력하고 예측하기 어려운, 실체가 희미한 벌이다.",
+      "normal_image": "https://wikiassets.net/roblox-bss-b41783/images/bf84eb6f6fc08228bc90781a307f8fb8.webp",
+      "gifted_image": "https://wikiassets.net/roblox-bss-b41783/images/ff1b4f5e63f7a2e94e8ca67fe6c814d1.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/windy-bee/",
+      "tokens": [
+        {
+          "id": "white-boost"
+        },
+        {
+          "id": "rain-cloud"
+        },
+        {
+          "id": "tornado"
+        },
+        {
+          "id": "inspire",
+          "condition": "영재 공통"
+        }
+      ]
+    }
+  },
+  "tokens": {
+    "red-bomb": {
+      "id": "red-bomb",
+      "name_en": "Red Bomb",
+      "name_ko": "빨강 폭탄",
+      "group": "공통",
+      "effect_ko": "주변 13칸의 빨간 꽃에서 칸당 기본 꽃가루 10을 채집한다. 채집량은 벌 레벨에 따라 증가하며 폭탄 콤보를 쌓는다.",
+      "clip": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9aa5b4e446d5b1d0b6e646da2cd647ea.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 8.0,
+      "lifespan_seconds": 4.0
+    },
+    "red-bomb-plus": {
+      "id": "red-bomb-plus",
+      "name_en": "Red Bomb+",
+      "name_ko": "빨강 폭탄+",
+      "group": "공통",
+      "effect_ko": "주변 29칸의 빨간 꽃에서 칸당 기본 꽃가루 10을 채집한다. 일반 빨강 폭탄보다 범위가 넓으며, 빨강 폭탄 동기화 중에는 흰 꽃도 채집한다.",
+      "clip": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9aa5b4e446d5b1d0b6e646da2cd647ea.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 8.0,
+      "lifespan_seconds": 4.0
+    },
+    "blue-bomb": {
+      "id": "blue-bomb",
+      "name_en": "Blue Bomb",
+      "name_ko": "파랑 폭탄",
+      "group": "공통",
+      "effect_ko": "주변 13칸의 파란 꽃에서 칸당 기본 꽃가루 10을 채집한다. 채집량은 벌 레벨에 따라 증가하며 폭탄 콤보를 쌓는다.",
+      "clip": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9aa5b4e446d5b1d0b6e646da2cd647ea.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 8.0,
+      "lifespan_seconds": 4.0
+    },
+    "blue-bomb-plus": {
+      "id": "blue-bomb-plus",
+      "name_en": "Blue Bomb+",
+      "name_ko": "파랑 폭탄+",
+      "group": "공통",
+      "effect_ko": "주변 29칸의 파란 꽃에서 칸당 기본 꽃가루 10을 채집한다. 일반 파랑 폭탄보다 범위가 넓으며, 파랑 폭탄 동기화 중에는 흰 꽃도 채집한다.",
+      "clip": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9aa5b4e446d5b1d0b6e646da2cd647ea.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 8.0,
+      "lifespan_seconds": 4.0
+    },
+    "buzz-bomb": {
+      "id": "buzz-bomb",
+      "name_en": "Buzz Bomb",
+      "name_ko": "붕붕 폭탄",
+      "group": "공통",
+      "effect_ko": "주변 13칸에서 꽃의 색과 관계없이 칸당 기본 꽃가루 7을 채집한다. 폭탄 콤보를 쌓는다.",
+      "clip": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9aa5b4e446d5b1d0b6e646da2cd647ea.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 8.0,
+      "lifespan_seconds": 4.0
+    },
+    "buzz-bomb-plus": {
+      "id": "buzz-bomb-plus",
+      "name_en": "Buzz Bomb+",
+      "name_ko": "붕붕 폭탄+",
+      "group": "공통",
+      "effect_ko": "주변 29칸에서 꽃의 색과 관계없이 칸당 기본 꽃가루 7을 채집한다. 일반 붕붕 폭탄보다 범위가 넓다.",
+      "clip": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9aa5b4e446d5b1d0b6e646da2cd647ea.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 8.0,
+      "lifespan_seconds": 4.0
+    },
+    "red-boost": {
+      "id": "red-boost",
+      "name_en": "Red Boost",
+      "name_ko": "빨강 부스트",
+      "group": "공통",
+      "effect_ko": "빨간 꽃가루를 15초 동안 강화한다. 1중첩에서 ×1.2, 10중첩에서 ×3이다.",
+      "clip": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/309133fe79773aae1c20401a103ac631.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Boost",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 4.5,
+      "lifespan_seconds": 4.0
+    },
+    "blue-boost": {
+      "id": "blue-boost",
+      "name_en": "Blue Boost",
+      "name_ko": "파랑 부스트",
+      "group": "공통",
+      "effect_ko": "파란 꽃가루를 15초 동안 강화한다. 1중첩에서 ×1.2, 10중첩에서 ×3이다.",
+      "clip": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/309133fe79773aae1c20401a103ac631.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Boost",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 4.5,
+      "lifespan_seconds": 4.0
+    },
+    "white-boost": {
+      "id": "white-boost",
+      "name_en": "White Boost",
+      "name_ko": "흰색 부스트",
+      "group": "공통",
+      "effect_ko": "흰 꽃가루를 15초 동안 강화한다. 1중첩에서 ×1.2, 10중첩에서 ×3이다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/774a43e22e9cc269d23d72d2fe869eab.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Boost",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 4.5,
+      "lifespan_seconds": 4.0
+    },
+    "haste": {
+      "id": "haste",
+      "name_en": "Haste",
+      "name_ko": "신속",
+      "group": "공통",
+      "effect_ko": "20초 동안 플레이어의 이동 속도를 높인다. 1중첩은 ×1.1, 최대 10중첩은 ×2다. 벌 이동 속도와 활공 중 속도에는 적용되지 않는다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/47f94b71116ef4230a6313aecf8fc57f.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Haste",
+      "trigger_ko": "채집 · 전투 · 대기",
+      "use_cooldown_seconds": 4.5,
+      "lifespan_seconds": 4.0
+    },
+    "honey-gift": {
+      "id": "honey-gift",
+      "name_en": "Honey Gift",
+      "name_ko": "꿀 선물",
+      "group": "공통",
+      "effect_ko": "주우면 꿀을 얻는 토큰이다. 능력 토큰 자료의 기본값은 100 × 벌 레벨²이며, 토큰 꿀 보너스가 별도로 적용된다. 일반형과 강화형은 외형이 같다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c333136dcb7954d3172716fc4a1a4904.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Honey_Gift",
+      "trigger_ko": "채집 · 전투 · 대기",
+      "use_cooldown_seconds": 120.0,
+      "lifespan_seconds": 10.0,
+      "image_note_ko": "꿀 선물 두 등급의 토큰 외형은 같다."
+    },
+    "honey-gift-plus": {
+      "id": "honey-gift-plus",
+      "name_en": "Honey Gift+",
+      "name_ko": "꿀 선물+",
+      "group": "공통",
+      "effect_ko": "다이아몬드 벌이 생성하는 강화형 꿀 선물이다. 기본값은 250 × 벌 레벨²이며, 토큰 꿀 보너스가 별도로 적용된다. 일반형과 외형이 같다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c333136dcb7954d3172716fc4a1a4904.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Honey_Gift",
+      "trigger_ko": "채집 · 전투 · 대기",
+      "use_cooldown_seconds": 120.0,
+      "lifespan_seconds": 10.0,
+      "image_note_ko": "꿀 선물 두 등급의 토큰 외형은 같다."
+    },
+    "focus": {
+      "id": "focus",
+      "name_en": "Focus",
+      "name_ko": "집중",
+      "group": "공통",
+      "effect_ko": "20초 동안 치명타 확률이 중첩당 3%p 증가한다. 최대 10중첩으로 +30%p다. 표적 연습의 활성화된 표적이나 일부 비큅에서도 얻을 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c40fe53edebc30e2dfbad7a3d2fd1c1e.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Focus",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 4.5,
+      "lifespan_seconds": 4.0
+    },
+    "token-link": {
+      "id": "token-link",
+      "name_en": "Token Link",
+      "name_ko": "토큰 연결",
+      "group": "공통",
+      "effect_ko": "다른 토큰 연결을 제외한 능력 토큰을 끌어오고, 연결한 토큰마다 기본 꿀 25에 벌 레벨당 10을 더해 지급한다. 동전 흩뿌리기·구미 별·표적 연습이 만든 일부 꿀 토큰은 끌어오지 않는다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/a108bf76fec9422a3d06d455360c5cb5.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Token_Link",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 5.0,
+      "lifespan_seconds": 4.0
+    },
+    "pollen-mark": {
+      "id": "pollen-mark",
+      "name_en": "Pollen Mark",
+      "name_ko": "꽃가루 표식",
+      "group": "공통",
+      "effect_ko": "밭에 표식을 설치한다. 표식 안에서는 꽃가루 ×1.5가 적용되고, 서로 연결된 표식이 중첩되면 최대 ×2.5까지 증가한다. 기본 지속 시간 7초, 반경 14스터드다.",
+      "clip": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c3dfd59a68fd436a3ff1269ce0dc995d.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Mark",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 8.0
+    },
+    "pollen-mark-plus": {
+      "id": "pollen-mark-plus",
+      "name_en": "Pollen Mark+",
+      "name_ko": "꽃가루 표식+",
+      "group": "공통",
+      "effect_ko": "꽃가루 표식과 같은 효과를 주는 넓은 표식이다. 기본 지속 시간은 8초, 반경은 18스터드이며 레벨에 따라 지속 시간이 늘어난다.",
+      "clip": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c3dfd59a68fd436a3ff1269ce0dc995d.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Mark",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 8.0
+    },
+    "honey-mark": {
+      "id": "honey-mark",
+      "name_en": "Honey Mark",
+      "name_ko": "꿀 표식",
+      "group": "공통",
+      "effect_ko": "표식 안에서 변환율 ×1.25와 변환 링크 2개를 얻는다. 표식이 연결되면 효과가 중첩된다. 기본 지속 시간은 7초, 반경은 14스터드다.",
+      "clip": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c3dfd59a68fd436a3ff1269ce0dc995d.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Mark",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 8.0
+    },
+    "honey-mark-plus": {
+      "id": "honey-mark-plus",
+      "name_en": "Honey Mark+",
+      "name_ko": "꿀 표식+",
+      "group": "공통",
+      "effect_ko": "꿀 표식과 같은 변환 효과를 주는 넓은 표식이다. 기본 지속 시간은 8초, 반경은 18스터드이며 레벨에 따라 지속 시간이 늘어난다.",
+      "clip": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c3dfd59a68fd436a3ff1269ce0dc995d.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Mark",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 8.0
+    },
+    "rage": {
+      "id": "rage",
+      "name_en": "Rage",
+      "name_ko": "분노",
+      "group": "공통",
+      "effect_ko": "전투 중 생성된다. 획득 후 45초 동안 벌의 공격력이 중첩당 1 증가하며 최대 4중첩이다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/72dcaaa9a91d2ae21db0d1b5174a9603.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Rage",
+      "trigger_ko": "전투",
+      "use_cooldown_seconds": 50.0,
+      "lifespan_seconds": 24.0
+    },
+    "baby-love": {
+      "id": "baby-love",
+      "name_en": "Baby Love",
+      "name_ko": "아기 사랑",
+      "group": "공통",
+      "effect_ko": "30초 동안 꽃가루 ×2와 전리품 행운 +50%를 부여한다. 아기 벌과 영재 올챙이벌이 생성하며, 순록 뿔 비큅의 옵션으로도 얻을 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/cb33dfe40025b4cc229561e9a91ccedc.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Baby_Love",
+      "trigger_ko": "채집 · 전투 · 대기",
+      "use_cooldown_seconds": 60.0,
+      "lifespan_seconds": 8.0
+    },
+    "melody": {
+      "id": "melody",
+      "name_en": "Melody",
+      "name_ko": "멜로디",
+      "group": "공통",
+      "effect_ko": "30초 동안 치명타 위력이 100%p 증가한다. 음악 벌이 기본으로 생성하며, 일부 비큅이나 서프라이즈 파티의 풍선에서도 나올 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/4ef7ed24dd2ccdb61ae2acc5b504dd21.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Melody",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 45.0,
+      "lifespan_seconds": 8.0
+    },
+    "inspire": {
+      "id": "inspire",
+      "name_en": "Inspire",
+      "name_ko": "영감",
+      "group": "공통",
+      "effect_ko": "영재 벌이 채집 중 생성할 수 있다. 수집하면 5초 동안 꽃가루가 증가하며, 중첩이 쌓이면 배율이 높아진다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/8aff264c246997069dc413e1c41ea502.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Inspire",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 60.0,
+      "lifespan_seconds": 8.0
+    },
+    "inflate-balloon": {
+      "id": "inflate-balloon",
+      "name_en": "Inflate Balloons",
+      "name_ko": "풍선 부풀리기",
+      "group": "신화 벌",
+      "effect_ko": "현재 밭의 내 풍선에 든 꽃가루를 기본 5% 늘리고 파란 풍선을 띄운다. 풍선은 기본 20초 동안 유지되며, 영재 풍선 벌은 일정 확률로 황금 풍선을 띄운다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/ce4a832b5513835579aef8729e28fb24.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Inflate_Balloons",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 28.0,
+      "lifespan_seconds": 4.0
+    },
+    "surprise-party": {
+      "id": "surprise-party",
+      "name_en": "Surprise Party",
+      "name_ko": "깜짝 파티",
+      "group": "신화 벌",
+      "effect_ko": "영재 풍선 벌의 능력이다. 서버의 플레이어마다 황금 풍선을 소환하고, 내 풍선들은 잠시 무작위 능력 토큰을 만들어 낸다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/e6ec8f138d5665a595f81db95c6f6f34.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Surprise_Party",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 360.0,
+      "lifespan_seconds": 24.0
+    },
+    "fuzz-bombs": {
+      "id": "fuzz-bombs",
+      "name_en": "Fuzz Bombs",
+      "name_ko": "털뭉치 폭탄",
+      "group": "신화 벌",
+      "effect_ko": "밭을 돌아다니는 털 폭탄을 기본 2개 소환한다. 8초 안에 닿으면 주변 29칸의 꽃가루를 채집하고 인근 꽃을 수분시킬 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/6f7bb5526eafe1cb9569d5b136a0a849.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Fuzz_Bombs",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 4.0
+    },
+    "pollen-haze": {
+      "id": "pollen-haze",
+      "name_en": "Pollen Haze",
+      "name_ko": "꽃가루 안개",
+      "group": "신화 벌",
+      "effect_ko": "영재 퍼지벌이 30초 동안 안개를 만들어 매초 최대 30개 꽃을 수분시키고 꽃의 재생을 돕는다. 폭탄 토큰이 자동으로 수집되며, 최근 3분 내에 안개가 있었으면 털뭉치 폭탄이 대신 발동한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/1ce423099d19379c48b0ba232128de8b.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Pollen_Haze",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 75.0,
+      "lifespan_seconds": 8.0
+    },
+    "target-practice": {
+      "id": "target-practice",
+      "name_en": "Target Practice",
+      "name_ko": "표적 연습",
+      "group": "신화 벌",
+      "effect_ko": "표적 3개를 펼친다. 밟은 표적은 피격되며 집중 토큰을 만들고, 밟지 않은 표적은 빨강 부스트를 만든다. 세 곳을 전부 밟으면 토큰을 모으고 정밀도 중첩을 얻는다. 영재 정확한 벌은 보라색 최원거리 표적만 밟으면 정밀 표식을 만든다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/157490717890cadb2dd39ae0b40ba9d9.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Target_Practice",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 24.0,
+      "lifespan_seconds": 8.0
+    },
+    "inferno": {
+      "id": "inferno",
+      "name_en": "Inferno",
+      "name_ko": "지옥불",
+      "group": "신화 벌",
+      "effect_ko": "불꽃 6개와 불꽃 벌 2마리를 소환한다. 소환 벌은 발동한 벌보다 레벨이 2 낮으며 기본 15초간 지속된다. 영재 불꽃 벌이 소환되더라도 벌집 보너스는 적용되지 않는다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/93b325db636dddb0d8ecdbbfab2d2951.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Inferno",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 30.0,
+      "lifespan_seconds": 4.0
+    },
+    "flame-fuel": {
+      "id": "flame-fuel",
+      "name_en": "Flame Fuel",
+      "name_ko": "불꽃 연료",
+      "group": "신화 벌",
+      "effect_ko": "영재 매운 벌의 15초 효과다. 효과 중 새로 생긴 불꽃에 기름을 부어 불꽃의 지속 시간을 늘리고 꽃가루를 즉시 변환한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/8a7ac7b8d42a50ab3668e5aad0456a26.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Flame_Fuel",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 45.0,
+      "lifespan_seconds": 8.0
+    },
+    "summon-frog": {
+      "id": "summon-frog",
+      "name_en": "Summon Frog",
+      "name_ko": "개구리 소환",
+      "group": "신화 벌",
+      "effect_ko": "토큰 위치에 기본 20초 동안 개구리를 소환한다. 개구리는 토큰을 혀로 주워 거품을 만들고 주변 몹을 공격한다. 영재 올챙이벌은 확률적으로 영재 개구리를 소환한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/d1a48db8602108b0b1b879654e0544d3.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Summon_Frog",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 50.0,
+      "lifespan_seconds": 8.0
+    },
+    "triangulate": {
+      "id": "triangulate",
+      "name_en": "Triangulate",
+      "name_ko": "삼각 채집",
+      "group": "신화 벌",
+      "effect_ko": "플레이어·벌·토큰을 꼭짓점으로 삼각형을 만들고 3초 뒤 안쪽의 꽃가루와 능력 토큰을 수집한다. 표식이 들어 있으면 꽃가루가 증가하며 표식 종류에 따라 흰 꽃가루, 즉시 변환 또는 치명타 효과가 추가된다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/9bf6e27728b63ac434544c08965c5f0c.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Triangulate",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 4.0
+    },
+    "mark-surge": {
+      "id": "mark-surge",
+      "name_en": "Mark Surge",
+      "name_ko": "표식 쇄도",
+      "group": "신화 벌",
+      "effect_ko": "영재 벡터 벌이 활성화된 표식 안의 꽃가루를 한꺼번에 채집하고 각 표식의 시간을 연장한다. 꿀·축제 표식의 채집분은 즉시 변환되고, 정밀 표식에서는 치명타가 적용된다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/38a64be61c39f5bdb71829e015bb26a4.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Mark_Surge",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 24.0,
+      "lifespan_seconds": 4.0
+    },
+    "bear-morph": {
+      "id": "bear-morph",
+      "name_en": "Bear Morph",
+      "name_ko": "곰 변신",
+      "group": "이벤트 벌",
+      "effect_ko": "30초 동안 곰으로 변신해 기본 꽃가루 ×2와 이동·점프 보너스를 얻는다. 영재 곰벌은 드물게 추가 효과가 있는 엄마곰 또는 과학자곰 모습을 제공한다.",
+      "clip": [
+        3,
+        4.36,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/10f2f3394008429a8e411c623b26ed9b.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bear_Morph",
+      "trigger_ko": "채집 · 전투 · 대기",
+      "use_cooldown_seconds": 45.0,
+      "lifespan_seconds": 15.0
+    },
+    "blue-pulse": {
+      "id": "blue-pulse",
+      "name_en": "Blue Pulse",
+      "name_ko": "파랑 파동",
+      "group": "이벤트 벌",
+      "effect_ko": "활동 중인 파랑 벌 사이를 뛰는 파동이 각 벌 주변 9칸을 채집한다. 코발트와 진홍 벌을 모두 갖고 있으면 일반 토큰 하나로 두 색 파동을 발사한다. 복제 토큰은 해당 색만 발사한다.",
+      "clip": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/6a38af8e28ea9563c2f4fb20ddf14c0b.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Pulse",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 12.0,
+      "lifespan_seconds": 12.0
+    },
+    "red-pulse": {
+      "id": "red-pulse",
+      "name_en": "Red Pulse",
+      "name_ko": "빨강 파동",
+      "group": "이벤트 벌",
+      "effect_ko": "활동 중인 빨강 벌 사이를 뛰는 파동이 각 벌 주변 9칸을 채집한다. 코발트와 진홍 벌을 모두 보유한 경우 두 색 파동이 함께 발사되지만 복제 토큰은 예외다.",
+      "clip": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/6a38af8e28ea9563c2f4fb20ddf14c0b.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Pulse",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 12.0,
+      "lifespan_seconds": 12.0
+    },
+    "blue-bomb-sync": {
+      "id": "blue-bomb-sync",
+      "name_en": "Blue Bomb Sync",
+      "name_ko": "파랑 폭탄 동기화",
+      "group": "이벤트 벌",
+      "effect_ko": "30초 동안 파랑 폭탄이 흰 꽃도 채집하고 파란 꽃가루와 파랑 즉시 변환이 증가한다. 빨강 동기화까지 활성화되면 빨강·파랑 폭탄이 모든 색 꽃을 채집한다.",
+      "clip": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/1598661c58b41e84c7d1d4ed2b832181.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb_Sync",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 30.0,
+      "lifespan_seconds": 24.0
+    },
+    "red-bomb-sync": {
+      "id": "red-bomb-sync",
+      "name_en": "Red Bomb Sync",
+      "name_ko": "빨강 폭탄 동기화",
+      "group": "이벤트 벌",
+      "effect_ko": "30초 동안 빨강 폭탄이 흰 꽃도 채집하고 빨간 꽃가루와 빨강 즉시 변환이 증가한다. 파랑 동기화까지 활성화되면 빨강·파랑 폭탄이 모든 색 꽃을 채집한다.",
+      "clip": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/1598661c58b41e84c7d1d4ed2b832181.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Bomb_Sync",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 30.0,
+      "lifespan_seconds": 24.0
+    },
+    "festive-gift": {
+      "id": "festive-gift",
+      "name_en": "Festive Gift",
+      "name_ko": "축제 선물",
+      "group": "이벤트 벌",
+      "effect_ko": "서버의 플레이어마다 각자 수집할 수 있는 선물 토큰을 생성한다. 축제벌의 레벨과 영재 여부가 보상에 영향을 주며, 축제 축복과 비즈마스 환호가 확률적으로 포함된다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/2f2b9a75131a42c8d65428b59bf883a9.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Festive_Gift"
+    },
+    "festive-blessing": {
+      "id": "festive-blessing",
+      "name_en": "Festive Blessing",
+      "name_ko": "축제 축복",
+      "group": "연계 토큰",
+      "effect_ko": "축제 선물과 축제 새싹에서 얻는 보상 토큰이다. 즉시 변환 +100%와 변환율 ×2를 부여한다. 선물로는 10초, 새싹에서는 30초씩 늘어나며 최대 5분이다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/69170d851c6005106729bee1d5d8e612.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Festive_Blessing"
+    },
+    "beesmas-cheer": {
+      "id": "beesmas-cheer",
+      "name_en": "Beesmas Cheer",
+      "name_ko": "비즈마스 환호",
+      "group": "연계 토큰",
+      "effect_ko": "영재 축제벌의 축제 선물이나 축제 새싹에서 얻는 보상 토큰이다. 벌 이동 속도 ×2와 꽃가루 ×1.5를 부여한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/0d7f0372ced5aa4380d02b73a8264113.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Beesmas_Cheer"
+    },
+    "glob": {
+      "id": "glob",
+      "name_en": "Glob",
+      "name_ko": "Goo 덩어리",
+      "group": "이벤트 벌",
+      "effect_ko": "토큰 위치 주변 49칸에 Goo를 바른다. 영재 구미벌은 81칸을 덮는다. Goo가 묻은 꽃에서 실제로 채집할 때 보너스가 발생한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/c9dd74ac1682000b1783fe2611574869.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Glob",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 6.0,
+      "lifespan_seconds": 4.0
+    },
+    "gumdrop-barrage": {
+      "id": "gumdrop-barrage",
+      "name_en": "Gumdrop Barrage",
+      "name_ko": "검드롭 세례",
+      "group": "이벤트 벌",
+      "effect_ko": "여러 검드롭을 넓은 범위에 발사해 꽃을 Goo로 덮는다. 소비 아이템 검드롭을 쓰는 것과 비슷한 효과를 낸다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/21ea008c838d21f26e257dcd7b681774.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Gumdrop_Barrage",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 9.0,
+      "lifespan_seconds": 4.0
+    },
+    "beamstorm": {
+      "id": "beamstorm",
+      "name_en": "Beamstorm",
+      "name_ko": "광선 폭풍",
+      "group": "이벤트 벌",
+      "effect_ko": "15×15칸 범위에 기본 25발의 광선을 쏜다. 광선에 맞은 꽃은 ×2 배율로 채집하며, 영재 광자벌의 광선은 꽃가루를 즉시 변환하고 흰 꽃가루를 강화한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/2b915919cd72e4517f3b6c9475653a29.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Beamstorm",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 20.0,
+      "lifespan_seconds": 12.0
+    },
+    "puppy-love": {
+      "id": "puppy-love",
+      "name_en": "Puppy Love",
+      "name_ko": "강아지 사랑",
+      "group": "이벤트 벌",
+      "effect_ko": "가까운 벌 최대 10마리의 유대감을 올린다. 동시에 벌 이동 속도와 벌의 채집량을 높이는 짧은 버프를 부여한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/45c2534a7f69f131ff4bb9d7f71c3a5f.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Puppy_Love",
+      "trigger_ko": "채집 · 대기",
+      "use_cooldown_seconds": 80.0,
+      "lifespan_seconds": 8.0
+    },
+    "fetch": {
+      "id": "fetch",
+      "name_en": "Fetch",
+      "name_ko": "공 가져오기",
+      "group": "이벤트 벌",
+      "effect_ko": "강아지벌과 주고받을 수 있는 공을 소환한다. 지나가는 곳의 꽃가루와 토큰을 수집하고, 주고받은 횟수에 따라 간식 보상을 만들 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/32c7861db26a5d16656c26d9210a71a6.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Fetch",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 140.0,
+      "lifespan_seconds": 8.0
+    },
+    "scratch": {
+      "id": "scratch",
+      "name_en": "Scratch",
+      "name_ko": "할퀴기",
+      "group": "이벤트 벌",
+      "effect_ko": "토큰 주변에 4칸짜리 줄을 3개 긋고 각 꽃에서 기본 7에 벌 레벨당 1을 더한 꽃가루를 채집한다. Tabby Love로 강화되며 영재 고양이벌은 항상 치명타가 발생한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/821d43aee02d89b1d80d29484632f3e8.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Scratch",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 12.0,
+      "lifespan_seconds": 10.0
+    },
+    "tabby-love": {
+      "id": "tabby-love",
+      "name_en": "Tabby Love",
+      "name_ko": "고양이 사랑",
+      "group": "이벤트 벌",
+      "effect_ko": "고양이벌의 채집량·변환량·Scratch 채집량을 중첩당 1% 영구 강화한다. 최대 1,000중첩 이후에는 Tabby Blessing 계열 버프를 부여한다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/6e7953ef2eefd71162483a87941dada1.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Tabby_Love",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 120.0,
+      "lifespan_seconds": 16.0
+    },
+    "impale": {
+      "id": "impale",
+      "name_en": "Impale",
+      "name_ko": "가시 꿰뚫기",
+      "group": "이벤트 벌",
+      "effect_ko": "벌의 레벨 수만큼 가시를 만들어 주변 몹에 현재 체력 비례 피해를 준다. 공격력과 높은 피해에 대한 보정이 적용되며, 가시에 맞은 적은 꿀 토큰을 만든다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/5a29875672c94e3cda307a3c5cd622ab.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Impale",
+      "trigger_ko": "전투",
+      "use_cooldown_seconds": 30.0,
+      "lifespan_seconds": 24.0
+    },
+    "rain-cloud": {
+      "id": "rain-cloud",
+      "name_en": "Rain Cloud",
+      "name_ko": "비구름",
+      "group": "이벤트 벌",
+      "effect_ko": "토큰을 주운 밭과 다른 밭에 구름을 띄운다. 구름이 생성될 밭의 확률은 토큰을 주운 위치에 따라 달라진다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/1a07ce904b3aeab0a7e0cae3a1550ff8.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Rain_Cloud",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 45.0,
+      "lifespan_seconds": 24.0
+    },
+    "tornado": {
+      "id": "tornado",
+      "name_en": "Tornado",
+      "name_ko": "회오리바람",
+      "group": "이벤트 벌",
+      "effect_ko": "신속 중첩을 소모해 회오리바람을 만든다. 회오리는 이동하면서 꽃가루와 토큰을 모으고 몹을 공격하며 거품·털 폭탄도 터뜨린다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/76b508f88f0920d9f6f1e139e6195e8f.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Tornado",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 80.0,
+      "lifespan_seconds": 24.0
+    },
+    "glitch": {
+      "id": "glitch",
+      "name_en": "Glitch",
+      "name_ko": "글리치",
+      "group": "이벤트 벌",
+      "effect_ko": "현재 밭을 기본 20초 동안 오염시켜 수집한 능력 토큰이 복제될 확률을 부여한다. 디지털 벌의 드라이브 강화에 따라 오염 효과가 커진다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/87a1fd420da922a9a4a7a13aedb639aa.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Glitch",
+      "trigger_ko": "채집 · 전투",
+      "use_cooldown_seconds": 60.0,
+      "lifespan_seconds": 12.0
+    },
+    "mind-hack": {
+      "id": "mind-hack",
+      "name_en": "Mind Hack",
+      "name_ko": "정신 해킹",
+      "group": "이벤트 벌",
+      "effect_ko": "주변 적을 기본 최대 3마리, 3초 동안 기절시키고 받는 피해를 기본 25% 높인다. 보스에는 효과가 절반으로 줄어든다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/f06a5120a2d87d6b96c1f830eee2b7a8.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Mind_Hack",
+      "trigger_ko": "전투",
+      "use_cooldown_seconds": 90.0,
+      "lifespan_seconds": 16.0
+    },
+    "map-corruption": {
+      "id": "map-corruption",
+      "name_en": "Map Corruption",
+      "name_ko": "맵 오염",
+      "group": "이벤트 벌",
+      "effect_ko": "영재 디지털 벌이 무작위 밭 한 곳을 서버 전체에 대해 기본 3분 동안 오염시킨다. 플레이어가 서 있는 밭에만 적용되는 글리치와 다르다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/52093cbccf9317e24c0534e6052919e5.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Map_Corruption",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 360.0,
+      "lifespan_seconds": 24.0
+    },
+    "smile": {
+      "id": "smile",
+      "name_en": "Smile",
+      "name_ko": "웃는 얼굴",
+      "group": "연계 토큰",
+      "effect_ko": "오염된 밭에서 디지털 벌이 만드는 연계 토큰이다. 오염을 강화하고 복제 토큰을 활성화하며, 꽃가루를 채집하고 가까운 일반 몹을 해킹할 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/b0851f8921fb2fd02602c3e4b3e7dc18.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#☺"
+    },
+    "snowglobe-shake": {
+      "id": "snowglobe-shake",
+      "name_en": "Snowglobe Shake",
+      "name_ko": "스노우 글로브 흔들기",
+      "group": "비큅",
+      "effect_ko": "스노우 글로브 비큅의 능력이다. 서버 플레이어에게 Cool Breeze 지속 시간 20초를 부여해 용량, 변환, 채집 등의 여러 능력치를 올린다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/185391a78f7aa2510de8ce56e2ed128c.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Snowglobe_Shake",
+      "trigger_ko": "채집 · 전투 · 대기",
+      "use_cooldown_seconds": 300.0,
+      "lifespan_seconds": 8.0
+    },
+    "festive-mark": {
+      "id": "festive-mark",
+      "name_en": "Festive Mark",
+      "name_ko": "축제 표식",
+      "group": "비큅",
+      "effect_ko": "축제 화환을 장착한 축제벌이 표식을 설치한다. 범위 안에서 꽃가루당 꿀과 폭탄 효과, 변환 링크를 얻는다. 다른 플레이어도 효과를 받고, 여러 축제 표식의 효과는 중첩되지 않는다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/544901bc4cdb52a3dd0aad04aacd6137.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Festive_Mark",
+      "trigger_ko": "채집",
+      "use_cooldown_seconds": 300.0,
+      "lifespan_seconds": 16.0
+    },
+    "reindeer-fetch": {
+      "id": "reindeer-fetch",
+      "name_en": "Reindeer Fetch",
+      "name_ko": "순록 공 가져오기",
+      "group": "비큅",
+      "effect_ko": "순록 뿔을 장착한 강아지벌의 공 가져오기를 강화한다. 공을 주고받으면 Reindeer Guidance로 가방 용량이 늘고, 높은 콤보에서 하루 한 번 진저브레드 베어를 얻을 수 있다.",
+      "image_url": "https://wikiassets.net/roblox-bss-b41783/images/32c7861db26a5d16656c26d9210a71a6.webp",
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/#Reindeer_Fetch",
+      "image_note_ko": "공 가져오기와 같은 토큰 외형을 사용한다."
+    }
+  },
+  "passives": {
+    "Gathering Bubbles": "채집할 때 35%, 영재 상태에서는 50% 확률로 거품을 만든다. 터진 거품은 주변 꽃을 채집하고 꽃의 성장을 돕는다.",
+    "Gathering Bubbles+": "채집할 때 65%, 영재 상태에서는 85% 확률로 거품을 만든다. 거품을 터뜨리면 주변 29칸이 채집된다.",
+    "Gathering Flames": "채집할 때 35%, 영재 상태에서는 50% 확률로 불꽃을 만든다. 불꽃은 주변 꽃을 채집하고 적에게 피해를 주며, 가까이 있으면 Flame Heat를 얻는다.",
+    "Gathering Flames+": "채집 중 불꽃을 만드는 강화형 패시브다. 불꽃은 주변의 꽃을 채집하고 Flame Heat를 부여한다.",
+    "Shimmering Honey": "다이아몬드 벌이 벌집에서 변환할 때 추가 꿀이 들어온다. 기본 +25%에 레벨당 +2.5%p가 더해지며 영재 상태에서는 이 보너스가 두 배다.",
+    "Nectar Lover": "화분의 넥타를 마실 확률이 두 배다. 마셨을 때 넥타 획득량과 화분 성장 기여량에도 두 배가 적용된다.",
+    "Balloon Enthusiast": "벌집 풍선을 변환할 때 이 벌의 변환량은 ×3이다. 풍선 축복에 따라 기본 공격력도 최대 ×3까지 증가한다.",
+    "Fuzzy Coat": "일반 채집으로 주변 꽃을 최대 5칸 수분시킨다. 영재 퍼지벌은 최대 9칸까지 수분시킬 수 있다.",
+    "Sniper": "느린 장거리 사격으로 통상 피해의 두 배를 준다. 명중 계산에서는 벌 레벨이 1 높게, 영재 상태에서는 2 높게 취급된다.",
+    "Steam Engine": "Flame Heat 중첩에 따라 매운 벌의 이동 속도와 채집 속도가 최대 100% 증가한다.",
+    "Drive Expansion": "로보곰 챌린지에서 디지털 벌이 활동하는 동안 드라이브를 사용하면 밭이 오염되고 벌이 영구 강화된다. 드라이브 색마다 강화 능력치가 다르다."
+  }
+}

@@ -145,22 +145,6 @@ EVENT_BEE_ACCESS = {
     "bear-bee": ("곰벌 바우처 사용", "로벅스 상점·교환 또는 일부 콘텐츠의 희귀 드롭"),
     "digital-bee": ("로보곰 상점", "다이아몬드 코그 아뮬렛 해금, 꿀 7,777,777 및 드라이브 4종 각 5개"),
 }
-ABILITIES = {
-    "Red Boost": ("빨강 부스트", "해당 색 꽃가루 ×1.2부터 최대 ×3", "15초"),
-    "Blue Boost": ("파랑 부스트", "해당 색 꽃가루 ×1.2부터 최대 ×3", "15초"),
-    "White Boost": ("흰색 부스트", "해당 색 꽃가루 ×1.2부터 최대 ×3", "15초"),
-    "Haste": ("신속", "플레이어 이동 속도 ×1.1부터 최대 ×2", "20초"),
-    "Focus": ("집중", "치명타 확률 +3%p, 최대 +30%p", "20초"),
-    "Melody": ("멜로디", "치명타 피해 +100%", "30초"),
-    "Rage": ("분노", "벌 공격력 +1, 최대 +4", "45초"),
-    "Baby Love": ("아기 사랑", "꽃가루 ×2, Loot Luck +50%", "30초"),
-    "Tabby Love": ("고양이 사랑", "고양이벌의 채집량·변환량·Scratch 꽃가루를 영구 강화. 최대 1,000중첩", "영구"),
-    "Bear Morph": ("곰 변신", "꽃가루 ×2. 이동 속도와 점프 기본값이 변한다.", "30초"),
-    "Pollen Mark": ("꽃가루 표식", "범위 안의 꽃가루 ×1.5부터 최대 ×2.5", "범위 내"),
-    "Honey Mark": ("꿀 표식", "범위 안에서 변환율 증가 및 변환 링크 부여", "범위 내"),
-}
-
-
 def load(name):
     return json.loads((DATA / f"{name}.json").read_text(encoding="utf-8"))
 
@@ -287,12 +271,18 @@ class Wiki:
         routes = list(dict.fromkeys(self.source_routes.get(urlsplit(url).path.rstrip("/")) for url in urls))
         return pills(self.link(page, route) for route in routes if route and route != page.route)
 
-    def row(self, page, target, side="", search=""):
+    def row(self, page, target, side="", search="", visual="", anchor=""):
         child = self.pages[target]
-        label = self.link(page, target, english=True)
+        if visual:
+            english = f'<small class="entry-english" lang="en">{h(child.english)}</small>' if child.english else ""
+            label = (f'<a class="catalogue-row" href="{h(page.relative(child.path))}">'
+                     f'{visual}<span>{h(child.title)} {english}</span></a>')
+        else:
+            label = self.link(page, target, english=True)
         side = f'<span class="row-note">{h(side)}</span>' if side else ""
         tokens = " ".join((search, child.english, *child.aliases))
-        return f'<li data-entry="{h(tokens)}">{label}{side}</li>'
+        ident = f' id="{h(anchor)}"' if anchor else ""
+        return f'<li data-entry="{h(tokens)}"{ident}>{label}{side}</li>'
 
     def directory(self, title, groups):
         ident = slug(title) or "directory"
@@ -683,31 +673,69 @@ def add_quests(wiki, npcs, history):
     overview.body = wiki.directory("퀘스트 NPC", [("", npc_rows)]) + section("시즌 기록", pills([wiki.link(overview, archive.route, f"시즌·과거 퀘스트 {len(history)}개")]))
 
 
-def add_bees(wiki, directory):
+def token_image(token, decorative=False):
+    alt = "" if decorative else token["name_ko"] + " 토큰"
+    url = attr_url(token["image_url"])
+    image = f'<img src="{url}" alt="{h(alt)}" loading="lazy" decoding="async">'
+    if "clip" in token:
+        columns, rows, x, y = token["clip"]
+        style = f'--sprite-width:{columns * 100}%;--sprite-height:{rows * 100}%;--sprite-x:{-x * 100}%;--sprite-y:{-y * 100}%'
+        return f'<span class="token-picture token-picture--sprite" style="{style}">{image}</span>'
+    return f'<span class="token-picture">{image}</span>'
+
+
+def bee_visual(profile, name, size, gifted=False, decorative=False):
+    variant = "gifted_image" if gifted else "normal_image"
+    alt = "" if decorative else ("영재 " if gifted else "") + name + " 모습"
+    return (f'<img class="bee-render" src="{attr_url(profile[variant])}" alt="{h(alt)}" '
+            f'width="{size}" height="{size}" loading="lazy" decoding="async">')
+
+
+def add_bees(wiki, directory, details):
     overview = wiki.pages["bees"]
     ability_index = wiki.add("bees/abilities", "능력 토큰 도감", "bees", english="Ability Tokens",
                              aliases=("Focus", "Melody", "Baby Love", "토큰 효과", "능력 토큰"))
+    tokens = details["tokens"]
+    ability_groups = defaultdict(list)
+    for ident, token in tokens.items():
+        page = wiki.add(f"bees/abilities/{ident}", token["name_ko"], "bees", english=token["name_en"],
+                        subtitle=token["group"], keywords=token["effect_ko"])
+        ability_groups[token["group"]].append(wiki.row(ability_index, page.route, "", visual=token_image(token, decorative=True), anchor=ident))
     grouped = defaultdict(list)
     providers = defaultdict(list)
     for record in directory["bees"]:
         page = wiki.pages[f'bees/{record["id"]}']
+        profile = details["profiles"][record["id"]]
         rarity = RARITY.get(record["rarity"], record["rarity"])
         color = COLOR.get(record["color"], record["color"])
-        grouped[rarity].append(wiki.row(overview, page.route, color, f'{rarity} {color} {page.keywords}'))
+        thumbnail = bee_visual(profile, page.title, 40, decorative=True)
+        grouped[rarity].append(wiki.row(overview, page.route, color, f'{rarity} {color} {page.keywords}', visual=thumbnail))
+        gallery = "".join(f'<figure>{bee_visual(profile, page.title, 150, gifted=gifted)}<figcaption>{label}</figcaption></figure>'
+                          for gifted, label in [(False, "일반"), (True, "영재")])
+        description = (f'<div class="bee-profile"><div class="bee-gallery">{gallery}</div><div>'
+                       + item_heading(page)
+                       + f'<p class="status">{h(rarity)} · {h(color)}</p><h3>게임 내 설명 <small>(한국어 요약)</small></h3>'
+                       + f'<p class="editorial-text">{h(profile["description_ko"])}</p></div></div>')
         stat_labels = {"energy": "에너지", "speed": "이동 속도", "attack": "기본 공격력", "gather_amount": "채집량",
                        "gather_time": "채집 간격", "convert_amount": "변환량", "convert_time": "변환 간격", "other": "기타"}
-        stats = facts([("이름", f'{h(page.title)} <small lang="en">{h(page.english)}</small>')] +
-                      [(stat_labels.get(key, key), h(number(value))) for key, value in record["stats"].items() if value not in ("-", "—")])
-        bonus = facts([(label, h(localize(record.get(key, [])))) for label, key in
-                       (("영재 벌집 보너스", "gifted_bonus"), ("능력 토큰", "ability_tokens"), ("패시브", "passives"))])
-        known_tokens = []
-        for token in record.get("ability_tokens", []):
-            key = token.split(" (", 1)[0]
-            if key in ABILITIES:
-                providers[key].append((page.route, token))
-                link = ability_index.route + "/index.html#" + slug(key)
-                known_tokens.append(f'<li><a href="{h(page.relative(link))}">{h(ABILITIES[key][0])}</a></li>')
-        ability_links = '<ul class="related-links">' + "".join(known_tokens) + "</ul>" if known_tokens else ""
+        stats = facts([(stat_labels.get(key, key), h(number(value))) for key, value in record["stats"].items() if value not in ("-", "—")])
+        bonus = facts([("영재 벌집 보너스", h(localize(record.get("gifted_bonus", []))))])
+        passive = "".join(f'<h3>{h(name)}</h3><p class="editorial-text">{h(details["passives"][name])}</p>'
+                          for name in record.get("passives", []))
+        cards = []
+        for entry in profile["tokens"]:
+            ident = entry["id"]
+            token = tokens[ident]
+            route = f"bees/abilities/{ident}"
+            condition = entry.get("condition", "")
+            label = f'<small class="token-condition">{h(condition)}</small>' if condition else ""
+            providers[ident].append((page.route, condition))
+            cards.append(f'<li class="bee-token"><a class="token-art-link" href="{h(page.relative(wiki.pages[route].path))}" aria-label="{h(token["name_ko"])} 상세">'
+                         f'{token_image(token, decorative=True)}</a><div><h3>{wiki.link(page, route, english=True)}</h3>'
+                         f'{label}<p>{h(token["effect_ko"])}</p></div></li>')
+        ability_cards = '<ul class="bee-token-list">' + "".join(cards) + "</ul>"
+        if not record.get("ability_tokens"):
+            ability_cards = '<p class="status">일반 상태에서는 고유 능력 토큰을 생성하지 않는다.</p>' + ability_cards
         if record["id"] in EVENT_BEE_ACCESS:
             methods = EVENT_BEE_ACCESS[record["id"]]
         elif record["id"] == "basic-bee":
@@ -720,18 +748,32 @@ def add_bees(wiki, directory):
         discrepancy = '<p class="notice">기본 공격력은 벌 전체 표에 8, 개별 문서에 9로 기재되어 있다. 아래 표는 벌 전체 표 기준이다.</p>' if record["id"] == "vicious-bee" else ""
 
         trivia = "고양이벌은 개발자 오넷의 고양이 Sam을 바탕으로 제작되었다. 고양이벌을 다른 벌로 교체해도 기존 Tabby Love 중첩은 유지된다." if record["id"] == "tabby-bee" else ""
-        page.body = (discrepancy + section("기본 능력치", stats) + section("획득과 먹이", access)
-                     + section("능력과 영재 효과", bonus + ability_links) + section("선호 밭", fields)
+        page.keywords += " " + profile["description_ko"] + " " + " ".join(tokens[entry["id"]]["name_ko"] for entry in profile["tokens"])
+        page.body = (description + discrepancy + section("능력 토큰", ability_cards) + section("기본 능력치", stats + bonus)
+                     + section("패시브", passive) + section("획득과 먹이", access) + section("선호 밭", fields)
                      + section("여담", f'<p>{h(trivia)}</p>' if trivia else ""))
     directory_page(wiki, overview, "벌 목록", grouped.items())
     overview.body = pills([wiki.link(overview, ability_index.route)]) + overview.body
-    ability_index.body = "".join(section(
-        f"{label} ({token})",
-        facts([("효과", h(effect)), ("지속 시간", h(duration))]) + pills(
-            wiki.link(ability_index, route, wiki.pages[route].title + (" · 영재" if "(Gifted)" in detail else ""))
-            for route, detail in providers[token] if "(Reindeer" not in detail),
-        slug(token),
-    ) for token, (label, effect, duration) in ABILITIES.items())
+    directory_page(wiki, ability_index, "능력 토큰 목록", ability_groups.items())
+    gear_links = {"snowglobe-shake": "snowglobe", "festive-mark": "festive-wreath",
+                  "reindeer-fetch": "reindeer-antlers"}
+    for ident, token in tokens.items():
+        page = wiki.pages[f"bees/abilities/{ident}"]
+        timing = facts([("생성 상황", h(token.get("trigger_ko", ""))),
+                        ("기본 사용 쿨타임", f'{number(token["use_cooldown_seconds"])}초' if token.get("use_cooldown_seconds") else ""),
+                        ("토큰을 주울 수 있는 시간", f'{number(token["lifespan_seconds"])}초' if token.get("lifespan_seconds") else "")])
+        picture = '<div class="token-detail-photo">' + token_image(token) + item_heading(page) + "</div>"
+        note = '<p class="status">' + h(token["image_note_ko"]) + "</p>" if token.get("image_note_ko") else ""
+        if ident == "inspire":
+            sources = "<p>모든 영재 벌의 공통 능력이다.</p>"
+        else:
+            sources = pills(wiki.link(page, route, wiki.pages[route].title + (f" · {condition}" if condition else ""))
+                            for route, condition in providers[ident])
+        if ident in gear_links:
+            sources += pills([wiki.link(page, "gear/beequips/" + gear_links[ident])])
+        page.body = (picture + note + section("효과", f'<p class="editorial-text">{h(token["effect_ko"])}</p>')
+                     + section("생성 및 소멸", timing) + section("사용하는 벌과 비큅", sources)
+                     + pills([wiki.link(page, ability_index.route, "능력 토큰 목록")]))
 
 
 def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
@@ -1288,7 +1330,7 @@ def main():
     apply_item_names(gear["items"] + gear["beequips"] + planters["planters"])
     register_entities(wiki, quests, bees, gear, fields, planters, encounters)
     add_quests(wiki, quests, load("quest-archive")["quests"])
-    add_bees(wiki, bee_directory)
+    add_bees(wiki, bee_directory, load("bee-details"))
     add_gear(wiki, gear["items"], gear["beequips"], gear["blender_recipes"], gear["badges"], gear["beequip_tables"], quests)
     add_fields(wiki, fields, encounters, planters["nectar"], quests)
     add_mobs(wiki, fields, encounters, quests)
