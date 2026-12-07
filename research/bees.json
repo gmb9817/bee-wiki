@@ -29,7 +29,8 @@
         "Spider Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/basic-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/0257312cf281d384ae4896fcce4b3a3b.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/0257312cf281d384ae4896fcce4b3a3b.webp",
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "bomber-bee",
@@ -61,7 +62,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6f047636d868d19273426eceb7330cb8.webp",
-      "name_ko": "폭탄 벌"
+      "name_ko": "폭탄 벌",
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "brave-bee",
@@ -90,7 +92,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/41358027013dbb8da93a77253df7a1b1.webp",
-      "name_ko": "용감한 벌"
+      "name_ko": "용감한 벌",
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "bumble-bee",
@@ -123,7 +126,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/714eae1f890853060f2ddf1f5d6a13b3.webp",
-      "name_ko": "호박벌"
+      "name_ko": "호박벌",
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "cool-bee",
@@ -155,7 +159,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/36dc1baa421c981ab64018874e216573.webp",
-      "name_ko": "쿨한 벌"
+      "name_ko": "쿨한 벌",
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "hasty-bee",
@@ -191,7 +196,8 @@
       "name_ko": "바쁜 벌",
       "aliases_ko": [
         "성급한 벌"
-      ]
+      ],
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "looker-bee",
@@ -223,7 +229,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2d8f3d94b61006ddfe8192251d1a9dd9.webp",
-      "name_ko": "관찰자 벌"
+      "name_ko": "관찰자 벌",
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "rad-bee",
@@ -255,7 +262,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/864b102a9c151d7b48e5174b504680b8.webp",
-      "name_ko": "멋쟁이 벌"
+      "name_ko": "멋쟁이 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "rascal-bee",
@@ -287,7 +295,8 @@
         "Pine Tree Forest"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rascal-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/da716e8b51ab478b84a1287af571d979.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/da716e8b51ab478b84a1287af571d979.webp",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "stubborn-bee",
@@ -319,7 +328,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6255f59cf385579754c9fce3b7bd8eaa.webp",
-      "name_ko": "고집쟁이 벌"
+      "name_ko": "고집쟁이 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "bubble-bee",
@@ -358,7 +368,8 @@
       "aliases_ko": [
         "방울 벌",
         "버블비"
-      ]
+      ],
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "bucko-bee",
@@ -397,7 +408,8 @@
         "버코 벌",
         "버코비",
         "벅코비"
-      ]
+      ],
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "commander-bee",
@@ -433,7 +445,8 @@
       "name_ko": "지휘관 벌",
       "aliases_ko": [
         "사령관 벌"
-      ]
+      ],
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "demo-bee",
@@ -468,7 +481,8 @@
       "name_ko": "폭파 벌",
       "aliases_ko": [
         "데모 벌"
-      ]
+      ],
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "exhausted-bee",
@@ -502,7 +516,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ef783501d01724e383ad42bebcd890e2.webp",
-      "name_ko": "지친 벌"
+      "name_ko": "지친 벌",
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "fire-bee",
@@ -540,7 +555,8 @@
       "name_ko": "불꽃 벌",
       "aliases_ko": [
         "화염 벌"
-      ]
+      ],
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "frosty-bee",
@@ -573,7 +589,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f4a615d7c8ced82e905335c85919b857.webp",
-      "name_ko": "얼음 벌"
+      "name_ko": "얼음 벌",
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "honey-bee",
@@ -606,7 +623,8 @@
         "Spider Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/honey-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/27de66bc4424ee64b02e3f0dcaf5bda9.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/27de66bc4424ee64b02e3f0dcaf5bda9.webp",
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "rage-bee",
@@ -639,7 +657,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ac62239060c43dc54c25d769bdbd558.webp",
-      "name_ko": "분노 벌"
+      "name_ko": "분노 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "riley-bee",
@@ -673,7 +692,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/3a42afca8ae4bea99971f01707323541.webp",
-      "name_ko": "라일리 벌"
+      "name_ko": "라일리 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "shocked-bee",
@@ -709,7 +729,8 @@
       "name_ko": "충격 벌",
       "aliases_ko": [
         "충격받은 벌"
-      ]
+      ],
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "baby-bee",
@@ -747,7 +768,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/fa9be9881d4cb1757c9ff83688dbb9c0.webp",
-      "name_ko": "아기 벌"
+      "name_ko": "아기 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "carpenter-bee",
@@ -780,7 +802,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ea4107eb349640df51606d1ccd9a722.webp",
-      "name_ko": "목수 벌"
+      "name_ko": "목수 벌",
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "demon-bee",
@@ -816,7 +839,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f85bcffb7c5731da15c72d7c101b71ad.webp",
-      "name_ko": "악마 벌"
+      "name_ko": "악마 벌",
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "diamond-bee",
@@ -852,7 +876,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a4253aee55b43c02c6b2fd16a3388a43.webp",
-      "name_ko": "다이아몬드 벌"
+      "name_ko": "다이아몬드 벌",
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "lion-bee",
@@ -884,7 +909,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/37bf0aca4cc28c26da89183dd981260f.webp",
-      "name_ko": "사자 벌"
+      "name_ko": "사자 벌",
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "music-bee",
@@ -918,7 +944,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/8aa1a73508dc3794ccfb1397e599e2d5.webp",
-      "name_ko": "음악 벌"
+      "name_ko": "음악 벌",
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "ninja-bee",
@@ -951,7 +978,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/4e2b6f2aa3ec248139bb28cbce09081b.webp",
-      "name_ko": "닌자 벌"
+      "name_ko": "닌자 벌",
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "shy-bee",
@@ -987,7 +1015,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/71b8785cac99cab01f1d918abea6df8c.webp",
-      "name_ko": "부끄부끄 벌"
+      "name_ko": "부끄부끄 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "buoyant-bee",
@@ -1027,7 +1056,8 @@
       "aliases_ko": [
         "부력 벌",
         "부양 벌"
-      ]
+      ],
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "fuzzy-bee",
@@ -1064,7 +1094,8 @@
         "Pepper Patch"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9eaf095421107ba66ce27d30a1e3bb54.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9eaf095421107ba66ce27d30a1e3bb54.webp",
+      "favorite_treat_en": "Pineapples"
     },
     {
       "id": "precise-bee",
@@ -1104,7 +1135,8 @@
       "aliases_ko": [
         "정밀한 벌",
         "정밀 벌"
-      ]
+      ],
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "spicy-bee",
@@ -1140,7 +1172,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/c2fdbc5663221c9eeaf1f2bd146d12e5.webp",
-      "name_ko": "매운 벌"
+      "name_ko": "매운 벌",
+      "favorite_treat_en": "Strawberries"
     },
     {
       "id": "tadpole-bee",
@@ -1177,7 +1210,8 @@
         "Cactus Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/tadpole-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a3976199d8b0c9ff368c697176c0e7de.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a3976199d8b0c9ff368c697176c0e7de.webp",
+      "favorite_treat_en": "Blueberries"
     },
     {
       "id": "vector-bee",
@@ -1211,7 +1245,8 @@
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/482529d6ca1227a33ed7e7181e3e6564.webp",
-      "name_ko": "벡터 벌"
+      "name_ko": "벡터 벌",
+      "favorite_treat_en": "Sunflower Seeds"
     },
     {
       "id": "bear-bee",

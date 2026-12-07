@@ -1,0 +1,30 @@
+{
+  "collection": {
+    "scooper": "5",
+    "rake": "8",
+    "clippers": "13.85",
+    "magnet": "18",
+    "vacuum": "32.5",
+    "super-scooper": "40",
+    "pulsar": "58",
+    "electro-magnet": "72",
+    "scissors": "120",
+    "honey-dipper": "108.89",
+    "bubble-wand": "파랑 240 / 흰색·빨강 120",
+    "scythe": "빨강 238 / 흰색·파랑 119",
+    "sticker-seeker": "130",
+    "golden-rake": "149.33 / 강화 채집 238.93",
+    "spark-staff": "최대 조건 345",
+    "porcelain-dipper": "흰색 324 / 파랑·빨강 216",
+    "petal-wand": "528.57"
+  },
+  "mechanics": {
+    "golden-rake": "5번째 채집마다 강화 동작이 발동한다. 강화 동작은 더 넓은 범위를 채집한다.",
+    "porcelain-dipper": "10번째 채집마다 빛기둥이 발생한다. 표의 기본 채집량은 꽃 색에 따라 달라진다.",
+    "petal-wand": "3번째 동작마다 정령 표창을 발사한다. 표창에 맞은 벌은 꽃가루를 즉시 변환한다.",
+    "tide-popper": "거품을 터뜨려 파도 관련 효과를 강화하는 파랑 계열 도구다.",
+    "dark-scythe": "불꽃과 어두운 불꽃 효과를 사용하는 빨강 계열 도구다.",
+    "gummyballer": "Goo를 퍼뜨리고 표식과 연동하는 흰색 계열 도구다."
+  },
+  "source_url": "https://beeswarmsimulatorwiki.com/wiki/items/"
+}

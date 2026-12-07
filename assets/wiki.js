@@ -42,7 +42,7 @@
         if (visible) count++;
       }
       for (const group of groups) group.hidden = !group.querySelector('[data-entry]:not([hidden])');
-      status.textContent = count ? String(count) + '개 항목' : '일치하는 항목이 없어. 검색어나 분류를 바꿔봐.';
+      status.textContent = count ? String(count) + '개 항목' : '조건에 맞는 항목이 없습니다.';
     }
 
     input.disabled = false;
@@ -65,11 +65,11 @@
   search.value = query;
 
   if (!key) {
-    status.textContent = '검색어를 입력해. 한글 별명과 영문 이름을 함께 찾을 수 있어.';
+    status.textContent = '한국어 이름, 영문 이름 또는 별칭을 입력하십시오.';
     return;
   }
   if (!Array.isArray(window.BEE_SEARCH_INDEX)) {
-    status.textContent = '검색 자료를 불러오지 못했어. 페이지를 새로 열어봐.';
+    status.textContent = '검색 색인을 불러오지 못했습니다. 페이지를 새로 고치십시오.';
     return;
   }
 
@@ -117,7 +117,7 @@
 
   status.textContent = found.length
     ? '“' + query + '” · ' + found.length + '개 결과'
-    : '“' + query + '”에 대한 결과가 없어. 다른 이름으로 찾아봐.';
+    : '“' + query + '”에 대한 검색 결과가 없습니다.';
   more.addEventListener('click', showNext);
   showNext();
 })();

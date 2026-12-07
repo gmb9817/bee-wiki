@@ -31,7 +31,7 @@ NAV = {
     "planters": ("화분과 넥타", "planter"),
     "tools": ("도구", "calculator"),
     "macro": ("매크로", "automation"),
-    "guides": ("꿀팁", "tip"),
+    "guides": ("공략", "tip"),
 }
 RARITY = {"Common": "일반", "Rare": "희귀", "Epic": "에픽", "Legendary": "전설", "Mythic": "신화", "Event": "이벤트"}
 COLOR = {"Red": "빨강", "Blue": "파랑", "Colorless": "무색", "White": "흰색"}
@@ -132,6 +132,33 @@ REPEAT_TABLES = {
     "reward": "추가 보상과 확률",
 }
 MOB_GROUPS = {"Regular Mobs": "일반 몹", "Mini-Bosses": "미니 보스", "Bosses": "보스", "Miscellaneous Mobs": "챌린지·특수 몹"}
+EVENT_BEE_ACCESS = {
+    "tabby-bee": ("티켓 텐트", "티켓 500장"),
+    "photon-bee": ("티켓 텐트", "티켓 500장"),
+    "puppy-bee": ("티켓 텐트", "티켓 500장"),
+    "festive-bee": ("티켓 텐트", "티켓 500장"),
+    "crimson-bee": ("티켓 텐트", "티켓 250장"),
+    "cobalt-bee": ("티켓 텐트", "티켓 250장"),
+    "vicious-bee": ("사악한 벌 알 교환대", "스팅어 250개"),
+    "gummy-bee": ("구미벌 알 교환대", "검드롭 2,500개"),
+    "windy-bee": ("바람 신사", "정령 꽃잎 기부 후 바람병을 기부하면 확률적으로 획득"),
+    "bear-bee": ("곰벌 바우처 사용", "로벅스 상점·교환 또는 일부 콘텐츠의 희귀 드롭"),
+    "digital-bee": ("로보곰 상점", "다이아몬드 코그 아뮬렛 해금, 꿀 7,777,777 및 드라이브 4종 각 5개"),
+}
+ABILITIES = {
+    "Red Boost": ("빨강 부스트", "해당 색 꽃가루 ×1.2부터 최대 ×3", "15초"),
+    "Blue Boost": ("파랑 부스트", "해당 색 꽃가루 ×1.2부터 최대 ×3", "15초"),
+    "White Boost": ("흰색 부스트", "해당 색 꽃가루 ×1.2부터 최대 ×3", "15초"),
+    "Haste": ("신속", "플레이어 이동 속도 ×1.1부터 최대 ×2", "20초"),
+    "Focus": ("집중", "치명타 확률 +3%p, 최대 +30%p", "20초"),
+    "Melody": ("멜로디", "치명타 피해 +100%", "30초"),
+    "Rage": ("분노", "벌 공격력 +1, 최대 +4", "45초"),
+    "Baby Love": ("아기 사랑", "꽃가루 ×2, Loot Luck +50%", "30초"),
+    "Tabby Love": ("고양이 사랑", "고양이벌의 채집량·변환량·Scratch 꽃가루를 영구 강화. 최대 1,000중첩", "영구"),
+    "Bear Morph": ("곰 변신", "꽃가루 ×2. 이동 속도와 점프 기본값이 변한다.", "30초"),
+    "Pollen Mark": ("꽃가루 표식", "범위 안의 꽃가루 ×1.5부터 최대 ×2.5", "범위 내"),
+    "Honey Mark": ("꿀 표식", "범위 안에서 변환율 증가 및 변환 링크 부여", "범위 내"),
+}
 
 
 def load(name):
@@ -530,37 +557,14 @@ def archive_name(npcs, key):
     return npcs.get(key, {}).get("name_ko", NPC_ARCHIVE_KO.get(key, key.replace("-", " ").title()))
 
 
-def plain_markdown(value):
-    return re.sub(r"\[([^\]]+)\]\(https://[^)]+\)", r"\1", value)
-
-
-def markdown_link_paragraph(value):
-    parts = []
-    cursor = 0
-    for m in re.finditer(r"\[([^\]]+)\]\((https://[^)]+)\)", value):
-        parts.append(h(value[cursor:m.start()]))
-        parts.append(f'<a href="{attr_url(m[2])}">{h(m[1])}</a>')
-        cursor = m.end()
-    parts.append(h(value[cursor:]))
-    return "<p>" + "".join(parts) + "</p>"
-
-
-def guides_from_markdown():
-    path = DATA / "꿀팁.md"
-    records, aliases = [], {}
-    group = ""
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if line.startswith("## "):
-            group = line[3:]
-        elif group == "검색 동의어" and line.startswith("| "):
-            terms = [v.strip() for v in line.strip().strip("|").split("|")]
+def search_aliases():
+    aliases = {}
+    for line in (DATA / "검색 동의어.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("| "):
+            terms = [value.strip() for value in line.strip().strip("|").split("|")]
             if len(terms) == 2 and terms[0] not in ("찾는 항목", "---"):
-                aliases[terms[0]] = tuple(v.strip() for v in terms[1].split(","))
-        else:
-            m = re.match(r"- \*\*(.+?)\*\* (.+)", line)
-            if m:
-                records.append((group, m[1], m[2]))
-    return records, aliases
+                aliases[terms[0]] = tuple(value.strip() for value in terms[1].split(","))
+    return aliases
 
 
 def keyword_data(quest):
@@ -584,7 +588,7 @@ def directory_page(wiki, page, title, groups):
 def add_quests(wiki, npcs, history):
     overview = wiki.pages["quests"]
     archive = wiki.add("quests/archive", "시즌과 과거 퀘스트", "quests",
-                       subtitle="비즈마스와 과거 이벤트에 등장했던 퀘스트를 찾아볼 수 있어.", archive=True)
+                       subtitle="비즈마스 및 과거 이벤트의 퀘스트 기록", archive=True)
     by_edition = defaultdict(list)
     archive_slugs = Counter()
     for record in history:
@@ -620,7 +624,7 @@ def add_quests(wiki, npcs, history):
                 note += facts([("최소 벌 수", h(quest["min_bees"]))])
             loot = rewards(wiki, detail, quest.get("rewards", []))
             if not loot and quest["type"] == "repeatable":
-                loot = "<p>반복 퀘스트 공통 보상표에서 확인할 수 있어.</p>" + pills([wiki.link(detail, page.route, f'{page.title} 보상표')])
+                loot = "<p>보상은 NPC의 반복 퀘스트 공통 보상표를 따른다.</p>" + pills([wiki.link(detail, page.route, f'{page.title} 보상표')])
             sequence = ""
             if seq:
                 adjacent = []
@@ -650,13 +654,18 @@ def add_quests(wiki, npcs, history):
             else:
                 continue
             repeatable.append(f'<details class="disclosure"><summary>{h(label)}</summary>{reward_table}</details>')
-        page.body = details + wiki.directory("퀘스트 목록", grouped.items()) + section("반복·누적 보상", "".join(repeatable)) + source_block(data["source_url"])
+        onett_note = "NPC 오넷이 멘 가방의 꽃가루 수치 32318은 게임의 출시일인 2018년 3월 23일을 가리킨다." if npc_id == "onett" else ""
+        page.body = (details + wiki.directory("퀘스트 목록", grouped.items()) + section("반복·누적 보상", "".join(repeatable))
+                     + section("여담", f'<p>{h(onett_note)}</p>' if onett_note else "") + source_block(data["source_url"]))
     overview.body = wiki.directory("퀘스트 NPC", [("", npc_rows)]) + section("시즌 기록", pills([wiki.link(overview, archive.route, f"시즌·과거 퀘스트 {len(history)}개")]))
 
 
 def add_bees(wiki, directory):
     overview = wiki.pages["bees"]
+    ability_index = wiki.add("bees/abilities", "능력 토큰 도감", "bees", english="Ability Tokens",
+                             aliases=("Focus", "Melody", "Baby Love", "토큰 효과", "능력 토큰"))
     grouped = defaultdict(list)
+    providers = defaultdict(list)
     for record in directory["bees"]:
         page = wiki.pages[f'bees/{record["id"]}']
         rarity = RARITY.get(record["rarity"], record["rarity"])
@@ -668,11 +677,40 @@ def add_bees(wiki, directory):
                       [(stat_labels.get(key, key), h(number(value))) for key, value in record["stats"].items() if value not in ("-", "—")])
         bonus = facts([(label, h(localize(record.get(key, [])))) for label, key in
                        (("영재 벌집 보너스", "gifted_bonus"), ("능력 토큰", "ability_tokens"), ("패시브", "passives"))])
+        known_tokens = []
+        for token in record.get("ability_tokens", []):
+            key = token.split(" (", 1)[0]
+            if key in ABILITIES:
+                providers[key].append((page.route, token))
+                link = ability_index.route + "/index.html#" + slug(key)
+                known_tokens.append(f'<li><a href="{h(page.relative(link))}">{h(ABILITIES[key][0])}</a></li>')
+        ability_links = '<ul class="related-links">' + "".join(known_tokens) + "</ul>" if known_tokens else ""
+        if record["id"] in EVENT_BEE_ACCESS:
+            methods = EVENT_BEE_ACCESS[record["id"]]
+        elif record["id"] == "basic-bee":
+            methods = ("기본 알 또는 스타 알", "일반 로얄젤리와 스타 젤리의 결과에는 포함되지 않는다.")
+        else:
+            methods = ("알 부화 또는 젤리로 변환", f"{rarity} 등급이 나오는 알·젤리에서 확률적으로 등장한다.")
+        treat = wiki.term(page, record["favorite_treat_en"]) if record.get("favorite_treat_en") else "없음"
+        access = facts([("획득 경로", h(methods[0])), ("가격·조건", h(methods[1])), ("선호 먹이", treat)])
         fields = facts([("좋아하는 밭", h(localize(record.get("likes", [])))), ("싫어하는 밭", h(localize(record.get("dislikes", []))))])
-        discrepancy = '<p class="notice">기본 공격력은 자료마다 8과 9로 달라. 아래 값은 벌 전체 표 기준이야.</p>' if record["id"] == "vicious-bee" else ""
+        discrepancy = '<p class="notice">기본 공격력은 벌 전체 표에 8, 개별 문서에 9로 기재되어 있다. 아래 표는 벌 전체 표 기준이다.</p>' if record["id"] == "vicious-bee" else ""
         name_source = directory["name_ko_sources"][record["rarity"]]
-        page.body = discrepancy + section("기본 능력치", stats) + section("능력과 영재 효과", bonus) + section("선호 밭", fields) + source_block(record["source_url"], WIKI+"bees/", name_source)
+        trivia = "고양이벌은 개발자 오넷의 고양이 Sam을 바탕으로 제작되었다. 고양이벌을 다른 벌로 교체해도 기존 Tabby Love 중첩은 유지된다." if record["id"] == "tabby-bee" else ""
+        page.body = (discrepancy + section("기본 능력치", stats) + section("획득과 먹이", access)
+                     + section("능력과 영재 효과", bonus + ability_links) + section("선호 밭", fields)
+                     + section("여담", f'<p>{h(trivia)}</p>' if trivia else "")
+                     + source_block(record["source_url"], WIKI+"bees/", name_source))
     directory_page(wiki, overview, "벌 목록", grouped.items())
+    overview.body = pills([wiki.link(overview, ability_index.route)]) + overview.body
+    ability_index.body = "".join(section(
+        f"{label} ({token})",
+        facts([("효과", h(effect)), ("지속 시간", h(duration))]) + pills(
+            wiki.link(ability_index, route, wiki.pages[route].title + (" · 영재" if "(Gifted)" in detail else ""))
+            for route, detail in providers[token] if "(Reindeer" not in detail),
+        slug(token),
+    ) for token, (label, effect, duration) in ABILITIES.items())
+    ability_index.body += source_block(WIKI + "ability-tokens/", WIKI + "buffs-debuffs/")
 
 
 def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
@@ -680,6 +718,9 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
     catalog = wiki.pages["gear/beequips"]
     recipe_page = wiki.pages["gear/blender"]
     badge_page = wiki.pages["gear/badges"]
+    tool_page = wiki.add("gear/tool-comparison", "채집 도구 비교표", "gear", aliases=("도구 비교", "초당 꽃가루", "장비 순서"))
+    tool_data = load("tool-collection")
+    tool_rows = []
     recipes_by_name = {r["item_en"]: r for r in recipes}
     reward_quests = defaultdict(list)
     for npc in npcs.values():
@@ -688,14 +729,14 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
                 if reward.get("item_en"):
                     reward_quests[name_key(singular(reward["item_en"]))].append((npc["name_ko"], quest["id"], reward))
     item_notes = {
-        "sticker-book": ("스티커를 보관하고 벌집에 붙이거나, 스티커 스택에 등록하고 거래할 때 사용하는 인터페이스야.", WIKI+"sticker/"),
-        "ornaments": ("비즈마스 기간에 NPC에게 선물을 주거나 이벤트 퀘스트를 진행해 얻는 장식이야. 획득한 장식의 종류에 따라 보너스가 달라.", WIKI+"bee-swarm-simulator-wiki/"),
-        "festive-bean": ("밭에서 사용하면 축제 스프라우트가 자라. 일반 매직빈처럼 스프라우트 종류가 무작위로 정해지지 않아.", "https://bee-swarm-simulator.fandom.com/wiki/Festive_Bean"),
-        "neonberry": ("벌에게 먹이면 유대감이 500 오르고 11분 동안 방사능 상태가 돼.", "https://bee-swarm-simulator.fandom.com/wiki/Neonberry"),
-        "black-balloon": ("밭에 띄워 꽃가루를 저장한 뒤 벌집 풍선으로 보내는 소모품이야. 밭에 떠 있는 시간은 5분이야.", "https://bee-swarm-simulator.fandom.com/wiki/Black_Balloon"),
-        "gifted-silver-egg": ("부화하면 영재 희귀·에픽·전설·신화 벌 중 한 마리가 나와.", WIKI+"items/"),
-        "gifted-gold-egg": ("부화하면 영재 에픽·전설·신화 벌 중 한 마리가 나와.", WIKI+"items/"),
-        "star-egg": ("벌집에 현재 없는 비이벤트 영재 벌을 부화시켜. 비이벤트 영재 벌을 모두 현재 벌집에 보유했다면 그중 무작위로 나와.", WIKI+"gifted-bee/"),
+        "sticker-book": ("스티커를 보관하는 인터페이스다. 스티커를 벌집에 붙이거나 스택에 등록하고 거래하는 데 사용한다.", WIKI+"sticker/"),
+        "ornaments": ("비즈마스 기간에 선물 전달 또는 이벤트 퀘스트로 얻는 장식이다. 보너스는 장식 종류에 따라 다르다.", WIKI+"bee-swarm-simulator-wiki/"),
+        "festive-bean": ("밭에서 사용하면 축제 스프라우트가 생성된다.", "https://bee-swarm-simulator.fandom.com/wiki/Festive_Bean"),
+        "neonberry": ("벌에게 먹이면 유대감이 500 증가하고 11분 동안 방사능 상태에 들어간다.", "https://bee-swarm-simulator.fandom.com/wiki/Neonberry"),
+        "black-balloon": ("밭에서 꽃가루를 저장하여 벌집 풍선으로 보내는 소모품이다. 밭에 머무르는 시간은 5분이다.", "https://bee-swarm-simulator.fandom.com/wiki/Black_Balloon"),
+        "gifted-silver-egg": ("영재 희귀·에픽·전설·신화 벌 중 한 마리가 부화한다.", WIKI+"items/"),
+        "gifted-gold-egg": ("영재 에픽·전설·신화 벌 중 한 마리가 부화한다.", WIKI+"items/"),
+        "star-egg": ("현재 벌집에 없는 비이벤트 영재 벌이 부화한다. 모든 비이벤트 영재 벌이 벌집에 있으면 해당 종류 중 무작위로 부화한다.", WIKI+"gifted-bee/"),
     }
     groups = defaultdict(list)
     for record in items:
@@ -703,6 +744,12 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
         category = GEAR.get(record["category_en"], record["category_en"])
         groups[category].append(wiki.row(overview, page.route, "", page.keywords))
         stats = bullets(h(x) for x in record.get("stats", []))
+        if record["category_en"] == "Tools":
+            collection = tool_data["collection"].get(record["id"])
+            mechanic = tool_data["mechanics"].get(record["id"], "")
+            stats = facts([("초당 꽃가루", h(collection) if collection else ""), ("고유 동작", h(mechanic))]) + stats
+            tool_rows.append([wiki.link(tool_page, page.route), h(collection or "조건에 따라 달라짐"),
+                              rewards(wiki, tool_page, record.get("cost", [])), h(localize(record.get("shop_en", [])))])
         cost = rewards(wiki, page, record.get("cost", []))
         if record.get("shop_en"):
             cost += facts([("획득처", h(localize(record["shop_en"])))])
@@ -717,7 +764,10 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
                      + section("가격과 획득처", cost) + section("블렌더 재료", recipe_html)
                      + section(f"상시 퀘스트 보상 {len(sources)}건", reward_links)
                      + source_block(record["source_url"], note_source, *record.get("acquisition_refs", [])))
-    overview.body = pills(wiki.link(overview, route) for route in (catalog.route, recipe_page.route, badge_page.route)) + wiki.directory("장비와 재료 목록", groups.items())
+    overview.body = pills(wiki.link(overview, route) for route in (tool_page.route, catalog.route, recipe_page.route, badge_page.route)) + wiki.directory("장비와 재료 목록", groups.items())
+    tool_page.body = section("채집 도구별 성능과 비용",
+        '<p class="editorial-text">초당 수치는 자료의 기준 채집 조건이다. 꽃의 색, 강화 동작, 꽃 상태, 플레이어 버프에 따라 실전 수치는 달라진다.</p>'
+        + table(("도구", "초당 꽃가루", "구매 비용", "판매처"), tool_rows, "채집 도구 비교표")) + source_block(tool_data["source_url"])
     equip_groups = defaultdict(list)
     for record in bees:
         page = wiki.pages[f'gear/beequips/{record["id"]}']
@@ -914,24 +964,31 @@ def add_planters(wiki, data):
     drops_page.body = render_drops(drops_page, drops) + source_block(WIKI + "planter/")
 
 
-def add_guides(wiki, guides, activities):
+def add_guides(wiki, activities):
     overview = wiki.pages["guides"]
     groups = defaultdict(list)
-    shortcuts = {
-        1: ["quests/science-bear", "mobs/stick-bug-challenge"],
-        2: ["quests/science-bear"], 3: ["quests/polar-bear"], 4: ["quests/mother-bear"],
-        5: ["quests/black-bear"], 6: ["quests/brown-bear"], 7: ["quests/spirit-bear"],
-        8: ["gear/badges", "gear/blender"], 9: ["bees/tabby-bee"], 10: ["bees/basic-bee"],
-        11: ["bees/vicious-bee"], 12: ["mobs/rogue-vicious-bee"], 13: ["mobs/coconut-crab"],
-        14: ["fields/stump-field"], 15: ["mobs/commando-chick"], 16: ["mobs/stick-bug-challenge"],
-    }
-    for i, (group, title, text) in enumerate(guides, 1):
-        page = wiki.add(f"guides/tip-{i:02}", title, "guides",
-                        aliases=tuple(alias for term, values in SEARCH_ALIASES.items() if term.casefold() in text.casefold() for alias in values),
-                        keywords=plain_markdown(text), subtitle=group)
-        groups[group].append(wiki.row(overview, page.route, "", plain_markdown(text)))
-        page.body = '<div class="prose">' + markdown_link_paragraph(text) + "</div>" + section(
-            "관련 문서", pills(wiki.link(page, route) for route in shortcuts.get(i, []) if route in wiki.pages))
+    articles = load("guides")["articles"]
+    for article in articles:
+        route = "guides/" + article["id"]
+        keywords = " ".join(" ".join((part["title"], part.get("body", ""), *(cell for row in part.get("table", []) for cell in row))) for part in article["sections"])
+        wiki.add(route, article["title"], "guides", subtitle=article["summary"],
+                 aliases=tuple(article["aliases"]), keywords=keywords)
+    for article in articles:
+        page = wiki.pages["guides/" + article["id"]]
+        groups[article["group"]].append(wiki.row(overview, page.route, page.subtitle))
+        parts = []
+        for part in article["sections"]:
+            prose = f'<p class="editorial-text">{h(part["body"])}</p>' if part.get("body") else ""
+            grid = part.get("table", [])
+            if grid:
+                prose += table(grid[0], ([h(cell) for cell in row] for row in grid[1:]), part["title"])
+            parts.append(section(part["title"], prose + source_block(*part["sources"])))
+        page.body = f'<header class="article-heading"><h2>{h(page.title)}</h2></header>' + "".join(parts)
+        page.body += section("관련 문서", pills(wiki.link(page, route) for route in article["links"]))
+        for number in article["legacy"]:
+            wiki.redirects[f"guides/tip-{number:02}"] = page.route
+    wiki.redirects["guides/tip-22"] = "gear/beequips"
+    wiki.redirects["guides/tip-28"] = "guides/memory-match"
     memory = wiki.pages["guides/memory-match"]
     memory.body = table(("종류", "위치", "비용", "쿨타임", "보드"), (
         [h(row[key]) for key in ("name_en", "location", "cost", "cooldown", "size")]
@@ -939,8 +996,8 @@ def add_guides(wiki, guides, activities):
     wind = wiki.pages["guides/wind-shrine"]
     wind.body = "".join(fact_table(row) for row in activities["wind_shrine_tables"])
     systems = wiki.pages["guides/systems"]
-    overview.body = section("게임 시스템", pills(wiki.link(overview, route) for route in
-                            (systems.route, memory.route, wind.route))) + wiki.directory("자주 묻는 질문", groups.items())
+    overview.body = wiki.directory("공략 문서", groups.items()) + section("참고 자료", pills(
+        wiki.link(overview, route) for route in (systems.route, memory.route, wind.route)))
 
 
 def build_system_guides(wiki):
@@ -994,9 +1051,9 @@ def add_tools(wiki):
         <div><dt>추가 구매 비용</dt><dd><output data-result="honey"></output> 꿀</dd></div>
       </dl>
     </div>
-    <noscript><p>계산기를 쓰려면 브라우저에서 JavaScript를 켜줘. 아래 표는 바로 읽을 수 있어.</p></noscript>
-    <p class="status">벌 여러 마리를 계산할 때는 시작 레벨과 진행도가 모두 같다고 가정해. 일반 간식 한 개당 유대감 10, 구매 비용은 상점 최고 단가인 {cost} 꿀 기준이야.</p>
-    <p class="status">간식 유대감 배율은 게임의 Bond from Treats 수치를 써. 예를 들어 영재 강아지벌의 +20%만 적용되면 120%야.</p>'''
+    <noscript><p>계산 기능에는 JavaScript가 필요하다. 레벨별 기준표는 아래에 있다.</p></noscript>
+    <p class="status">여러 마리를 계산할 때는 시작 레벨과 유대감 진행도가 모두 같다고 가정한다. 일반 간식은 1개당 유대감 10이며, 구매 비용은 상점 최고 단가인 {cost} 꿀을 기준으로 한다.</p>
+    <p class="status">간식 유대감 배율에는 게임의 Bond from Treats 값을 입력한다. 영재 강아지벌의 +20%만 적용되는 경우 120%다.</p>'''
     table_rows = ([h(f"{level} → {level + 1}"), h(number(bond)), h(number(bond // data["treat_bond"])),
                    h(number(bond // data["treat_bond"] * data["maximum_treat_price_honey"]))]
                   for level, bond in enumerate(levels, 1))
@@ -1087,16 +1144,16 @@ def register_entities(wiki, quests, bees, gear, fields, planters, encounters):
 
 def add_special(wiki):
     for route, title, section_name, subtitle, aliases in (
-        ("gear/beequips", "비큅", "gear", "벌에 장착하는 장비와 옵션을 찾아봐.", ("비큅 케이스", "Beequip", "비퀩")),
+        ("gear/beequips", "비큅", "gear", "장착 가능한 벌, 옵션 범위, 왁스와 저장소", ("비큅 케이스", "Beequip", "비퀩")),
         ("gear/blender", "블렌더 제작표", "gear", "제작 결과물 한 개에 필요한 재료를 정리했어.", ("블렌더", "믹서기", "Blender")),
-        ("gear/badges", "뱃지", "gear", "뱃지의 등급별 목표와 영구 보상을 볼 수 있어.", ("배지", "Ace", "Badge")),
-        ("fields/bloom", "Bloom과 꽃잎", "fields", "꽃잎 색별로 나오는 밭과 효과를 확인해.", ("핑크 페탈", "분홍 꽃잎", "Pink Petal")),
-        ("mobs/stick-bug-challenge", "대벌레 챌린지", "mobs", "친구가 연 판에도 참가할 수 있는 10분 제한 보스전이야.", ("스틱버그", "Stick Bug Challenge")),
+        ("gear/badges", "뱃지", "gear", "배지의 등급별 조건과 영구 효과", ("배지", "Ace", "Badge")),
+        ("fields/bloom", "Bloom과 꽃잎", "fields", "꽃잎 색별 출현 지역과 효과", ("핑크 페탈", "분홍 꽃잎", "Pink Petal")),
+        ("mobs/stick-bug-challenge", "대벌레 챌린지", "mobs", "다른 플레이어가 개설한 회차에도 참가할 수 있는 10분 제한 보스전", ("스틱버그", "Stick Bug Challenge")),
         ("fields/sprouts", "스프라우트", "fields", "스프라우트 종류별 보상표야.", ("새싹", "Sprout")),
-        ("planters/nectar", "넥타", "planters", "넥타별 효과와 해당하는 밭을 확인해.", ("Nectar",)),
-        ("planters/drops", "화분 확정 드롭", "planters", "특정 화분과 밭을 조합해 얻는 보상과 쿨타임이야.", ("왁스", "글루", "확정 드롭")),
+        ("planters/nectar", "넥타", "planters", "넥타별 효과와 수확 가능한 지역", ("Nectar",)),
+        ("planters/drops", "화분 확정 드롭", "planters", "화분과 밭의 조합별 확정 보상 및 재수확 시간", ("왁스", "글루", "확정 드롭")),
         ("guides/memory-match", "메모리 매치", "guides", "짝 맞추기 기계별 위치와 비용을 정리했어.", ("Memory Match", "메모리 게임")),
-        ("guides/wind-shrine", "바람 신사", "guides", "기부 재료마다 얻는 평판과 꿀을 확인해.", ("Wind Shrine", "바람병")),
+        ("guides/wind-shrine", "바람 신사", "guides", "기부 재료별 평판과 꿀", ("Wind Shrine", "바람병")),
         ("guides/systems", "게임 시스템", "guides", "", ("게임 가이드", "기본 시스템")),
     ):
         wiki.add(route, title, section_name, subtitle=subtitle, aliases=aliases)
@@ -1129,29 +1186,29 @@ def verify(wiki):
             raise ValueError(f"Invalid redirect: {route} -> {target}")
 
 
-GUIDES, SEARCH_ALIASES = guides_from_markdown()
+SEARCH_ALIASES = search_aliases()
 
 
 def main():
     wiki = Wiki()
     home = wiki.add("", "벌심 위키", "")
     descriptions = {
-        "quests": "곰과 NPC별 퀘스트 목표, 보상, 순서를 확인해.",
-        "bees": "희귀도, 능력 토큰, 영재 보너스로 벌을 찾아봐.",
-        "gear": "장비 가격부터 제작 재료와 비큅 옵션까지.",
-        "fields": "밭별 꽃 구성, 넥타, 채집 토큰, 출현 몹을 찾아봐.",
-        "mobs": "몹별 출현 위치, 전투 점수, 체력과 처치 보상을 찾아봐.",
-        "planters": "화분별 성장 시간과 보상, 밭별 넥타를 확인해.",
-        "tools": "벌 레벨업에 드는 간식과 꿀을 계산해.",
-        "macro": "Natro 매크로의 설정과 상태 로그를 이해해.",
-        "guides": "게임 중 막히기 쉬운 부분을 질문별로 찾아봐.",
+        "quests": "NPC별 퀘스트 목표, 보상, 해금 순서",
+        "bees": "희귀도, 색상, 능력과 영재 보너스",
+        "gear": "장비 비용, 제작 재료와 비큅 옵션",
+        "fields": "밭별 꽃 구성, 넥타, 채집 토큰과 출현 몹",
+        "mobs": "출현 위치, 전투 점수, 체력과 처치 보상",
+        "planters": "화분별 성장 시간과 수확 보상, 밭별 넥타",
+        "tools": "벌 레벨업에 필요한 간식과 꿀 계산",
+        "macro": "Natro 매크로의 설정과 상태 로그",
+        "guides": "성장, 자원 수급, 전투와 수집 공략",
     }
     for route, description in descriptions.items():
         wiki.add(route, NAV[route][0], route, subtitle=description)
     search = wiki.add("search", "검색 결과", "_")
-    search.body = '<p class="status" role="status" data-search-status>검색 결과를 불러오는 중이야.</p><ul class="results" data-search-results></ul><button type="button" class="load-more" data-search-more hidden>결과 더 보기</button><noscript><p>사이트 검색을 쓰려면 브라우저에서 JavaScript를 켜줘. 왼쪽 메뉴로 자료를 둘러볼 수 있어.</p></noscript>'
+    search.body = '<p class="status" role="status" data-search-status>검색 결과를 불러오는 중입니다.</p><ul class="results" data-search-results></ul><button type="button" class="load-more" data-search-more hidden>결과 더 보기</button><noscript><p>사이트 검색에는 JavaScript가 필요합니다. 문서는 왼쪽 메뉴에서 열 수 있습니다.</p></noscript>'
     sources = wiki.add("sources", "출처와 확인 기준", "_", subtitle=f"자료 수집 기준일 {CHECKED}")
-    sources.body = '<div class="prose"><p>퀘스트 목표, 가격, 능력치와 보상은 아래 공개 게임 자료를 바탕으로 정리했어. 게임 내 영문 이름을 함께 표시했고, 값이 엇갈리는 경우에는 해당 페이지나 자료 목차에 적어뒀어.</p></div>' + section("참고 자료",
+    sources.body = '<div class="prose"><p>퀘스트, 가격, 능력치와 보상은 게임 자료 및 커뮤니티 위키를 바탕으로 정리한다. 한국어 표기에는 게임 내 영문 이름을 병기한다. 출처별 값이 일치하지 않는 경우 해당 항목에 차이를 표기한다.</p></div>' + section("참고 자료",
         bullets([f'<a href="{GAME}">Roblox 공식 게임 페이지 · Onett</a>', '<a href="https://beeswarmsimulatorwiki.com/">Bee Swarm Simulator Wiki</a>',
                  '<a href="https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki">Bee Swarm Simulator Fandom Wiki</a>',
                  '<a href="https://bssmeta.org/about">BSSMeta</a>',
@@ -1161,9 +1218,9 @@ def main():
                  '<a href="https://github.com/NatroTeam/NatroMacro">Natro Team · 공식 배포와 사용 안내</a>',
                  '<a href="https://creativecommons.org/licenses/by-sa/4.0/">위키 자료 라이선스 CC BY-SA 4.0</a>']))
     sources.body += section("자료 확인 방식", bullets([
-        "한국어 이름과 표현은 나무위키의 관련 문서를 참고하고, 검색할 수 있도록 영문 이름도 함께 적어.",
-        "퀘스트 보상이나 계산기 수치는 해외 위키의 표를 비교하고, 값이 다른 경우 해당 페이지에 차이를 표시해.",
-        "Reddit 글과 매크로 이슈는 사용 환경과 버전이 달라질 수 있으므로 사례로 인용해. 매크로 기능과 메뉴는 공식 릴리스와 해당 버전의 코드를 먼저 확인해.",
+        "한국어 명칭과 동의어는 국내 문서를 참고하며, 검색 색인에는 영문 원명을 포함한다.",
+        "수치와 보상은 게임 내 표기 및 해외 위키를 대조한다. 추정치, 시즌 보상, 확정 보상은 적용 조건을 구분한다.",
+        "Reddit 글과 매크로 이슈는 운용 사례로 인용한다. 매크로 기능과 메뉴는 해당 버전의 공식 릴리스와 소스 코드를 기준으로 한다.",
     ]))
     add_special(wiki)
     quests = load("quests")["npcs"]
@@ -1180,10 +1237,10 @@ def main():
     add_fields(wiki, fields, encounters, planters["nectar"], quests)
     add_mobs(wiki, fields, encounters, quests)
     add_planters(wiki, planters)
-    add_guides(wiki, GUIDES, load("activities"))
     add_tools(wiki)
     add_macro(wiki)
     systems = build_system_guides(wiki)
+    add_guides(wiki, load("activities"))
     links = "".join(f'<li><a href="{h(home.relative(page.path))}">{h(page.title)}<small>{h(page.subtitle)}</small>{icon("arrow")}</a></li>' for page in systems)
     community = "".join(f'<li><a href="{attr_url(url)}"><span>{h(label)}</span>{icon("arrow")}</a></li>'
                         for label, url in COMMUNITY_LINKS)

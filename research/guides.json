@@ -1,0 +1,651 @@
+{
+  "articles": [
+    {
+      "id": "progression",
+      "group": "성장과 벌집",
+      "title": "입문·중반 진행",
+      "summary": "지역 해금, 투자 우선순위, 정령 꽃잎",
+      "aliases": [
+        "초반 공략",
+        "마운틴탑",
+        "중반",
+        "첫 꽃잎",
+        "페탈 벨트",
+        "페탈 완드"
+      ],
+      "legacy": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        21
+      ],
+      "sections": [
+        {
+          "title": "지역 해금과 진행 지표",
+          "body": "새 지역을 연 뒤에는 해당 지역의 퀘스트를 진행하고, 1회 채집에 드는 이동·변환 시간을 줄이는 것이 중요하다. 장비 가격의 꿀만 비교하면 제작 재료 때문에 다음 단계가 늦어지는 경우를 놓치기 쉽다.",
+          "table": [
+            [
+              "구간",
+              "열리는 콘텐츠·진행 지표"
+            ],
+            [
+              "10마리",
+              "과학자곰과 댑퍼곰. 과학 강화와 최초 화분을 확보할 수 있는 구간."
+            ],
+            [
+              "15마리",
+              "호박밭·소나무숲·장미밭. 배지 길드는 별도로 배지 15개를 요구하며, 내부 특별 상점은 Ace 배지 1개가 필요하다."
+            ],
+            [
+              "20마리",
+              "개미 챌린지와 허브. 개미 챌린지에는 회차마다 입장권이 필요하다."
+            ],
+            [
+              "25마리",
+              "마운틴탑 상점과 추가 벌집 슬롯. 도자기 국자의 가격은 1억 5,000만 꿀이다."
+            ],
+            [
+              "35마리",
+              "정령곰·코코넛밭·고추밭. 정령곰의 10·20·30번째 퀘스트는 각각 정령 꽃잎 1개를 지급한다."
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/fields/",
+            "https://beeswarmsimulatorwiki.com/wiki/science-bear/",
+            "https://beeswarmsimulatorwiki.com/wiki/badges/",
+            "https://beeswarmsimulatorwiki.com/wiki/mountain-top-shop/",
+            "https://beeswarmsimulatorwiki.com/wiki/spirit-bear/"
+          ]
+        },
+        {
+          "title": "정령 꽃잎의 사용처",
+          "body": "페탈 완드는 직접 채집과 변환을, 페탈 벨트는 수용량과 폭탄 채집을 강화한다. 신사에 기부하면 이후 바람병으로 바람벌을 노릴 수 있으나 즉시 장비 효과를 얻는 선택은 아니다. 첫 꽃잎을 벨트에 쓰는 공략과 완드에 쓰는 공략은 재료 보유량과 채집 방식의 전제가 다르다. 글루나 스타 젤리가 부족하면 벨트 완성 시점이 늦어질 수 있다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/spirit-bear/",
+            "https://beeswarmsimulatorwiki.com/wiki/items/",
+            "https://beeswarmsimulatorwiki.com/wiki/wind-shrine/",
+            "https://bssmeta.org/guides/progression",
+            "https://www.reddit.com/r/BeeSwarmSimulator/comments/1b3y4sj"
+          ]
+        },
+        {
+          "title": "색을 정하기 전 확인할 것",
+          "body": "정령곰과 검은곰의 목표에는 여러 색과 밭이 섞여 있다. 특정 색으로 일찍 바꾸면 해당 색 밭의 생산은 늘 수 있지만, 나머지 색 목표를 채우는 비용이 커진다. 혼합 벌집을 유지하다 슈프림 스타 아뮬렛을 얻은 뒤 전환하는 방식은 커뮤니티 공략에 자주 등장한다. 아뮬렛은 해금 기준이지, 색 전환 비용까지 충족됐다는 뜻은 아니다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/star-amulet/",
+            "https://beeswarmsimulatorwiki.com/wiki/spirit-bear/",
+            "https://beeswarmsimulatorwiki.com/wiki/black-bear/",
+            "https://bssmeta.org/guides/hive-meta",
+            "https://www.reddit.com/r/BeeSwarmSimulator/comments/1uej2cm/how_do_colored_hives_work_in_bee_swarm_simulator/"
+          ]
+        }
+      ],
+      "links": [
+        "quests",
+        "gear",
+        "guides/gifted-and-amulets",
+        "tools/bee-level"
+      ]
+    },
+    {
+      "id": "gifted-and-amulets",
+      "group": "성장과 벌집",
+      "title": "영재 벌과 스타 아뮬렛",
+      "summary": "발견 기록, 스타 알 후보, 등급별 가격",
+      "aliases": [
+        "SSA",
+        "Gifted Bee",
+        "Star Egg",
+        "스타 알",
+        "영재 기본벌"
+      ],
+      "legacy": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "sections": [
+        {
+          "title": "발견 기록과 보너스",
+          "body": "스타 아뮬렛은 영재 벌의 누적 발견 종류 수를 센다. 벌을 교체해도 발견 기록은 남지만, 교체한 벌의 영재 벌집 보너스는 그 벌이 벌집에 없으면 적용되지 않는다. 스타 알은 발견 기록이 아니라 현재 벌집의 영재 비이벤트 벌 목록을 기준으로 부화 후보를 제외한다. 따라서 이미 발견했어도 벌집에 빠져 있는 종류가 나오기도 한다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/gifted-bee/",
+            "https://beeswarmsimulatorwiki.com/wiki/star-amulet/"
+          ]
+        },
+        {
+          "title": "스타 아뮬렛 생성 조건",
+          "table": [
+            [
+              "등급",
+              "영재 발견 종류",
+              "1회 비용"
+            ],
+            [
+              "브론즈",
+              "5",
+              "2,500만 꿀"
+            ],
+            [
+              "실버",
+              "10",
+              "5,000만 꿀"
+            ],
+            [
+              "골드",
+              "20",
+              "2억 5,000만 꿀"
+            ],
+            [
+              "다이아몬드",
+              "30",
+              "10억 꿀"
+            ],
+            [
+              "슈프림",
+              "40",
+              "100억 꿀 / 이중 패시브 보장 옵션 5,000억 꿀"
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/star-amulet/",
+            "https://beeswarmsimulatorwiki.com/wiki/star-hall/"
+          ]
+        },
+        {
+          "title": "영재화 수단",
+          "body": "스타 트릿은 선택한 벌을 영재화한다. 선호 먹이는 낮은 확률로 영재화하며 이벤트 벌에는 선호 먹이가 없다. 진저브레드 베어는 예외로 이벤트 벌에도 영재화 확률이 있다. 예산을 계산할 때는 영재 트릿을 쓸 대상과 일반 간식으로 레벨을 올릴 대상을 구분한다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/gifted-bee/",
+            "https://beeswarmsimulatorwiki.com/wiki/bees/",
+            "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/"
+          ]
+        },
+        {
+          "title": "스타 아뮬렛 조건이 바뀐 시점",
+          "body": "스타 아뮬렛의 초기 조건은 현재 벌집에 있는 영재 종류였다. 2020년 6월 슈프림 등급이 추가되면서 조건이 영재 종류 발견 기록으로 바뀌었다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/star-amulet/"
+          ]
+        }
+      ],
+      "links": [
+        "bees",
+        "gear/items/star-egg",
+        "gear/items/star-treat",
+        "tools/bee-level"
+      ]
+    },
+    {
+      "id": "material-routes",
+      "group": "자원과 제작",
+      "title": "제작 재료의 수급 경로",
+      "summary": "블렌더 환산과 몹·화분의 확정 보상",
+      "aliases": [
+        "오일",
+        "효소",
+        "글루",
+        "추출물",
+        "글루 10개",
+        "검드롭",
+        "재료 파밍"
+      ],
+      "legacy": [
+        18,
+        19,
+        20,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "sections": [
+        {
+          "title": "제작과 드롭 비교",
+          "body": "블렌더는 한 종류만 가동할 수 있으므로 제작과 수급을 동시에 진행할 수 있는 경로를 구분한다. 표의 확정 보상은 해당 처치 횟수나 재배 조건을 충족했을 때 한정된다.",
+          "table": [
+            [
+              "재료",
+              "블렌더 1개분",
+              "제작 외 수급 예시"
+            ],
+            [
+              "빨강 추출물",
+              "딸기 50 + 로얄젤리 10",
+              "영재 라일리벌 반복 퀘스트, 무당벌레 확률 드롭"
+            ],
+            [
+              "파랑 추출물",
+              "블루베리 50 + 로얄젤리 10",
+              "영재 버코벌 반복 퀘스트, 코만도 칙 20회 처치"
+            ],
+            [
+              "효소",
+              "파인애플 50 + 로얄젤리 10",
+              "대벌레 챌린지 보상 풀, 퀘스트"
+            ],
+            [
+              "오일",
+              "해바라기씨 50 + 로얄젤리 10",
+              "해바라기밭 채집 토큰, 메모리 매치 보상 풀"
+            ],
+            [
+              "글루",
+              "검드롭 50 + 로얄젤리 10",
+              "글루 디스펜서, 스텀프 달팽이, 캔디 화분 조건부 보상"
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/blender/",
+            "https://beeswarmsimulatorwiki.com/wiki/gifted-riley-bee/",
+            "https://beeswarmsimulatorwiki.com/wiki/gifted-bucko-bee/",
+            "https://beeswarmsimulatorwiki.com/wiki/commando-chick/",
+            "https://beeswarmsimulatorwiki.com/wiki/ladybug/",
+            "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/",
+            "https://beeswarmsimulatorwiki.com/wiki/sunflower-field/",
+            "https://beeswarmsimulatorwiki.com/wiki/memory-match/",
+            "https://beeswarmsimulatorwiki.com/wiki/dispensers/",
+            "https://beeswarmsimulatorwiki.com/wiki/stump-snail/",
+            "https://beeswarmsimulatorwiki.com/wiki/planter/"
+          ]
+        },
+        {
+          "title": "필요량 역산",
+          "body": "구미 마스크에 필요한 글루 250개를 전량 제작할 경우 검드롭 12,500개와 로얄젤리 2,500개가 필요하다. 이 수치는 글루만 계산한 것이다. 디스펜서·보스·화분에서 확보한 글루를 먼저 빼면 검드롭의 실제 필요량을 줄일 수 있다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/gummy-mask/",
+            "https://beeswarmsimulatorwiki.com/wiki/blender/"
+          ]
+        },
+        {
+          "title": "화분으로 확정 수급",
+          "body": "스텀프밭에 캔디 화분을 연속 3회 수확하면 글루 10개를 얻는 조합이 보고되어 있다. 쿨타임은 1주다. 장미밭 플라스틱 화분의 코스틱 왁스도 반복 수확마다 나오는 보상이 아니라 재수확 쿨타임이 있는 조합이다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/planter/",
+            "https://beeswarmsimulatorwiki.com/wiki/caustic-wax/"
+          ]
+        }
+      ],
+      "links": [
+        "gear/blender",
+        "planters/drops",
+        "planters/candy-planter",
+        "mobs/commando-chick",
+        "mobs/stump-snail"
+      ]
+    },
+    {
+      "id": "boost-and-conversion",
+      "group": "채집과 버프",
+      "title": "부스트 운용과 꿀 환산",
+      "summary": "밭 부스트·바람·벌집 풍선 적용 구분",
+      "aliases": [
+        "풍선 변환",
+        "Balloon Blessing",
+        "Wind Shrine",
+        "부스트",
+        "즉시 변환",
+        "풍요의 시계"
+      ],
+      "legacy": [
+        24,
+        27,
+        29
+      ],
+      "sections": [
+        {
+          "title": "같은 꿀 버프라도 적용 지점이 다르다",
+          "table": [
+            [
+              "능력치",
+              "적용 지점",
+              "해석"
+            ],
+            [
+              "즉시 변환",
+              "채집 직후",
+              "가방에 들어가기 전에 꿀로 바뀌는 비율."
+            ],
+            [
+              "벌집 변환율",
+              "벌집에서 변환하는 동안",
+              "꽃가루를 비우는 속도에 관계한다."
+            ],
+            [
+              "꽃가루당 꿀",
+              "꽃가루를 꿀로 바꿀 때",
+              "다른 효과를 제외하면 이 수치가 200%일 때 꽃가루 1,000은 꿀 2,000으로 변환된다."
+            ],
+            [
+              "토큰에서 얻는 꿀",
+              "꿀 토큰 등 해당 보상을 주울 때",
+              "몹이 생성한 꿀 토큰에도 적용된다. 꽃가루를 꿀로 바꾸는 계산과 구분한다."
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/system-page/",
+            "https://beeswarmsimulatorwiki.com/wiki/honey-per-pollen/",
+            "https://beeswarmsimulatorwiki.com/wiki/mobs/"
+          ]
+        },
+        {
+          "title": "부스트 겹치기",
+          "body": "밭 부스트는 해당 밭의 꽃가루를 올리고, 바람은 밭 꽃가루 외에 그 밭에서의 즉시 변환에도 영향을 준다. 목표 밭을 먼저 정한 뒤 서로 다른 지속 시간이 겹치는 구간에 채집하는 방식이 효율적이다. 가방이 빨리 차는 구성이라면 단순 꽃가루 증가보다 변환·가방 쪽 보완이 채집 시간에 더 직접적인 영향을 줄 수 있다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/buffs-debuffs/",
+            "https://beeswarmsimulatorwiki.com/wiki/wind-shrine/",
+            "https://beeswarmsimulatorwiki.com/wiki/instant-converter/"
+          ]
+        },
+        {
+          "title": "벌집 풍선과 풍선 축복",
+          "body": "밭의 풍선에 저장된 꽃가루는 벌집 풍선으로 옮겨진다. 벌집에서 해당 풍선을 끝까지 변환하면 풍선 축복이 적용되며, 가방 용량과 벌집에서 얻는 꿀을 늘린다. 가방 꽃가루 변환과 풍선 처리를 같은 종료 조건으로 잡으면 풍선이 남은 채 복귀가 끝날 수 있다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/buffs-debuffs/",
+            "https://bee-swarm-simulator.fandom.com/wiki/Balloon"
+          ]
+        }
+      ],
+      "links": [
+        "fields",
+        "planters/nectar",
+        "guides/wind-shrine",
+        "guides/systems/pollen-and-honey"
+      ]
+    },
+    {
+      "id": "combat-routes",
+      "group": "전투와 수집",
+      "title": "전투 점수와 보스 순회",
+      "summary": "처치당 점수, 명중률, 재등장과 보상 차이",
+      "aliases": [
+        "전투 뱃지",
+        "명중률",
+        "보스 순회",
+        "금알",
+        "신화 알"
+      ],
+      "legacy": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "sections": [
+        {
+          "title": "전투 뱃지에 집계되는 보스",
+          "body": "처치 점수와 몬스터의 보상 풀은 별개의 기준이다. 야생 비셔스비나 코만도 칙은 별도 재료와 고정 보상을 노릴 수 있으나 전투 점수를 주지 않는다.",
+          "table": [
+            [
+              "보스",
+              "처치 점수",
+              "기본 재등장"
+            ],
+            [
+              "왕딱정벌레",
+              "150",
+              "24시간"
+            ],
+            [
+              "터널곰",
+              "200",
+              "48시간"
+            ],
+            [
+              "코코넛 크랩",
+              "400",
+              "36시간"
+            ],
+            [
+              "스텀프 달팽이",
+              "500",
+              "96시간"
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/king-beetle/",
+            "https://beeswarmsimulatorwiki.com/wiki/tunnel-bear/",
+            "https://beeswarmsimulatorwiki.com/wiki/coconut-crab/",
+            "https://beeswarmsimulatorwiki.com/wiki/stump-snail/",
+            "https://beeswarmsimulatorwiki.com/wiki/commando-chick/",
+            "https://beeswarmsimulatorwiki.com/wiki/rogue-vicious-bee/"
+          ]
+        },
+        {
+          "title": "벌의 레벨 차이",
+          "body": "일반 명중 계산에서 벌의 레벨이 몹과 같거나 높으면 100%, 1 낮으면 50%, 2 낮으면 25%, 3 낮으면 12.5%다. 코코넛 크랩은 레벨 12이므로 다른 조건을 빼고 보면 레벨 10 벌과 12 벌의 공격 명중률 차이가 크다. 보스의 방어 동작이나 특수 기믹은 별도로 적용된다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/bond/",
+            "https://beeswarmsimulatorwiki.com/wiki/mobs/",
+            "https://beeswarmsimulatorwiki.com/wiki/coconut-crab/"
+          ]
+        },
+        {
+          "title": "스팅어와 고정 이정표",
+          "body": "야생 비셔스비는 밤이나 Night Bell을 이용해 찾을 수 있다. 일반 개체는 레벨에 따라 1~4개, 영재 개체는 6~15개를 드롭한다. 코만도 칙은 10번째 처치에 금알, 50번째에 신화 알, 100번째에 스타 트릿을 지급한다. 해당 보상은 반복 처치 드롭률이 아니라 누적 횟수 조건이다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/rogue-vicious-bee/",
+            "https://beeswarmsimulatorwiki.com/wiki/commando-chick/"
+          ]
+        },
+        {
+          "title": "전투에서 행운의 영향",
+          "body": "Loot Luck은 다수 몹의 드롭에 영향을 주지만 토큰으로 얻는 꿀에는 따로 Honey From Tokens가 적용된다. 왕딱정벌레 아뮬렛은 1/7 확률로 나오며, 해당 아뮬렛의 확률은 Loot Luck으로 높아지지 않는다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/mobs/",
+            "https://beeswarmsimulatorwiki.com/wiki/king-beetle-amulet/",
+            "https://beeswarmsimulatorwiki.com/wiki/items/"
+          ]
+        }
+      ],
+      "links": [
+        "mobs",
+        "gear/badges/battle",
+        "mobs/rogue-vicious-bee",
+        "mobs/commando-chick",
+        "mobs/stick-bug-challenge"
+      ]
+    },
+    {
+      "id": "stickers",
+      "group": "전투와 수집",
+      "title": "스티커 수집과 스택",
+      "summary": "프린터와 게시판, 중복의 사용처",
+      "aliases": [
+        "스티커 프린터",
+        "Sticker Stack",
+        "Sticker Printer",
+        "스티커 스택"
+      ],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "장치별 요구 조건",
+          "table": [
+            [
+              "장치",
+              "위치·요구 조건",
+              "기능"
+            ],
+            [
+              "스티커 스택",
+              "15마리 구역, 소나무숲 옆",
+              "미등록 종류를 기부하거나 티켓 25장으로 버프 활성화"
+            ],
+            [
+              "스티커 프린터",
+              "25마리 구역, Roblox 계정 7일 이상 및 게임 클럽 가입",
+              "알로 스티커 등을 인쇄. 쿨타임 1시간"
+            ],
+            [
+              "공개 스티커 게시판",
+              "허브",
+              "기부와 수령의 쿨타임이 다르다. 기부 10분, 수령 22시간."
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/sticker-stack/",
+            "https://beeswarmsimulatorwiki.com/wiki/sticker-printer/",
+            "https://beeswarmsimulatorwiki.com/wiki/public-sticker-board/"
+          ]
+        },
+        {
+          "title": "중복의 사용처",
+          "body": "같은 종류를 스택에 두 번 등록할 수는 없다. 이미 등록한 스티커는 교환, 장식, 퀘스트 제출 등의 용도가 남는다. 스택 버프의 지속 시간은 기본 15분에 추가 등록 종류당 10초가 붙으며 최대 1시간이다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/sticker-stack/",
+            "https://beeswarmsimulatorwiki.com/wiki/sticker/"
+          ]
+        },
+        {
+          "title": "프린터에 넣을 알의 우선순위",
+          "body": "프린터 후보는 알의 종류마다 다르다. 인쇄 전에 기기에서 확률을 확인할 수 있다. 알은 장비 구매에도 쓰이므로 허니 마스크용 금알과 다이아몬드 마스크용 다이아몬드 알의 보유량은 인쇄 전에 별도로 확인한다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/sticker-printer/",
+            "https://beeswarmsimulatorwiki.com/wiki/honey-mask/",
+            "https://beeswarmsimulatorwiki.com/wiki/diamond-mask/"
+          ]
+        }
+      ],
+      "links": [
+        "gear/items/sticker-book",
+        "gear/items/honey-mask",
+        "gear/items/diamond-mask",
+        "fields/hub-field"
+      ]
+    },
+    {
+      "id": "field-events",
+      "group": "채집과 버프",
+      "title": "밭 이벤트와 채집 토큰",
+      "summary": "퍼프슈룸, 스프라우트, 블룸의 목표 차이",
+      "aliases": [
+        "퍼프슈룸 시간",
+        "블룸",
+        "핑크 페탈",
+        "스프라우트",
+        "새싹"
+      ],
+      "legacy": [
+        23,
+        25,
+        26
+      ],
+      "sections": [
+        {
+          "title": "이벤트별 생성 조건",
+          "table": [
+            [
+              "종류",
+              "대표 생성 조건",
+              "진행 방식"
+            ],
+            [
+              "퍼프슈룸",
+              "게임 시계 매시 15·45분 또는 화분",
+              "주변의 꽃가루를 모으면 터지고, 포자가 다른 밭으로 퍼질 수 있다."
+            ],
+            [
+              "스프라우트",
+              "자연 생성·매직빈·전용 소환 장치",
+              "꽃가루 목표량을 채우면 토큰이 떨어진다. 희귀도별로 드롭 풀이 다르다."
+            ],
+            [
+              "블룸",
+              "밭에서 자연 생성 또는 Bloom Shaker",
+              "꽃가루 목표량을 채우면 색이 다른 꽃잎이 퍼진다. 실제 출현 색은 밭과 랜덤 결과에 좌우된다."
+            ]
+          ],
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/puffshroom/",
+            "https://beeswarmsimulatorwiki.com/wiki/sprout/",
+            "https://beeswarmsimulatorwiki.com/wiki/bloom/"
+          ]
+        },
+        {
+          "title": "목표가 특정 색 꽃잎일 때",
+          "body": "꽃잎 퀘스트의 핵심은 해당 색이 나오는 밭에서 블룸을 터뜨리는 것이다. 핑크 페탈은 딸기밭과 허브에 나오며 마운틴탑 등의 일부 블룸에도 등장할 수 있다. 밭별 꽃잎 표의 부분 출현 표시는 해당 색이 모든 블룸에 나온다는 뜻이 아니다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/bloom/"
+          ]
+        },
+        {
+          "title": "시간에 맞춰 잡는 퍼프슈룸",
+          "body": "메인 퍼프슈룸은 자연 등장 후 약 5분이 지나면 사라진다. 레벨이 높아지면 필요한 꽃가루가 급격히 증가하므로 혼자 진행할 때는 다음 포자가 이동한 밭의 채집 효율도 확인할 필요가 있다. 티켓 화분과 스티커 화분의 퍼프슈룸 출현은 원자료에서 확정으로 표기한다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/puffshroom/"
+          ]
+        }
+      ],
+      "links": [
+        "fields/bloom",
+        "fields/sprouts",
+        "mobs/puffshroom",
+        "fields/strawberry-field"
+      ]
+    },
+    {
+      "id": "game-history",
+      "group": "게임 기록",
+      "title": "업데이트로 바뀐 규칙",
+      "summary": "스타 아뮬렛 해금과 과거 Gummy Invasion",
+      "aliases": [
+        "개발 역사",
+        "TMI",
+        "게임 역사",
+        "구미 침공",
+        "옛날 비즈마스"
+      ],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "구미곰의 초기 등장",
+          "body": "구미곰의 첫 등장은 2018년 Gummy Invasion이다. 당시에는 현재의 동굴 NPC 위치가 아니라 벌집 주변에 있었고, 이벤트 퀘스트 15개를 마치는 것이 구미벌 알을 얻는 경로였다. 현재 구미벌 알 교환대에서는 검드롭 2,500개를 지불한다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/gummy-bear/",
+            "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/"
+          ]
+        },
+        {
+          "title": "스타 아뮬렛과 발견 기록",
+          "body": "초기 스타 아뮬렛은 벌집에 현재 보유 중인 영재 벌의 종류를 기준으로 했다. 2020년 6월 슈프림 스타 아뮬렛이 추가되며 누적 발견 종류를 기준으로 바뀌었다. 스타 알의 후보를 제외하는 조건은 지금도 현재 벌집 기준이다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/star-amulet/",
+            "https://beeswarmsimulatorwiki.com/wiki/gifted-bee/"
+          ]
+        },
+        {
+          "title": "즉시 변환기 아래의 통로",
+          "body": "10마리 구역의 즉시 변환기 입구로 내려가면 터널곰이 출현하는 흰 터널로 이어진다. 터널 안의 이동판은 기본 알 상점 뒤쪽 변환기 위로 연결된다. 2018년 7월 업데이트 전에는 10마리 구역의 변환기가 유일한 즉시 변환기였다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/instant-converter/",
+            "https://beeswarmsimulatorwiki.com/wiki/tunnel-bear/"
+          ]
+        },
+        {
+          "title": "시즌 퀘스트 기록을 읽는 법",
+          "body": "비즈마스·에그 헌트 퀘스트는 같은 NPC에 같은 제목이 재사용되는 경우가 있다. 시즌 자료의 연도와 에디션을 함께 확인해야 이전 보상을 현재 보상으로 오인하지 않는다.",
+          "sources": [
+            "https://beeswarmsimulatorwiki.com/wiki/bee-bear/",
+            "https://beeswarmsimulatorwiki.com/wiki/gummy-bear/"
+          ]
+        }
+      ],
+      "links": [
+        "quests/archive",
+        "bees/gummy-bee",
+        "guides/gifted-and-amulets",
+        "mobs/tunnel-bear",
+        "quests/onett"
+      ]
+    }
+  ]
+}

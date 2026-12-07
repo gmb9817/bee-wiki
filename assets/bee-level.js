@@ -19,7 +19,7 @@
     const value = input.value.trim();
     if (value === '') return 0n;
     if (!/^(\d+|\d{1,3}(,\d{3})+)$/.test(value)) {
-      throw new Error(name === 'progress' ? '현재 유대감은 0 이상의 정수로 입력해.' : '보유 간식은 0 이상의 정수로 입력해.');
+      throw new Error(name === 'progress' ? '현재 유대감에는 0 이상의 정수가 필요합니다.' : '보유 간식에는 0 이상의 정수가 필요합니다.');
     }
     return BigInt(value.replaceAll(',', ''));
   }
@@ -27,8 +27,8 @@
   function setProgressNote() {
     const level = Number(current.value);
     progressNote.textContent = level === maxLevel
-      ? '최대 레벨에서는 추가 유대감이 필요 없어.'
-      : `벌 정보에 A / ${formatter.format(levels[level - 1])}로 보이면 왼쪽 값 A를 입력해.`;
+      ? '최대 레벨에서는 추가 유대감이 필요하지 않습니다.'
+      : `벌 정보의 유대감 표기가 A / ${formatter.format(levels[level - 1])}일 때 왼쪽 값 A를 입력합니다.`;
     progress.disabled = level === maxLevel;
   }
 
@@ -47,9 +47,9 @@
       const percentage = BigInt(form.elements.namedItem('bonus').value);
       const owned = quantity('owned');
       const earned = from < maxLevel ? quantity('progress') : 0n;
-      if (to < from) throw new Error('목표 레벨을 현재 레벨 이상으로 골라.');
+      if (to < from) throw new Error('목표 레벨은 현재 레벨 이상이어야 합니다.');
       if (from < to && earned >= levels[from - 1]) {
-        throw new Error(`현재 유대감은 ${formatter.format(levels[from - 1])} 미만으로 입력해. 다음 레벨에 도달했다면 현재 레벨을 올려서 계산해.`);
+        throw new Error(`현재 유대감은 ${formatter.format(levels[from - 1])} 미만이어야 합니다. 다음 레벨에 도달한 경우 현재 레벨을 변경하십시오.`);
       }
 
       const totalBond = levels.slice(from - 1, to - 1).reduce((sum, step) => sum + step, 0n);
@@ -59,7 +59,7 @@
       const treats = treatsPerBee * bees;
       const buy = treats > owned ? treats - owned : 0n;
       showResult({bond: remaining, perBee: treatsPerBee, treats, buy, honey: buy * shopPrice});
-      status.textContent = from === to ? '이미 목표 레벨에 도달했어.' : '';
+      status.textContent = from === to ? '현재 레벨과 목표 레벨이 같습니다.' : '';
     } catch (error) {
       result.hidden = true;
       status.textContent = error.message;
