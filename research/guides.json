@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "bee-leveling",
+      "group": "성장과 벌집",
+      "title": "벌 레벨을 빠르게 올리는 법",
+      "summary": "일반 간식 구매, 유대감 보너스, 먼저 키울 벌과 필요 꿀 계산",
+      "aliases": ["벌 레벨업", "레벨업 빠르게", "레벨업 방법", "벌 키우는 법", "유대감 빠르게", "벌 레벨 올리기", "Bee leveling"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "일반 간식을 사서 먹이기",
+          "body": "꿀이 있다면 엄마곰 왼쪽 간식 상점에서 일반 간식을 필요한 만큼 사서 대상 벌에게 한꺼번에 먹이는 방법이 빠르다. 일반 간식 1개는 기본 유대감 10을 준다. 가격은 100꿀부터 올라가 개당 10,000꿀에서 멈춘다. 장비 제작에 쓸 딸기·블루베리·파인애플·해바라기씨는 필요한 양을 먼저 남겨 둔다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/treat-shop/", "https://beeswarmsimulatorwiki.com/wiki/bond/index.html"]
+        },
+        {
+          "title": "많이 먹이기 전 유대감 보너스 확인",
+          "body": "영재 강아지벌의 벌집 보너스는 간식 유대감 +20%다. 달 아뮬렛의 간식 유대감 옵션은 최대 +10%, 강아지벌에 장착한 순록 뿔 비큅의 벌집 보너스는 +3%까지 붙는다. 세 효과를 모두 갖추면 최대 133%가 된다. 큰돈을 들여 여러 마리를 올릴 때 현재 수치를 먼저 확인한다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/bond/index.html", "https://beeswarmsimulatorwiki.com/wiki/system-page/#bond-from-treats"]
+        },
+        {
+          "title": "한 마리를 먼저 키울지, 벌집 전체를 올릴지",
+          "body": "코코넛 크랩처럼 레벨 12인 보스가 목표이고 공격이 자주 빗나가면 사악한 벌처럼 주력 공격 벌부터 몹 레벨에 맞춘다. 일반 공격은 벌이 몹보다 한 레벨 낮을 때 명중률이 50%이고, 레벨 차이가 커질수록 더 낮아진다. 전투보다 꽃가루 채집이 병목이라면 현재 벌집에서 자주 쓰는 채집 벌과 낮은 레벨의 벌부터 비교한다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/mobs/", "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Crab", "https://beeswarmsimulatorwiki.com/wiki/bond/index.html"]
+        },
+        {
+          "title": "예시 · 9레벨에서 10레벨",
+          "body": "9레벨 진행도가 0이면 10레벨까지 유대감 450,000이 필요하다. 보너스가 없으면 일반 간식 45,000개로, 개당 10,000꿀일 때 4억 5,000만 꿀이다. 영재 강아지벌의 +20%만 있으면 37,500개와 3억 7,500만 꿀로 줄어든다. 이미 쌓인 유대감과 보유 간식이 있다면 계산기에 넣어 추가 구매량을 확인한다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/bond/index.html", "https://beeswarmsimulatorwiki.com/wiki/treat-shop/"]
+        }
+      ],
+      "links": ["tools/bee-level", "bees/puppy-bee", "gear/items/moon-amulet", "quests/mother-bear", "mobs/coconut-crab"]
+    },
+    {
       "id": "mixed-hive",
       "group": "성장과 벌집",
       "title": "혼합 벌집 짜기",

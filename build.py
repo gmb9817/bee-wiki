@@ -1063,6 +1063,8 @@ def add_guides(wiki, activities):
     wiki.redirects["guides/tip-28"] = "guides/memory-match"
     beequips = wiki.pages["gear/beequips"]
     beequips.body = pills([wiki.link(beequips, "guides/beequip-wax"), wiki.link(beequips, "guides/trading")]) + beequips.body
+    calculator = wiki.pages["tools/bee-level"]
+    calculator.body += section("관련 공략", pills([wiki.link(calculator, "guides/bee-leveling")]))
     memory = wiki.pages["guides/memory-match"]
     memory.body = table(("종류", "위치", "비용", "쿨타임", "보드"), (
         [h(row[key]) for key in ("name_en", "location", "cost", "cooldown", "size")]

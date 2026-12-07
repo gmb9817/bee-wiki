@@ -16,13 +16,20 @@ class ArticleText(HTMLParser):
     def __init__(self):
         super().__init__()
         self.parts = []
+        self.inside_form = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "form":
+            self.inside_form = True
 
     def handle_data(self, data):
-        if data.strip():
+        if not self.inside_form and data.strip():
             self.parts.append(data.strip())
 
     def handle_endtag(self, tag):
-        if tag in {"p", "li", "dd", "tr", "h1", "h2", "h3"}:
+        if tag == "form":
+            self.inside_form = False
+        elif not self.inside_form and tag in {"p", "li", "dd", "tr", "h1", "h2", "h3"}:
             self.parts.append("\n")
 
     def lines(self):
