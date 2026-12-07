@@ -8,8 +8,10 @@
 | 벌 도감 | [벌 46종](bees.json)의 희귀도, 색, 기본 수치, 영재 보너스, 능력, 선호 밭. |
 | 장비와 재료 | [장비·재료 166개, 비큅 41종, 블렌더 레시피 20개, 뱃지 등급 125개](gear-items.json). 비큅 장착 조건과 범위는 출처에서 제공되는 항목에 기록했다. |
 | 밭과 보스 | [밭 23곳, 몹 42개 항목, 주요 보스 8종 상세](fields-bosses.json). 밭별 꽃 구성, Bloom 꽃잎, 대벌레 점수표, 스프라우트와 코만도 칙 보상도 포함한다. 몹 목록은 이벤트·특수 변종을 별도 행으로 센다. |
+| 밭·몹 상세 보강 | [밭과 몹의 이미지·수치](encounters.json)에 이미지 출처와 입장·출현 조건, 채집 토큰, 전투 점수, 체력, 드롭을 담았다. 전투 점수는 확인된 0점, 비전투로 해당 없음, 자료 미확인을 구별한다. |
 | 화분과 넥타 | [화분 14종, 넥타 5종, 확정 드롭 조합 19개](planters-nectar.json). 가격·성장 시간, 밭별 넥타, 넥타 배율, 재배치와 쿨타임 조건을 포함한다. |
 | 꿀팁과 활동 | [한국어 답변 34개와 검색 동의어 25개](꿀팁.md), [메모리 매치와 바람 신사 수치](activities.json). |
+| 게임 시스템 | [채집·성장·전투·제작·화분·퀘스트의 공통 규칙](systems.json). |
 
 ## 사이트에 연결할 때
 
@@ -24,6 +26,7 @@
 | 사악한 벌 기본 공격력 | [벌 전체 표](https://beeswarmsimulatorwiki.com/wiki/bees/)는 8, [개별 도감](https://beeswarmsimulatorwiki.com/wiki/vicious-bee/)은 9로 표시한다. 데이터 파일에는 전체 표 수치인 8이 들어 있고, 게시 전 게임 수치를 대조할 항목이다. |
 | 과학자곰 Biology Study 꿀 보상 | 47,806과 47,807 두 값이 보고돼 있다. [BSSMeta 비교](https://bssmeta.org/database/npcs/science-bear) |
 | 캔디 화분 + 마운틴탑의 코스틱 왁스 | [화분 통합표](https://beeswarmsimulatorwiki.com/wiki/planter/)는 36일, [코스틱 왁스 페이지](https://beeswarmsimulatorwiki.com/wiki/caustic-wax/)는 한 달로 표기한다. |
+| 늑대인간 전투 점수 | [상단 능력치 표](https://beeswarmsimulatorwiki.com/wiki/werewolf/)에는 25점, 그 아래 드롭 문단에는 50점으로 표기되어 두 값을 같이 보여준다. |
 | 상시 NPC 이외 퀘스트 | 허브 상점의 스티커 탐색 과제와 일부 특수 이벤트는 퀘스트별로 구조화된 원자료가 없어 전체 목록에 포함하지 않았다. [허브 상점](https://beeswarmsimulatorwiki.com/wiki/hub-field-shop/) |
 
 주요 출처는 [Bee Swarm Simulator Wiki](https://beeswarmsimulatorwiki.com/), 교차 확인에는 [BSSMeta](https://bssmeta.org/about)를 사용했다. 숫자·보상은 공개 자료에서 확인한 값이며, 게임 내에서 항목 전부를 직접 재현한 결과는 아니다.

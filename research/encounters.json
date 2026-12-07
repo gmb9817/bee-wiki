@@ -1,0 +1,4686 @@
+{
+  "checked": "2026-12-07",
+  "fields": {
+    "sunflower-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/6a2c2c697ef6e1e98bc85a0b19addbc3.webp"
+      },
+      "location_ko": "벌집 광장 바로 옆 시작 구역.",
+      "notes_ko": null,
+      "color_en": "White",
+      "access_en": "None",
+      "dimensions_en": "20 × 33 flowers",
+      "flower_count_en": "660",
+      "nectar_en": "Satisfying Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "basic-bee",
+          "hasty-bee",
+          "exhausted-bee",
+          "baby-bee"
+        ],
+        "dislike": [
+          "looker-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "sunflower seed",
+        "ticket",
+        "red boost",
+        "blue boost",
+        "oil",
+        "magic bean"
+      ],
+      "gather_drop_estimates": [
+        {
+          "item_en": "Sunflower Seeds",
+          "chance": "20%"
+        },
+        {
+          "item_en": "Oils",
+          "chance": "0.0167%"
+        },
+        {
+          "item_en": "Magic Beans",
+          "chance": "0.0025%"
+        }
+      ]
+    },
+    "dandelion-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/b2c6c2bd8e7457e9c2c796dbcf74333a.webp"
+      },
+      "location_ko": "벌집 광장에서 가까운 시작 구역.",
+      "notes_ko": null,
+      "color_en": "White",
+      "access_en": "None",
+      "dimensions_en": "36 × 18 flowers",
+      "flower_count_en": "648",
+      "nectar_en": "Comforting Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "bomber-bee",
+          "stubborn-bee",
+          "demo-bee",
+          "exhausted-bee",
+          "baby-bee",
+          "music-bee",
+          "fuzzy-bee",
+          "digital-bee",
+          "windy-bee"
+        ],
+        "dislike": [
+          "brave-bee",
+          "commander-bee",
+          "vicious-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "red boost",
+        "ticket",
+        "glue",
+        "glitter",
+        "magic bean",
+        "treat"
+      ],
+      "gather_drop_estimates": [
+        {
+          "item_en": "Treat",
+          "chance": "20%"
+        },
+        {
+          "item_en": "Glue",
+          "chance": "0.01%"
+        },
+        {
+          "item_en": "Magic Bean",
+          "chance": "0.0059%"
+        },
+        {
+          "item_en": "Glitter",
+          "chance": "0.005%"
+        }
+      ]
+    },
+    "mushroom-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/df83237cd6633656dd0fed77b9e37002.webp"
+      },
+      "location_ko": "큰 버섯과 대벌레가 있는 시작 구역.",
+      "notes_ko": null,
+      "color_en": "Red",
+      "access_en": "None",
+      "dimensions_en": "32 × 23 flowers",
+      "flower_count_en": "736",
+      "nectar_en": "Motivating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "rad-bee",
+          "rascal-bee",
+          "fire-bee",
+          "riley-bee",
+          "baby-bee",
+          "demon-bee",
+          "festive-bee",
+          "digital-bee",
+          "windy-bee"
+        ],
+        "dislike": [
+          "bumble-bee",
+          "frosty-bee",
+          "shocked-bee",
+          "ninja-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "treat",
+        "strawberry",
+        "bitterberry",
+        "ticket",
+        "red boost",
+        "honey",
+        "royal jelly",
+        "magic bean",
+        "red extract"
+      ],
+      "gather_drop_estimates": [
+        {
+          "item_en": "Strawberries",
+          "chance": "8.33%"
+        },
+        {
+          "item_en": "Treats",
+          "chance": "5%"
+        },
+        {
+          "item_en": "Bitterberries",
+          "chance": "0.04%"
+        },
+        {
+          "item_en": "Red Extracts",
+          "chance": "0.0133%"
+        },
+        {
+          "item_en": "Royal Jellies",
+          "chance": "0.005%"
+        },
+        {
+          "item_en": "Magic Beans",
+          "chance": "0.002%"
+        }
+      ]
+    },
+    "blue-flower-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/445f34a4b21e7dd75556817f5e0c5074.webp"
+      },
+      "location_ko": "파랑 본부와 왕딱정벌레 소굴 입구가 가까운 시작 구역.",
+      "notes_ko": null,
+      "color_en": "Blue",
+      "access_en": "None",
+      "dimensions_en": "43 × 17 flowers",
+      "flower_count_en": "731",
+      "nectar_en": "Refreshing Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "bumble-bee",
+          "bubble-bee",
+          "bucko-bee",
+          "frosty-bee",
+          "baby-bee",
+          "diamond-bee",
+          "ninja-bee",
+          "buoyant-bee",
+          "windy-bee"
+        ],
+        "dislike": [
+          "rage-bee",
+          "bear-bee",
+          "festive-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "blueberry",
+        "neonberry",
+        "ticket",
+        "blue boost",
+        "blue extract",
+        "magic bean"
+      ],
+      "gather_drop_estimates": [
+        {
+          "item_en": "Blueberries",
+          "chance": "12.5%"
+        },
+        {
+          "item_en": "Blue Extracts",
+          "chance": "0.0133%"
+        },
+        {
+          "item_en": "Neonberries",
+          "chance": "0.0111%"
+        },
+        {
+          "item_en": "Magic Beans",
+          "chance": "0.002%"
+        }
+      ]
+    },
+    "clover-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/bd52d00d36796f9719e5baec393785f9.webp"
+      },
+      "location_ko": "파란꽃밭 위쪽, 클로버가 보이는 시작 구역.",
+      "notes_ko": null,
+      "color_en": "Assorted",
+      "access_en": "None",
+      "dimensions_en": "29 × 26 flowers",
+      "flower_count_en": "754",
+      "nectar_en": "Invigorating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "basic-bee",
+          "brave-bee",
+          "looker-bee",
+          "stubborn-bee",
+          "music-bee",
+          "cobalt-bee",
+          "crimson-bee",
+          "puppy-bee",
+          "tabby-bee"
+        ],
+        "dislike": [
+          "lion-bee",
+          "photon-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "treat",
+        "red boost",
+        "ticket",
+        "magic bean",
+        "royal jelly",
+        "egg",
+        "star jelly"
+      ],
+      "gather_drop_estimates": []
+    },
+    "strawberry-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/8af3784d11db0d887b877f2a4475329a.webp"
+      },
+      "location_ko": "5마리 문을 지난 뒤 딸기가 있는 밭.",
+      "notes_ko": null,
+      "color_en": "Red",
+      "access_en": "5 bees",
+      "dimensions_en": "22 × 26 flowers",
+      "flower_count_en": "572",
+      "nectar_en": "Refreshing Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "fire-bee",
+          "riley-bee",
+          "shy-bee"
+        ],
+        "dislike": [
+          "cool-bee",
+          "bubble-bee",
+          "bucko-bee",
+          "windy-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "Strawberry",
+        "Red Boost",
+        "Red Extract",
+        "Bitterberry",
+        "Ticket",
+        "Royal Jelly"
+      ],
+      "gather_drop_estimates": []
+    },
+    "spider-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/58b4a77960854ab8419a700efa4c2a22.webp"
+      },
+      "location_ko": "5마리 구역의 거미 동굴 앞.",
+      "notes_ko": null,
+      "color_en": "White",
+      "access_en": "5 bees",
+      "dimensions_en": "28 × 26 flowers",
+      "flower_count_en": "728",
+      "nectar_en": "Motivating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "brave-bee",
+          "commander-bee",
+          "rage-bee",
+          "shocked-bee",
+          "demon-bee",
+          "vector-bee"
+        ],
+        "dislike": [
+          "basic-bee",
+          "honey-bee",
+          "baby-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "bitterberry",
+        "treat",
+        "honey",
+        "ticket",
+        "enzyme",
+        "magic bean"
+      ],
+      "gather_drop_estimates": []
+    },
+    "bamboo-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/7d1a5a7bf4fa567f938b884f84b7dd70.webp"
+      },
+      "location_ko": "5마리 구역의 대나무가 자라는 밭. 판다곰이 가까워.",
+      "notes_ko": null,
+      "color_en": "Blue",
+      "access_en": "5 bees",
+      "dimensions_en": "39 × 18 flowers",
+      "flower_count_en": "702",
+      "nectar_en": "Comforting Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "cool-bee",
+          "bucko-bee",
+          "carpenter-bee",
+          "ninja-bee",
+          "buoyant-bee"
+        ],
+        "dislike": [
+          "riley-bee",
+          "precise-bee",
+          "windy-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "blueberry",
+        "ticket",
+        "blue boost",
+        "magic bean",
+        "blue extract"
+      ],
+      "gather_drop_estimates": []
+    },
+    "pineapple-patch": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/b661525cd24d0e5e54793e90150aa0d2.webp"
+      },
+      "location_ko": "10마리 문 너머, 스텀프밭 옆.",
+      "notes_ko": null,
+      "color_en": "White",
+      "access_en": "10 bees",
+      "dimensions_en": "33 × 23 flowers",
+      "flower_count_en": "759",
+      "nectar_en": "Satisfying Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "shocked-bee",
+          "diamond-bee",
+          "lion-bee",
+          "gummy-bee",
+          "photon-bee"
+        ],
+        "dislike": [
+          "vector-bee",
+          "cobalt-bee",
+          "crimson-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "pineapple",
+        "bitterberry",
+        "neonberry",
+        "enzyme",
+        "ticket",
+        "magic bean",
+        "glue",
+        "glitter"
+      ],
+      "gather_drop_estimates": []
+    },
+    "stump-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/b4ef7cca2c800feebe9636e75fe63593.webp"
+      },
+      "location_ko": "10마리 구역의 파인애플밭 옆 그루터기 위.",
+      "notes_ko": "달팽이가 살아 있는 동안 벌들이 공격을 우선해서 채집이 느려질 수 있어.",
+      "color_en": "Blue",
+      "access_en": "10 bees",
+      "dimensions_en": null,
+      "flower_count_en": "563 flowers",
+      "nectar_en": "Motivating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "bumble-bee",
+          "exhausted-bee",
+          "gummy-bee",
+          "tadpole-bee"
+        ],
+        "dislike": [
+          "hasty-bee",
+          "baby-bee",
+          "spicy-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "boost",
+        "treat",
+        "gumdrop",
+        "glue",
+        "magic bean",
+        "ticket",
+        "blue extract"
+      ],
+      "gather_drop_estimates": []
+    },
+    "cactus-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/87b3b62344baebe81de39d7f5c2fb681.webp"
+      },
+      "location_ko": "15마리 문 너머, 호박밭 옆.",
+      "notes_ko": null,
+      "color_en": "Assorted",
+      "access_en": "15 bees",
+      "dimensions_en": "33 × 18 flowers",
+      "flower_count_en": "594",
+      "nectar_en": "Invigorating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "bomber-bee",
+          "hasty-bee",
+          "commander-bee",
+          "demo-bee",
+          "vicious-bee"
+        ],
+        "dislike": [
+          "exhausted-bee",
+          "baby-bee",
+          "music-bee",
+          "tadpole-bee",
+          "tabby-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "treat",
+        "strawberry",
+        "blueberry",
+        "ticket",
+        "magic bean",
+        "bitterberry",
+        "stinger"
+      ],
+      "gather_drop_estimates": []
+    },
+    "pumpkin-patch": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/7ff65dc32d4bee1ecf6093a770d11616.webp"
+      },
+      "location_ko": "15마리 문 너머, 선인장밭 옆.",
+      "notes_ko": "화분을 심었을 때 왁스 드롭 확률이 높아져.",
+      "color_en": "Assorted",
+      "access_en": "15 bees",
+      "dimensions_en": "33 × 17 flowers",
+      "flower_count_en": "561",
+      "nectar_en": "Satisfying Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "honey-bee",
+          "shy-bee",
+          "bear-bee",
+          "photon-bee",
+          "puppy-bee"
+        ],
+        "dislike": [
+          "bomber-bee",
+          "hasty-bee",
+          "gummy-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "treat",
+        "ticket",
+        "magic bean",
+        "glue"
+      ],
+      "gather_drop_estimates": []
+    },
+    "pine-tree-forest": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/3a7f162f269e883b58b6091d44fdfd60.webp"
+      },
+      "location_ko": "15마리 문 너머, 배지 길드 근처의 소나무숲.",
+      "notes_ko": null,
+      "color_en": "Blue",
+      "access_en": "15 bees",
+      "dimensions_en": "31 × 23 flowers",
+      "flower_count_en": "713",
+      "nectar_en": "Comforting Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "cool-bee",
+          "bubble-bee",
+          "bucko-bee",
+          "carpenter-bee",
+          "fuzzy-bee",
+          "tadpole-bee",
+          "bear-bee",
+          "cobalt-bee",
+          "festive-bee"
+        ],
+        "dislike": [
+          "rad-bee",
+          "rascal-bee",
+          "fire-bee",
+          "riley-bee",
+          "baby-bee",
+          "shy-bee",
+          "precise-bee",
+          "digital-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "blueberry",
+        "ticket",
+        "blue extract",
+        "magic bean",
+        "neonberry"
+      ],
+      "gather_drop_estimates": []
+    },
+    "rose-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/9b85dc362f82e7259a3dc2c9202bbc5b.webp"
+      },
+      "location_ko": "15마리 구역의 빨강 본부 근처.",
+      "notes_ko": null,
+      "color_en": "Red",
+      "access_en": "15 bees",
+      "dimensions_en": "31 × 20 flowers",
+      "flower_count_en": "620",
+      "nectar_en": "Motivating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "rad-bee",
+          "rascal-bee",
+          "rage-bee",
+          "riley-bee",
+          "precise-bee",
+          "crimson-bee",
+          "vicious-bee"
+        ],
+        "dislike": [
+          "stubborn-bee",
+          "bucko-bee",
+          "demo-bee",
+          "baby-bee",
+          "diamond-bee",
+          "puppy-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "honey",
+        "strawberry",
+        "red boost",
+        "red extract",
+        "bitterberry",
+        "magic bean"
+      ],
+      "gather_drop_estimates": []
+    },
+    "hub-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/1520faec062d10670862d1d7d25e6e50.webp"
+      },
+      "location_ko": "20마리 구역의 거래 포털을 통해 들어가는 허브에 있어.",
+      "notes_ko": "여기서 채집한 꽃가루는 즉시 꿀로 변환돼. 평소에는 화분을 심을 수 없어.",
+      "color_en": "Assorted",
+      "access_en": "20 bees",
+      "dimensions_en": null,
+      "flower_count_en": "697 flowers",
+      "nectar_en": "Comforting Nectar",
+      "planter_available": false,
+      "bee_preferences": {
+        "like": [],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "Blueberry",
+        "Honey",
+        "Pineapple",
+        "Strawberry",
+        "Sunflower Seed",
+        "Treat",
+        "Magic Bean"
+      ],
+      "gather_drop_estimates": []
+    },
+    "mountain-top-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/ad57467cb1372da493ab201297b6971b.webp"
+      },
+      "location_ko": "25마리 문 너머의 산 정상 상점 근처.",
+      "notes_ko": null,
+      "color_en": "Red/Blue",
+      "access_en": "25 bees",
+      "dimensions_en": "24 × 28 flowers",
+      "flower_count_en": "672",
+      "nectar_en": "Invigorating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "basic-bee",
+          "looker-bee",
+          "frosty-bee",
+          "honey-bee",
+          "buoyant-bee",
+          "precise-bee",
+          "digital-bee",
+          "festive-bee",
+          "gummy-bee"
+        ],
+        "dislike": [
+          "carpenter-bee",
+          "demon-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "Red Boost",
+        "Blue Boost",
+        "Honey",
+        "Magic Bean",
+        "Ticket",
+        "Bitterberry",
+        "Neonberry"
+      ],
+      "gather_drop_estimates": []
+    },
+    "pepper-patch": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/95cd0f5d8871b7c00ba8570bada298ba.webp"
+      },
+      "location_ko": "35마리 문 너머, 정령곰 근처의 고추밭.",
+      "notes_ko": "상시로 밭을 지키는 일반 몹이 없어도, 야생 비셔스비는 여기서 출현할 수 있어.",
+      "color_en": "Red",
+      "access_en": "35 bees",
+      "dimensions_en": "27 × 21 flowers",
+      "flower_count_en": "567",
+      "nectar_en": "Invigorating Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "spicy-bee"
+        ],
+        "dislike": [
+          "looker-bee",
+          "frosty-bee",
+          "baby-bee",
+          "fuzzy-bee"
+        ]
+      },
+      "gather_tokens_en": [
+        "strawberry",
+        "bitterberry",
+        "royal jelly",
+        "red extract",
+        "ticket",
+        "magic bean"
+      ],
+      "gather_drop_estimates": []
+    },
+    "coconut-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/03b76399a6df59c884bdec258b87d378.webp"
+      },
+      "location_ko": "35마리 문 너머, 정령곰 옆 코코넛밭.",
+      "notes_ko": null,
+      "color_en": "White",
+      "access_en": "35 bees",
+      "dimensions_en": "30 × 21 flowers",
+      "flower_count_en": "630",
+      "nectar_en": "Refreshing Nectar",
+      "planter_available": true,
+      "bee_preferences": {
+        "like": [
+          "buoyant-bee",
+          "vector-bee",
+          "digital-bee",
+          "windy-bee"
+        ],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "honey",
+        "treats",
+        "coconuts",
+        "tropical drinks",
+        "ticket",
+        "magic bean"
+      ],
+      "gather_drop_estimates": []
+    },
+    "ant-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/71291b9b021bc117c90473f8eb97b31d.webp"
+      },
+      "location_ko": "20마리 구역의 개미 챌린지 안에서 입장권으로 접근해.",
+      "notes_ko": "개미 챌린지 전용 밭이라 평소에 화분을 심을 수 없어.",
+      "color_en": "Assorted",
+      "access_en": "20 bees",
+      "dimensions_en": "32 × 12 flowers",
+      "flower_count_en": "384",
+      "nectar_en": "Invigorating Nectar",
+      "planter_available": false,
+      "bee_preferences": {
+        "like": [
+          "lion-bee"
+        ],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "honey",
+        "ticket"
+      ],
+      "gather_drop_estimates": []
+    },
+    "mixed-brick-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/04c1f374313fc5bb5b5f2df081733e9b.webp"
+      },
+      "location_ko": "레트로 스웜 챌린지에서 입장할 수 있는 밭.",
+      "notes_ko": null,
+      "color_en": "Assorted",
+      "access_en": "10 bees",
+      "dimensions_en": "19 × 19 flowers",
+      "flower_count_en": "361",
+      "nectar_en": null,
+      "planter_available": false,
+      "bee_preferences": {
+        "like": [],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "brick"
+      ],
+      "gather_drop_estimates": []
+    },
+    "blue-brick-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/4b212a19e39c4e8ad6d94a926726a33f.webp"
+      },
+      "location_ko": "레트로 스웜 챌린지에서 입장할 수 있는 밭.",
+      "notes_ko": null,
+      "color_en": "Blue",
+      "access_en": "10 bees",
+      "dimensions_en": "19 × 19 flowers",
+      "flower_count_en": "361",
+      "nectar_en": null,
+      "planter_available": false,
+      "bee_preferences": {
+        "like": [],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "brick"
+      ],
+      "gather_drop_estimates": []
+    },
+    "red-brick-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/b53858f088ba590bf9d032c5822ba3e1.webp"
+      },
+      "location_ko": "레트로 스웜 챌린지에서 입장할 수 있는 밭.",
+      "notes_ko": null,
+      "color_en": "Red",
+      "access_en": "10 bees",
+      "dimensions_en": "19 × 19 flowers",
+      "flower_count_en": "361",
+      "nectar_en": null,
+      "planter_available": false,
+      "bee_preferences": {
+        "like": [],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "brick"
+      ],
+      "gather_drop_estimates": []
+    },
+    "white-brick-field": {
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/c20e424f9e242990dff79a1203bb091f.webp"
+      },
+      "location_ko": "레트로 스웜 챌린지에서 입장할 수 있는 밭.",
+      "notes_ko": null,
+      "color_en": "White",
+      "access_en": "10 bees",
+      "dimensions_en": "19 × 19 flowers",
+      "flower_count_en": "361",
+      "nectar_en": null,
+      "planter_available": false,
+      "bee_preferences": {
+        "like": [],
+        "dislike": []
+      },
+      "gather_tokens_en": [
+        "brick"
+      ],
+      "gather_drop_estimates": []
+    }
+  },
+  "mobs": {
+    "ladybug": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ladybug/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wiki-media.bloxodes.com/601130232/mobs-and-bosses/ladybug-60181b3428680edc.webp",
+        "source_url": "https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 1
+      },
+      "stats": {
+        "Health": "12 (Lvl 1) / 20 (Lvl 2) / 28 (Lvl 3)",
+        "Damage": "15",
+        "Bond": "5",
+        "Honey": "~75",
+        "Level": "1-3"
+      },
+      "respawn_en": "5 minutes (4 minutes 15 seconds with Gifted Vicious Bee)",
+      "location_en": "Mushroom Field, Clover Field, Strawberry Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/mushroom-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/clover-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/strawberry-field/"
+      ],
+      "spawn_ko": "",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Field",
+            "Spawn",
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "Mushroom Field",
+              "1",
+              "1",
+              "12"
+            ],
+            [
+              "Clover Field",
+              "1",
+              "2",
+              "20"
+            ],
+            [
+              "Strawberry Field",
+              "2",
+              "3 (on left) 2 (on right)",
+              "28 (on left) 20 (on right)"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Guaranteed Drops list",
+          "items_en": [
+            "75 Honey (increased by Honey From Tokens)"
+          ]
+        },
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "티켓 · 2% (1·5·10개 중 하나)",
+            "Strawberry",
+            "Gumdrops",
+            "Treat",
+            "Royal Jelly",
+            "Robo Pass",
+            "Magic Bean",
+            "Red Extract",
+            "Field Dice",
+            "Honeysuckle",
+            "Bitterberry",
+            "Neonberry",
+            "Ant Pass"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "rhino-beetle": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rhino-beetle/",
+      "name_ko": "코뿔소딱정벌레",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/48d3a8e0f183379860e7ba8e0311f46b.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 1
+      },
+      "stats": {
+        "Health": "10 (Lvl 1) / 16 (Lvl 2) / 22 (Lvl 3) / 34 (Lvl 5)",
+        "Damage": "18",
+        "Bond": "5",
+        "Honey": "75",
+        "Level": "1-3, 5"
+      },
+      "respawn_en": "5 minutes (4 minutes 15 seconds with Vicious Bee's hive bonus)",
+      "location_en": "Clover Field, Blue Flower Field, Bamboo Field, and Pineapple Patch",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/clover-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/blue-flower-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/bamboo-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/pineapple-patch/"
+      ],
+      "spawn_ko": "",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Field",
+            "Quantity",
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "Blue Flower Field",
+              "1",
+              "1",
+              "10"
+            ],
+            [
+              "Clover Field",
+              "1 (with 1 Ladybug)",
+              "2",
+              "16"
+            ],
+            [
+              "Bamboo Field",
+              "2",
+              "2 (on left) 3 (on right)",
+              "16 (on left) 22 (on right)"
+            ],
+            [
+              "Pineapple Patch",
+              "1 (with 1 Mantis)",
+              "5",
+              "34"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Guaranteed",
+          "items_en": [
+            "Snowflakes (Increments of 1, 5 or 25) (Beesmas only)",
+            "~75 Honey"
+          ]
+        },
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Tickets (2% chance) (Loot Luck: + drop rate) (Increments of 1, 5, or 15)",
+            "Blueberries (Loot Luck: + drop rate) (Increments of 1, 5, or 10)",
+            "Gumdrops (Loot Luck: + drop rate) (Increments of 1, 5, 10, 25, or 50)",
+            "Treats (1-25)",
+            "Royal Jellies (Rare)",
+            "Blue Extracts (Increments of 1 or 3 Rare)",
+            "Robo Pass",
+            "Whirligig (Rare)",
+            "Magic Bean (Rare)",
+            "Micro-Converter (Rare)",
+            "Neonberry (Very rare)",
+            "Bumble Bee Egg (Exceptionally rare)",
+            "Single Mitten (Uncommon, Beesmas only)",
+            "Bubble Light (Rare, Beesmas only)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "spider": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/spider/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wiki-media.bloxodes.com/601130232/mobs-and-bosses/spider-eb368c7da6fbb173.webp",
+        "source_url": "https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 10
+      },
+      "stats": {
+        "Health": "100",
+        "Damage": "20",
+        "Bond": "40",
+        "Honey": "1,000",
+        "Level": "4"
+      },
+      "respawn_en": "30 minutes (25.5 minutes with Gifted Vicious Bee)",
+      "location_en": "Spider Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/spider-field/"
+      ],
+      "spawn_ko": "",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Field",
+            "Quantity",
+            "Level"
+          ],
+          "rows": [
+            [
+              "Spider Field and its surrounding area bordering the Strawberry and Bamboo Fields and the Basic Bee Gate.",
+              "1",
+              "4"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Guaranteed",
+          "items_en": [
+            "10 battle points",
+            "1000 honey (increased by Honey From Tokens)"
+          ]
+        },
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Tickets (25% chance, Loot Luck: + drop rate) (Increments of 1, 3, 5, 10, or 25)",
+            "Bitterberries (Increments of 1, 3, 5, or 33)",
+            "Gumdrops (Loot Luck: + drop rate)",
+            "Royal Jellies (Increments of 1 or 5)",
+            "Treats (Increments of 1, 5, or 25)",
+            "Pineapples (Increments of 1, 3, 33, or 333)",
+            "Field Dice (Increments of 1, or 5)",
+            "Glues (Common). (Increments of 1, 3, 5, or 10)",
+            "Enzymes (Common). (Increments of 1, 3, 5, 10 or 25)",
+            "Snowflakes (Increments of 3, 33, 333) (Beesmas only)",
+            "Magic Bean (Common)",
+            "Robo Pass (Rare)",
+            "Bubble Light (Rare) (Beesmas only)",
+            "Stingers (Very Rare) (Increments of 1, 3, or 5)",
+            "Star Jellies (Very Rare)",
+            "Forward Facing Spider Sticker (Extremely Rare)",
+            "Snow Tiara (Extremely rare) (Beesmas only)",
+            "Diamond Egg (Unfathomably Rare)",
+            "Gold Egg (Unfathomably Rare)",
+            "White Balloon (Exceptionally Rare)",
+            "Black Balloon (Nearly Impossible)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "mantis": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mantis/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wiki-media.bloxodes.com/601130232/mobs-and-bosses/mantis-1516e41665e63455.webp",
+        "source_url": "https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 5
+      },
+      "stats": {
+        "Health": "115 (Lvl 4) / 140 (Lvl 5) / 165 (Lvl 6)",
+        "Damage": "20",
+        "Bond": "25",
+        "Honey": "250",
+        "Level": "4-6"
+      },
+      "respawn_en": "20 minutes (17 minutes with a Gifted Vicious Bee in hive)",
+      "location_en": "Pineapple Patch, Pine Tree Forest",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/pineapple-patch/",
+        "https://beeswarmsimulatorwiki.com/wiki/pine-tree-forest/"
+      ],
+      "spawn_ko": "",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Field",
+            "Quantity",
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "Pineapple Patch",
+              "1 (with 1 Rhino Beetle)",
+              "4",
+              "115"
+            ],
+            [
+              "Pine Tree Forest",
+              "2 (with 1 Werewolf)",
+              "5 (on left) 6 (on right)",
+              "140 (on left) 165 (on right)"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Guaranteed",
+          "items_en": [
+            "5 Battle Points",
+            "250 Honey. ( Loot Luck : + Honey From Tokens)"
+          ]
+        },
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Tickets (20% chance) (Loot Luck: + Drop rate)",
+            "Snowflakes (increments of 1, 5, 50 or 100) (Beesmas only)",
+            "Blueberries (increments of 1, 3, 5, 10, 25, 50 or 100)",
+            "Pineapples (increments of 1, 3, 5, 10, 25, 50 or 100)",
+            "Treats (increments of 3, 5, 10, and 25)",
+            "Gumdrops (increments of 1, 5, 10 or 25)",
+            "Moon Charms (Rare)",
+            "Robo Pass (Rare)",
+            "Royal Jellies (increments of 1, 5, or 10)",
+            "Micro-Converters (increments of 1 or 5)",
+            "Smooth Dice (Rare)",
+            "Neonberries (Rare)",
+            "Whirligigs (Rare)",
+            "Oils (increments of 1, 5 or 10) (Rare)",
+            "Glitter (increments of 1 or 5) (Rare)",
+            "Beesmas Top (Beesmas only, Rare)",
+            "Menacing Mantis Sticker (Extremely Rare)",
+            "Silver Eggs (increments of 1 or 5) (Extremely Rare)",
+            "Diamond Egg (Unfathomably Rare)",
+            "Gifted Gold Egg (Unfathomably Rare)",
+            "Pink Balloon (Nearly Impossible)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "scorpion": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/scorpion/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/d39fc58daa68de4106c9483bb30e0a4f.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 5
+      },
+      "stats": {
+        "Health": "170 (Lvl 5) / 200 (Lvl 6)",
+        "Damage": "25",
+        "Bond": "25",
+        "Honey": "~1000",
+        "Level": "5-6"
+      },
+      "respawn_en": "20 minutes (17 minutes with a Gifted Vicious Bee)",
+      "location_en": "Rose Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/rose-field/"
+      ],
+      "spawn_ko": "",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Field",
+            "Quantity",
+            "Level"
+          ],
+          "rows": [
+            [
+              "Rose Field",
+              "2",
+              "5 (in corner nearest to the Red HQ) 6 (in corner farthest from the Red HQ)"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Guaranteed",
+          "items_en": [
+            "5 Battle Points",
+            "~1000 Honey"
+          ]
+        },
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Tickets (2/15 chance)",
+            "Gumdrops (increments of 1, 5, 10, or 25)",
+            "Royal Jellies",
+            "Treats (Increments of 1, 5, 10, 25, or 50)",
+            "Strawberries (Loot Luck: + drop rate) (increments of 1, 3, 5, 10, 25, 50, or 100)",
+            "Pineapples (increments of 1, 3, 5, 10, 25, 50, or 100)",
+            "Stingers (increments of 1, 3, or 5)",
+            "Red Extracts (Rare) (increments of 1, 3, 5, or 10)",
+            "Field Dice (Increments of 1 or 5)",
+            "Bitterberries (Increments of 1 or 5)",
+            "Glitter (Rare)",
+            "Enzymes (Rare)",
+            "Gingerbread Bears (Rare) (increments of 1 or 5) (Beesmas only)",
+            "Robo Pass (Rare)",
+            "Warm Scarf (Rare, Beesmas only)",
+            "Gold Egg (Exceptionally Rare)",
+            "Little Scorpion Sticker (Extremely Rare)",
+            "Gifted Silver Egg (Nearly Impossible)",
+            "Red Balloon (Exceptionally Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "werewolf": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/werewolf/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/c4ec317df534e8a5b56682c0e2bc5d45.webp"
+      },
+      "battle_points": {
+        "kind": "conflicting",
+        "label_ko": "25점 / 50점 (자료 불일치)"
+      },
+      "stats": {
+        "Health": "250",
+        "Damage": "35",
+        "Bond": "75 / 750 (자료 불일치)",
+        "Honey": "5,000 / 50,000 (자료 불일치)",
+        "Level": "7"
+      },
+      "respawn_en": "60 minutes (1 hour) (51 minutes with Gifted Vicious Bee)",
+      "location_en": "Cactus Field, Pumpkin Patch",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/cactus-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/pumpkin-patch/"
+      ],
+      "spawn_ko": "",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Field",
+            "Quantity",
+            "Level"
+          ],
+          "rows": [
+            [
+              "Entire level containing the Cactus Field, Pumpkin Patch, and Pine Tree Forest.",
+              "1",
+              "7"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Guaranteed",
+          "items_en": [
+            "50 Battle Points",
+            "50,000 Honey (Increased by Honey From Tokens)",
+            "750 Bond"
+          ]
+        },
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Tickets (increments of 1, 3, 5, 10, 15, 20 or 25) (50% chance) ( Loot Luck : +drop rate)",
+            "Gumdrops (increments of 1, 3, 5, 10 or 15) (Loot Luck: +drop rate)",
+            "Treats (increments of 5, 10, or 50)",
+            "Sunflower Seeds (increments of 5, 10, 50, or 250)",
+            "Pineapples (increments of 1 or 20)",
+            "Royal Jellies (increments of 1, 5, 10, and 25)",
+            "Micro-Converters (Increments of 1 and 5)",
+            "Glues (Common) (increments of 1, 3, 5, 10, and 25)",
+            "Oils (Common)",
+            "Gingerbread Bear (increments of 1, 5) (Beesmas only)",
+            "Robo Passes (Rare)",
+            "Pinecone (Rare) (Beesmas only)",
+            "Star Jellies (Very Rare)",
+            "Loaded Dice (Very Rare)",
+            "Night Bell (Exceptionally Rare)",
+            "Diamond Egg (Extremely Rare)",
+            "Gifted Silver Egg (Unfathomably Rare)"
+          ]
+        }
+      ],
+      "notes_ko": "같은 위키에서도 상단 표와 드롭 문단의 전투 점수·꿀·유대감이 달라. 실제 획득량을 확인하기 전에는 두 값을 함께 표시해."
+    },
+    "stump-snail": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stump-snail/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/4679a124abe57c1800fd8babe815179f.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 500
+      },
+      "stats": {
+        "Health": "30,000,000 (30 million)",
+        "Damage": "30",
+        "Bond": "2000",
+        "Honey": "30,000,000",
+        "Level": "6"
+      },
+      "respawn_en": "96 hours (4 days), 81.6 hours (3.4 days) with Gifted Vicious Bee.",
+      "location_en": "Stump Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/stump-field/"
+      ],
+      "spawn_ko": "스텀프밭을 지키는 보스야. 전투 중 떠났다가 돌아와도 깎인 체력이 유지돼.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Guaranteed",
+          "items_en": [
+            "30,000,000 Honey 1-100 Glues 1-10 Star Jellies 5-25 Gingerbread Bears (Beesmas only)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "rogue-vicious-bee": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/rogue-vicious-bee/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/20d2ed8ae7a87173d399cc516014e622.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "Increases by level and if Gifted",
+        "Damage": "40 (Normal), 50 (Gifted)",
+        "Bond": "Varies (50-350)",
+        "Honey": "Varies by the level and the damage output by the player",
+        "Level": "1-12"
+      },
+      "respawn_en": "10-30 minutes",
+      "location_en": "Clover Field, Spider Field, Cactus Field, Rose Field, Mountain Top Field, Pepper Patch",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/clover-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/spider-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/cactus-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/rose-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/mountain-top-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/pepper-patch/"
+      ],
+      "spawn_ko": "밤에 출현 확률이 높아. 가시에 접근하면 전투가 시작되고, Night Bell로 확정 출현시킬 수 있어.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health",
+            "Health (Gifted)"
+          ],
+          "rows": [
+            [
+              "1",
+              "1,000",
+              "2,000"
+            ],
+            [
+              "2",
+              "3,000",
+              "6,000"
+            ],
+            [
+              "3",
+              "6,000",
+              "12,000"
+            ],
+            [
+              "4",
+              "10,000",
+              "20,000"
+            ],
+            [
+              "5",
+              "15,000",
+              "30,000"
+            ],
+            [
+              "6",
+              "21,000",
+              "42,000"
+            ],
+            [
+              "7",
+              "27,000",
+              "54,000"
+            ],
+            [
+              "8",
+              "34,000",
+              "68,000"
+            ],
+            [
+              "9",
+              "41,000",
+              "82,000"
+            ],
+            [
+              "10",
+              "50,000",
+              "100,000"
+            ],
+            [
+              "11",
+              "58,000",
+              "116,000"
+            ],
+            [
+              "12",
+              "68,000",
+              "136,000"
+            ]
+          ]
+        },
+        {
+          "heading_en": "Locations",
+          "columns_en": [
+            "Fields",
+            "Levels"
+          ],
+          "rows": [
+            [
+              "Clover Field",
+              "1–3"
+            ],
+            [
+              "Spider Field",
+              "2–4"
+            ],
+            [
+              "Cactus Field",
+              "4-7"
+            ],
+            [
+              "Rose Field",
+              "5-7"
+            ],
+            [
+              "Mountain Top Field",
+              "6–8"
+            ],
+            [
+              "Pepper Patch",
+              "9-12"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "보상",
+          "items_en": [
+            "스팅어 · Lv. 1–3 일반 1개 / 영재 6개",
+            "스팅어 · Lv. 4–6 일반 2개 / 영재 9개",
+            "스팅어 · Lv. 7–9 일반 3개 / 영재 12개",
+            "스팅어 · Lv. 10–12 일반 4개 / 영재 15개",
+            "첫 처치 보너스 스팅어 5개 (22시간 쿨타임)",
+            "Honey"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "wild-windy-bee": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/wild-windy-bee/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/bf84eb6f6fc08228bc90781a307f8fb8.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "500 base; Increases by level",
+        "Damage": "40 (contact) / Minimum 1/0.5s; Increases on every defeat and the proximity between the player and the tornado.",
+        "Level": "1-No limit"
+      },
+      "respawn_en": "Can spawn naturally every two in-game Day/Night Cycles or from an offering to the Wind Shrine.",
+      "location_en": "All Fields except the Stump Field, Ant Field. and the Hive Hub.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/stump-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/hive-hub/"
+      ],
+      "spawn_ko": "자연 출현하거나 바람 신사 기부로 소환할 수 있어. 전투 중 밭을 옮겨 다녀.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "500"
+            ],
+            [
+              "2",
+              "1,250"
+            ],
+            [
+              "3",
+              "2,500"
+            ],
+            [
+              "4",
+              "4,250"
+            ],
+            [
+              "5",
+              "6,500"
+            ],
+            [
+              "6",
+              "9,250"
+            ],
+            [
+              "7",
+              "12,500"
+            ],
+            [
+              "8",
+              "16,250"
+            ],
+            [
+              "9",
+              "20,500"
+            ],
+            [
+              "10",
+              "25,250"
+            ],
+            [
+              "11",
+              "30,500"
+            ],
+            [
+              "12",
+              "36,250"
+            ],
+            [
+              "13",
+              "42,500"
+            ],
+            [
+              "14",
+              "49,250"
+            ],
+            [
+              "15",
+              "56,500"
+            ],
+            [
+              "16",
+              "64,250"
+            ],
+            [
+              "17",
+              "72,500"
+            ],
+            [
+              "18",
+              "81,250"
+            ],
+            [
+              "19",
+              "90,500"
+            ],
+            [
+              "20",
+              "100,250"
+            ],
+            [
+              "21",
+              "115,500"
+            ],
+            [
+              "22",
+              "129,250"
+            ],
+            [
+              "23",
+              "140,500"
+            ],
+            [
+              "24",
+              "152,250"
+            ],
+            [
+              "25",
+              "164,500"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "보상",
+          "items_en": [
+            "Cloud Vial",
+            "Royal Jelly",
+            "Sunflower Seed",
+            "Ticket",
+            "Field Dice",
+            "Oil",
+            "Magic Bean",
+            "Glitter",
+            "Star Jelly",
+            "Tropical Drink",
+            "Night Bell"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "commando-chick": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/commando-chick/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wiki-media.bloxodes.com/601130232/mobs-and-bosses/commando-chick-6bfad2e0465b6ba1.webp",
+        "source_url": "https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "150-10,000,000 (Depending on the number of captures)",
+        "Damage": "20 (from colliding with the player), 50 (from grenade)",
+        "Bond": "5",
+        "Honey": "2,400-18B (Depending on the level of it)",
+        "Level": "3-25 (Dependent on the number of captures)"
+      },
+      "respawn_en": "30:00 (25:30 with Gifted Vicious Bee hive boost)",
+      "location_en": "Commando Chick's Hideout",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/commando-chicks-hideout/"
+      ],
+      "spawn_ko": "갈색곰과 풍요의 시계 옆 은신처에 있어. 덩굴을 자를 수 있는 채집 도구가 필요해.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Levels",
+          "columns_en": [
+            "Level",
+            "Kills",
+            "Health"
+          ],
+          "rows": [
+            [
+              "3",
+              "0",
+              "150"
+            ],
+            [
+              "4",
+              "2",
+              "2,000"
+            ],
+            [
+              "5",
+              "3",
+              "10,000"
+            ],
+            [
+              "6",
+              "6",
+              "15,000"
+            ],
+            [
+              "7",
+              "9",
+              "25,000"
+            ],
+            [
+              "8",
+              "13",
+              "50,000"
+            ],
+            [
+              "9",
+              "18",
+              "100,000"
+            ],
+            [
+              "10",
+              "23",
+              "150,000"
+            ],
+            [
+              "11",
+              "29",
+              "200,000"
+            ],
+            [
+              "12",
+              "36",
+              "300,000"
+            ],
+            [
+              "13",
+              "44",
+              "400,000"
+            ],
+            [
+              "14",
+              "53",
+              "500,000"
+            ],
+            [
+              "15",
+              "62",
+              "750,000"
+            ],
+            [
+              "16",
+              "72",
+              "1,000,000"
+            ],
+            [
+              "17",
+              "83",
+              "2,500,000"
+            ],
+            [
+              "18",
+              "94",
+              "5,000,000"
+            ],
+            [
+              "19",
+              "106",
+              "7,500,000"
+            ],
+            [
+              "20",
+              "119",
+              "10,000,000"
+            ],
+            [
+              "21",
+              "133",
+              "10,000,000"
+            ],
+            [
+              "22",
+              "148",
+              "10,000,000"
+            ],
+            [
+              "23",
+              "163",
+              "10,000,000"
+            ],
+            [
+              "24",
+              "179",
+              "10,000,000"
+            ],
+            [
+              "25",
+              "196",
+              "10,000,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "snowbear": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/snowbear/",
+      "name_ko": "눈곰",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/0aa8de2b99ac3dbb02de08be5769e1d9.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases with level",
+        "Damage": "36 (Contact), 60 (Snowball)",
+        "Level": "Starts from 1, increases by 1 level after every defeat."
+      },
+      "respawn_en": "90 minutes (when summoned)",
+      "location_en": "Spider Field",
+      "location_refs": [],
+      "spawn_ko": "비즈마스 판다곰 퀘스트를 완료하면 거미밭에서 소환할 수 있어.",
+      "seasonal": true,
+      "tables": [
+        {
+          "heading_en": "Health",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "250"
+            ],
+            [
+              "2",
+              "1,500"
+            ],
+            [
+              "3",
+              "5,000"
+            ],
+            [
+              "4",
+              "6,000"
+            ],
+            [
+              "5",
+              "20,000"
+            ],
+            [
+              "6",
+              "40,000"
+            ],
+            [
+              "7",
+              "45,000"
+            ],
+            [
+              "8",
+              "50,000"
+            ],
+            [
+              "9",
+              "70,000"
+            ],
+            [
+              "10",
+              "100,000"
+            ],
+            [
+              "11",
+              "105,000"
+            ],
+            [
+              "12",
+              "110,000"
+            ],
+            [
+              "13",
+              "115,000"
+            ],
+            [
+              "14",
+              "120,000"
+            ],
+            [
+              "15",
+              "125,000"
+            ],
+            [
+              "16",
+              "130,000"
+            ],
+            [
+              "17",
+              "135,000"
+            ],
+            [
+              "18",
+              "140,000"
+            ],
+            [
+              "19",
+              "145,000"
+            ],
+            [
+              "20",
+              "150,000"
+            ],
+            [
+              "21",
+              "155,000"
+            ],
+            [
+              "22",
+              "160,000"
+            ],
+            [
+              "23",
+              "165,000"
+            ],
+            [
+              "24",
+              "170,000"
+            ],
+            [
+              "25",
+              "175,000"
+            ],
+            [
+              "26",
+              "180,000"
+            ],
+            [
+              "27",
+              "185,000"
+            ],
+            [
+              "28",
+              "190,000"
+            ],
+            [
+              "29",
+              "195,000"
+            ],
+            [
+              "30",
+              "200,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Bond (100 – ???) (increased by Bond from Battle, and level)",
+            "Tickets (Equal to level)"
+          ]
+        },
+        {
+          "group_en": "Reward",
+          "items_en": [
+            "3 Ant Passes",
+            "3 Hard Waxes",
+            "1 Thumbtack",
+            "1 Invigorating Vial",
+            "1 Robo Pass",
+            "3 Swirled Waxes",
+            "1 Icicles",
+            "3 Caustic Waxes",
+            "1 Snow Tiara",
+            "Robo Pass",
+            "Thumbtack",
+            "Bang Snap",
+            "Invigorating Vial",
+            "Icicles",
+            "Snow Tiara",
+            "3 Soft Waxes",
+            "Single Mitten",
+            "Snowglobe"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "king-beetle": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/king-beetle/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/86dd9d69f5d5b3a64f05458862a56a66.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 150
+      },
+      "stats": {
+        "Health": "2,500",
+        "Damage": "40",
+        "Bond": "500",
+        "Honey": "5,000 Honey",
+        "Level": "7"
+      },
+      "respawn_en": "24 hours (20 hours 24 minutes with a Gifted Vicious Bee)",
+      "location_en": "King Beetle's Lair",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/king-beetles-lair/"
+      ],
+      "spawn_ko": "파란꽃밭과 클로버밭 사이 벽에 있는 왕딱정벌레 소굴로 들어가.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "500 Bond 1,000,000 Honey (multiplied by Honey From Tokens if no Amulet is rewarded) 100 Treats 1-5 Royal Jellies 5 Tickets"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "tunnel-bear": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/tunnel-bear/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/7f241f3c06a6d4828ba925c0f4afcff2.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 200
+      },
+      "stats": {
+        "Health": "10,000",
+        "Damage": "1,000",
+        "Bond": "1,000 per bee",
+        "Honey": "5,000,000",
+        "Level": "9"
+      },
+      "respawn_en": "48 hours (2 days), 40 hours 48 minutes (1.7 days) if Gifted Vicious Bee is in the player's hive.",
+      "location_en": "White Tunnel",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/white-tunnel/"
+      ],
+      "spawn_ko": "과학자곰 근처 즉시 변환기 아래 흰 터널에 있어.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "1000 Bond 5,000,000 Honey Gifted Silver Egg or Gifted Gold Egg or Gifted Diamond Egg or Star Egg",
+            "1000 Bond 5,000,000 Honey 5 Royal Jellies 10 Tickets 20 Moon Charms Gingerbread Bears (Beesmas only)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "mondo-chick": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mondo-chick/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wiki-media.bloxodes.com/601130232/mobs-and-bosses/mondo-chick-32208d33beb5b89c.webp",
+        "source_url": "https://bloxodes.com/wiki/bee-swarm-simulator/mobs-and-bosses"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "300,000",
+        "Damage": "75",
+        "Bond": "0",
+        "Honey": "Varies",
+        "Level": "8"
+      },
+      "respawn_en": "45 minutes - 1 hour",
+      "location_en": "Mountain Top Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/mountain-top-field/"
+      ],
+      "spawn_ko": "마운틴탑에 출현해. 등장 후 15분 안에 잡아야 하고, 처치 시간이 보상에 영향을 줘.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    },
+    "coconut-crab": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/coconut-crab/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/126ff306185778bfa9b04f83ad93717c.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 400
+      },
+      "stats": {
+        "Health": "250,000 (250 thousand)",
+        "Damage": "40 (Claw), 150 (Coconut), 180 (Contact)",
+        "Bond": "2,500",
+        "Honey": "0",
+        "Level": "12"
+      },
+      "respawn_en": "36 hours (1.5 days) 30.6 hours (1.275 days) (with Gifted Vicious Bee)",
+      "location_en": "Coconut Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/coconut-field/"
+      ],
+      "spawn_ko": "코코넛밭 뒤쪽을 따라 움직이며 집게와 낙하 코코넛으로 공격해. 밭을 떠나면 보스 체력이 초기화돼.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Guaranteed Drops List",
+          "items_en": [
+            "Micro-Converters Tropical Drinks Bitterberries Star Jellies Gingerbread Bears (Exclusive to Beesmas only)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "stick-bug": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-bug/",
+      "name_ko": null,
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/9412e3bcf0758c7dd997c1209c83593e.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases by level",
+        "Damage": "Increases by level",
+        "Level": "1 - No Limit"
+      },
+      "respawn_en": "Every 36 hours or anytime with 50 tickets",
+      "location_en": "On top of the tallest mushroom in the Mushroom Field.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/mushroom-field/"
+      ],
+      "spawn_ko": "대벌레 챌린지의 첫 출현지는 해바라기밭이야. 체력이 소진되면 레벨이 올라가고 다른 밭으로 이동해.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    },
+    "aphids": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/aphid/",
+      "name_ko": "진딧물",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/f3ab99aa154a9c7177ff8654b60f707b.webp"
+      },
+      "battle_points": {
+        "kind": "conditional",
+        "label_ko": "일반 10점 · 분노·장갑·다이아몬드 20점"
+      },
+      "stats": {
+        "Health": "Varies between the level and type",
+        "Damage": "Varies on the type",
+        "Bond": "Varies between the level and type",
+        "Honey": "Varies between the level and type",
+        "Level": "1-20"
+      },
+      "respawn_en": "N/A; small chance from leaves.",
+      "location_en": "Leaves; every field in game (except the Ant Field, Hub Field and Stump Field).",
+      "location_refs": [],
+      "spawn_ko": "나뭇잎을 주울 때 낮은 확률로 출현해. 개미밭, 허브밭, 스텀프밭은 제외돼.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    },
+    "army-ant": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/army-ant/",
+      "name_ko": "군대개미",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/dc7d6ad22fb7039b095f534a00133e53.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "50 base; Increase by level",
+        "Damage": "40",
+        "Bond": "1",
+        "Honey": "None",
+        "Level": "1-16 (Varies with Wave)"
+      },
+      "respawn_en": null,
+      "location_en": "Ant Field while the Ant Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-challenge/"
+      ],
+      "spawn_ko": "개미 챌린지 전용. 출현하는 웨이브에 따라 레벨이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "50"
+            ],
+            [
+              "2",
+              "60"
+            ],
+            [
+              "3",
+              "70"
+            ],
+            [
+              "4",
+              "100"
+            ],
+            [
+              "5",
+              "130"
+            ],
+            [
+              "6",
+              "170"
+            ],
+            [
+              "7",
+              "210"
+            ],
+            [
+              "8",
+              "250"
+            ],
+            [
+              "9",
+              "300"
+            ],
+            [
+              "10",
+              "350"
+            ],
+            [
+              "11",
+              "400"
+            ],
+            [
+              "12",
+              "460"
+            ],
+            [
+              "13",
+              "520"
+            ],
+            [
+              "14",
+              "580"
+            ],
+            [
+              "15",
+              "640"
+            ],
+            [
+              "16",
+              "710"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "bean-bug": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bean-bug/",
+      "name_ko": "콩벌레",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/50a95b9076c7253796b25843d3a976f5.webp"
+      },
+      "battle_points": {
+        "kind": "not_applicable"
+      },
+      "stats": {
+        "Health": "N/A (can't be damaged)",
+        "Damage": "N/A (can't attack players)",
+        "Bond": "N/A",
+        "Honey": "N/A",
+        "Level": "N/A"
+      },
+      "respawn_en": "Every ~30 minutes, or can be spawned through the Wind shrine. Higher chance to spawn using 50-100 basic eggs or a Honey Bee egg.",
+      "location_en": "All fields except the Ant Field.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/"
+      ],
+      "spawn_ko": "밭을 이동하며 젤리빈 토큰을 뱉는 비전투 생물이야.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    },
+    "cave-monster": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cave-monster/",
+      "name_ko": "동굴 괴물",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/26537957ef70107e439eab558ef952a9.webp"
+      },
+      "battle_points": {
+        "kind": "fixed",
+        "value": 1
+      },
+      "stats": {
+        "Health": "400",
+        "Damage": "10 thousand",
+        "Bond": "N/A",
+        "Honey": "None",
+        "Level": "11"
+      },
+      "respawn_en": "30 minutes",
+      "location_en": "Inside Werewolf's Cave",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/werewolfs-cave/"
+      ],
+      "spawn_ko": "늑대인간 동굴 안에 출현해.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Honey Bee Egg (somewhat rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "cogmower": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cogmower/",
+      "name_ko": "코그 잔디깎이",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/bd638c89aec2573780154060bf27f294.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases with level and round.",
+        "Damage": "50 (increases with level)",
+        "Level": "5-22"
+      },
+      "respawn_en": null,
+      "location_en": "Any field while the Robo Bear Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/robo-bear-challenge/"
+      ],
+      "spawn_ko": "로보곰 챌린지 전용. 진행 라운드에 따라 등장하는 몹과 체력이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "6",
+              "5,400"
+            ],
+            [
+              "7",
+              "6,400"
+            ],
+            [
+              "8",
+              "7,400"
+            ],
+            [
+              "9",
+              "8,400"
+            ],
+            [
+              "10",
+              "9,400"
+            ],
+            [
+              "11",
+              "11,000"
+            ],
+            [
+              "12",
+              "12,000"
+            ],
+            [
+              "13",
+              "13,400"
+            ],
+            [
+              "14",
+              "15,000"
+            ],
+            [
+              "15",
+              "17,000"
+            ],
+            [
+              "16",
+              "19,000"
+            ],
+            [
+              "17",
+              "20,000"
+            ],
+            [
+              "18",
+              "23,000"
+            ],
+            [
+              "19",
+              "25,000"
+            ],
+            [
+              "20",
+              "30,000"
+            ],
+            [
+              "21",
+              "32,000"
+            ],
+            [
+              "22",
+              "34,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "cogturret": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/cogturret/",
+      "name_ko": "코그 터렛",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/df89d82cfdce52cb3c85c9cf499b0560.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases with level and round.",
+        "Damage": "25 (Red cog) / 34 (Contact)",
+        "Level": "11-22"
+      },
+      "respawn_en": null,
+      "location_en": "Any field while the Robo Bear Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/robo-bear-challenge/"
+      ],
+      "spawn_ko": "로보곰 챌린지 전용. 진행 라운드에 따라 등장하는 몹과 체력이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "11",
+              "6,800"
+            ],
+            [
+              "12",
+              "7,800"
+            ],
+            [
+              "13",
+              "8,800"
+            ],
+            [
+              "14",
+              "9,800"
+            ],
+            [
+              "15",
+              "11,000"
+            ],
+            [
+              "16",
+              "12,200"
+            ],
+            [
+              "17",
+              "13,200"
+            ],
+            [
+              "18",
+              "14,200"
+            ],
+            [
+              "19",
+              "15,500"
+            ],
+            [
+              "20",
+              "17,000"
+            ],
+            [
+              "21",
+              "19,000"
+            ],
+            [
+              "22",
+              "20,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "festive-nymph": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/festive-nymph/",
+      "name_ko": "축제 대벌레 유충",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/5fbb762d06da385ca02ad81f69633c2f.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {},
+      "respawn_en": null,
+      "location_en": "",
+      "location_refs": [],
+      "spawn_ko": "비즈마스에 대벌레 이벤트 퀘스트 조건을 충족하면 챌린지 중 소환될 수 있어.",
+      "seasonal": true,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "50"
+            ],
+            [
+              "2",
+              "70"
+            ],
+            [
+              "3",
+              "110"
+            ],
+            [
+              "4",
+              "170"
+            ],
+            [
+              "5",
+              "250"
+            ],
+            [
+              "6",
+              "350"
+            ],
+            [
+              "7",
+              "470"
+            ],
+            [
+              "8",
+              "590"
+            ],
+            [
+              "9",
+              "730"
+            ],
+            [
+              "10",
+              "870"
+            ],
+            [
+              "11",
+              "1,050"
+            ],
+            [
+              "12",
+              "1,210"
+            ],
+            [
+              "13",
+              "1,410"
+            ],
+            [
+              "14",
+              "1,610"
+            ],
+            [
+              "15",
+              "1,810"
+            ],
+            [
+              "16",
+              "2,030"
+            ],
+            [
+              "17",
+              "2,270"
+            ],
+            [
+              "18",
+              "2,510"
+            ],
+            [
+              "19",
+              "2,770"
+            ],
+            [
+              "20",
+              "3,030"
+            ],
+            [
+              "21",
+              "3,270"
+            ],
+            [
+              "22",
+              "3,570"
+            ],
+            [
+              "23",
+              "3,870"
+            ],
+            [
+              "24",
+              "4,170"
+            ],
+            [
+              "25",
+              "4,490"
+            ],
+            [
+              "26",
+              "4,790"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Rewards can include",
+          "items_en": [
+            "Festive Nymph Blessing (Guaranteed)",
+            "Honey",
+            "Snowflakes",
+            "Gumdrops",
+            "Pineapples",
+            "Sunflower Seeds",
+            "Jelly Beans",
+            "Magic Beans (Rare)",
+            "Glitter (Rare)",
+            "Enzymes (Rare)",
+            "Oils (Rare)",
+            "Neonberries (Rare)",
+            "Glues (Rare)",
+            "Micro-Converters (Rare)",
+            "Field Dice (Rare)",
+            "Gingerbread Bears (Rare)",
+            "Star Jellies (Rare)",
+            "Paper Angels (Rare)",
+            "Pinecones (Rare)",
+            "Gold Eggs (Rare)",
+            "Night Bells (Very rare)",
+            "Diamond Eggs (Very rare)",
+            "Festive Beans (Extremely rare)",
+            "Star Treats (Extremely rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "fire-ant": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fire-ant/",
+      "name_ko": "불개미",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/b81e8c8e2c5020bf8f9f6f6d6afc853e.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "25 base; Increases by level",
+        "Damage": "30 (from flame trail) 40 (when touched)",
+        "Bond": "None",
+        "Honey": "None",
+        "Level": "1-16 (Varies with Wave)"
+      },
+      "respawn_en": null,
+      "location_en": "Ant Field while the Ant Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-challenge/"
+      ],
+      "spawn_ko": "개미 챌린지 전용. 출현하는 웨이브에 따라 레벨이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "25"
+            ],
+            [
+              "2",
+              "35"
+            ],
+            [
+              "3",
+              "45"
+            ],
+            [
+              "4",
+              "75"
+            ],
+            [
+              "5",
+              "105"
+            ],
+            [
+              "6",
+              "135"
+            ],
+            [
+              "7",
+              "165"
+            ],
+            [
+              "8",
+              "205"
+            ],
+            [
+              "9",
+              "245"
+            ],
+            [
+              "10",
+              "295"
+            ],
+            [
+              "11",
+              "335"
+            ],
+            [
+              "12",
+              "385"
+            ],
+            [
+              "13",
+              "435"
+            ],
+            [
+              "14",
+              "485"
+            ],
+            [
+              "15",
+              "545"
+            ],
+            [
+              "16",
+              "605"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "firefly": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/fireflies/",
+      "name_ko": "반딧불이",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/4e7bc167fe442c88f5a18cc960faa10f.webp"
+      },
+      "battle_points": {
+        "kind": "not_applicable"
+      },
+      "stats": {},
+      "respawn_en": null,
+      "location_en": "",
+      "location_refs": [],
+      "spawn_ko": "밤에 출현해서 여러 밭을 이동해.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    },
+    "flying-ant": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/flying-ant/",
+      "name_ko": "날개개미",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/5dba9f8b849dc8e303979ab907df25c8.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "? base; Increases by level",
+        "Damage": "40",
+        "Bond": "1",
+        "Honey": "None",
+        "Level": "1-16 (Varies with Wave)"
+      },
+      "respawn_en": null,
+      "location_en": "Ant Field while the Ant Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-challenge/"
+      ],
+      "spawn_ko": "개미 챌린지 전용. 출현하는 웨이브에 따라 레벨이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "?"
+            ],
+            [
+              "2",
+              "25"
+            ],
+            [
+              "3",
+              "30"
+            ],
+            [
+              "4",
+              "45"
+            ],
+            [
+              "5",
+              "60"
+            ],
+            [
+              "6",
+              "75"
+            ],
+            [
+              "7",
+              "90"
+            ],
+            [
+              "8",
+              "110"
+            ],
+            [
+              "9",
+              "130"
+            ],
+            [
+              "10",
+              "155"
+            ],
+            [
+              "11",
+              "175"
+            ],
+            [
+              "12",
+              "200"
+            ],
+            [
+              "13",
+              "225"
+            ],
+            [
+              "14",
+              "250"
+            ],
+            [
+              "15",
+              "280"
+            ],
+            [
+              "16",
+              "310"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "frog": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/frog/",
+      "name_ko": "개구리",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/57424aedf3185ef50039555c3c327bdc.webp"
+      },
+      "battle_points": {
+        "kind": "not_applicable"
+      },
+      "stats": {
+        "Health": "N/A",
+        "Damage": "Varies (only attacks mobs)",
+        "Bond": "N/A",
+        "Honey": "N/A",
+        "Level": "N/A"
+      },
+      "respawn_en": null,
+      "location_en": "All Fields",
+      "location_refs": [],
+      "spawn_ko": "올챙이벌 능력이나 Box-O-Frogs로 소환하는 아군이야.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    },
+    "giant-ant": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/giant-ant/",
+      "name_ko": "거대 개미",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/e2f20f333325ea34cb65893d1dced1c9.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "? base; Increase by level",
+        "Damage": "60",
+        "Bond": "3",
+        "Honey": "None",
+        "Level": "1-16 (Varies with Wave)"
+      },
+      "respawn_en": null,
+      "location_en": "Ant Field while the Ant Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-challenge/"
+      ],
+      "spawn_ko": "개미 챌린지 전용. 출현하는 웨이브에 따라 레벨이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health by Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "?"
+            ],
+            [
+              "2",
+              "500"
+            ],
+            [
+              "3",
+              "700"
+            ],
+            [
+              "4",
+              "1,000"
+            ],
+            [
+              "5",
+              "1,300"
+            ],
+            [
+              "6",
+              "1,800"
+            ],
+            [
+              "7",
+              "2,300"
+            ],
+            [
+              "8",
+              "2,800"
+            ],
+            [
+              "9",
+              "3,400"
+            ],
+            [
+              "10",
+              "4,100"
+            ],
+            [
+              "11",
+              "4,800"
+            ],
+            [
+              "12",
+              "5,600"
+            ],
+            [
+              "13",
+              "6,400"
+            ],
+            [
+              "14",
+              "7,200"
+            ],
+            [
+              "15",
+              "8,100"
+            ],
+            [
+              "16",
+              "9,100"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "golden-cogmower": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/golden-cogmower/",
+      "name_ko": "황금 코그 잔디깎이",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/c61280bb48d5e4b4bbbf6e2b7d9d65c6.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases with level and round.",
+        "Damage": "50-75",
+        "Level": "6-22"
+      },
+      "respawn_en": null,
+      "location_en": "Clover Field, Pineapple Patch, Pumpkin Patch or Mountain Top Field while the Robo Bear Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/clover-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/pineapple-patch/",
+        "https://beeswarmsimulatorwiki.com/wiki/pumpkin-patch/",
+        "https://beeswarmsimulatorwiki.com/wiki/mountain-top-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/robo-bear-challenge/"
+      ],
+      "spawn_ko": "로보곰 챌린지 전용. 진행 라운드에 따라 등장하는 몹과 체력이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "6",
+              "5,400"
+            ],
+            [
+              "7",
+              "6,400"
+            ],
+            [
+              "8",
+              "7,400"
+            ],
+            [
+              "9",
+              "8,400"
+            ],
+            [
+              "10",
+              "9,400"
+            ],
+            [
+              "11",
+              "11,000"
+            ],
+            [
+              "12",
+              "12,000"
+            ],
+            [
+              "13",
+              "13,400"
+            ],
+            [
+              "14",
+              "15,000"
+            ],
+            [
+              "15",
+              "17,000"
+            ],
+            [
+              "16",
+              "19,000"
+            ],
+            [
+              "17",
+              "20,000"
+            ],
+            [
+              "18",
+              "23,000"
+            ],
+            [
+              "19",
+              "25,000"
+            ],
+            [
+              "20",
+              "30,000"
+            ],
+            [
+              "21",
+              "32,000"
+            ],
+            [
+              "22",
+              "34,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "14-20 Cogs (Guaranteed)",
+            "Wavy Yellow Hive Skin (Unbelievably Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "mechsquito": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mechsquito/",
+      "name_ko": "기계 모기",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/d77216a123db35a74f275dbf4b79405d.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases with level and round.",
+        "Damage": "5 (laser) / 25 (when touched)",
+        "Level": "Varies with Robo Bear's Challenge level"
+      },
+      "respawn_en": null,
+      "location_en": "Anywhere (Including outside of fields) while the Robo Bear Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/robo-bear-challenge/"
+      ],
+      "spawn_ko": "로보곰 챌린지 전용. 진행 라운드에 따라 등장하는 몹과 체력이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "60"
+            ],
+            [
+              "2",
+              "120"
+            ],
+            [
+              "3",
+              "200"
+            ],
+            [
+              "4",
+              "250"
+            ],
+            [
+              "5",
+              "400"
+            ],
+            [
+              "6",
+              "600"
+            ],
+            [
+              "7",
+              "900"
+            ],
+            [
+              "8",
+              "1,100"
+            ],
+            [
+              "9",
+              "1,300"
+            ],
+            [
+              "10",
+              "1,500"
+            ],
+            [
+              "11",
+              "1,800"
+            ],
+            [
+              "12",
+              "2,000"
+            ],
+            [
+              "13",
+              "2,200"
+            ],
+            [
+              "14",
+              "2,500"
+            ],
+            [
+              "15",
+              "2,800"
+            ],
+            [
+              "16",
+              "3,000"
+            ],
+            [
+              "17",
+              "3,200"
+            ],
+            [
+              "18",
+              "3,400"
+            ],
+            [
+              "19",
+              "3,700"
+            ],
+            [
+              "20",
+              "4,000"
+            ],
+            [
+              "21",
+              "4,200"
+            ],
+            [
+              "22",
+              "4,400"
+            ],
+            [
+              "23",
+              "4,600"
+            ],
+            [
+              "24",
+              "4,800"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "mega-mechsquito": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/mega-mechsquito/",
+      "name_ko": "거대 기계 모기",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/e92f6b03acfc78bfaaa544f6978d3ea5.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {
+        "Health": "Increases with level and round.",
+        "Damage": "4 (Laser) / 30 (Contact)",
+        "Level": "13-22"
+      },
+      "respawn_en": null,
+      "location_en": "Any field while the Robo Bear Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/robo-bear-challenge/"
+      ],
+      "spawn_ko": "로보곰 챌린지 전용. 진행 라운드에 따라 등장하는 몹과 체력이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "13",
+              "7,000"
+            ],
+            [
+              "14",
+              "7,250"
+            ],
+            [
+              "15",
+              "7,500"
+            ],
+            [
+              "16",
+              "7,750"
+            ],
+            [
+              "17",
+              "8,000"
+            ],
+            [
+              "18",
+              "8,500"
+            ],
+            [
+              "19",
+              "9,000"
+            ],
+            [
+              "20",
+              "10,000"
+            ],
+            [
+              "21",
+              "11,000"
+            ],
+            [
+              "22",
+              "12,000"
+            ],
+            [
+              "23",
+              "13,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "puffshroom": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/puffshroom/",
+      "name_ko": "퍼프슈룸",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/bb9cf89afc2b94e8aecdc12f12d032d2.webp"
+      },
+      "battle_points": {
+        "kind": "not_applicable"
+      },
+      "stats": {},
+      "respawn_en": null,
+      "location_en": "",
+      "location_refs": [],
+      "spawn_ko": "매시 15분과 45분에 밭에서 자연 출현할 수 있고, 일부 완전히 자란 화분 수확으로도 등장해.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Guaranteed Drops",
+          "items_en": [
+            "Honey (Increased with Honey From Tokens and rarity)",
+            "Treats (Increments are based on the level)"
+          ]
+        },
+        {
+          "group_en": "Possible Drops",
+          "items_en": [
+            "Unique Instant Conversion",
+            "Pollen",
+            "Capacity",
+            "Honey from Tokens"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "party-cogmower": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-cogmower/",
+      "name_ko": "파티 코그 잔디깎이",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/6d5743677592cc943f7becdd61d86918.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "Varies with level",
+        "Damage": "TBA",
+        "Bond": "None",
+        "Honey": "Varies with level",
+        "Level": "1-28 (Varies with Cake Rank)"
+      },
+      "respawn_en": null,
+      "location_en": "Any fields except Coconut Field, Spider Field and Ant Field",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/coconut-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/spider-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/"
+      ],
+      "spawn_ko": "로보 파티 전용. 케이크 등급에 따라 레벨이 달라져.",
+      "seasonal": true,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "750"
+            ],
+            [
+              "2",
+              "1,100"
+            ],
+            [
+              "3",
+              "1,400"
+            ],
+            [
+              "4",
+              "2,000"
+            ],
+            [
+              "5",
+              "2,300"
+            ],
+            [
+              "6",
+              "2,700"
+            ],
+            [
+              "7",
+              "3,200"
+            ],
+            [
+              "8",
+              "3,700"
+            ],
+            [
+              "9",
+              "4,200"
+            ],
+            [
+              "10",
+              "4,700"
+            ],
+            [
+              "11",
+              "5,500"
+            ],
+            [
+              "12",
+              "6,000"
+            ],
+            [
+              "13",
+              "6,700"
+            ],
+            [
+              "14",
+              "7,500"
+            ],
+            [
+              "15",
+              "8,500"
+            ],
+            [
+              "16",
+              "9,500"
+            ],
+            [
+              "17",
+              "10,000"
+            ],
+            [
+              "18",
+              "11,500"
+            ],
+            [
+              "19",
+              "12,500"
+            ],
+            [
+              "20",
+              "15,000"
+            ],
+            [
+              "21",
+              "16,000"
+            ],
+            [
+              "22",
+              "17,000"
+            ],
+            [
+              "23",
+              "18,000"
+            ],
+            [
+              "24",
+              "19,000"
+            ],
+            [
+              "25",
+              "20,000"
+            ],
+            [
+              "26",
+              "20,500"
+            ],
+            [
+              "27",
+              "21,000"
+            ],
+            [
+              "28",
+              "21,500"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Honey (Guaranteed)",
+            "Robo Party Blessing",
+            "Gumdrops",
+            "Pink Balloon",
+            "Honeysuckle",
+            "Royal Jelly",
+            "Soft Wax",
+            "Hard Wax",
+            "Jelly Beans",
+            "Whirligig",
+            "Ticket",
+            "Ticket Planter (Very Rare)",
+            "Robo Pass",
+            "Mythic Egg (Extremely Rare)",
+            "Red Balloon (Extremely Rare)",
+            "White Balloon (Extremely Rare)",
+            "Black Balloon (Exceptionally Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "party-cogturret": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-cogturret/",
+      "name_ko": "파티 코그 터렛",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/36f28f9276ac9718acab379f5c0767ef.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Bond": "None",
+        "Honey": "Varies with level",
+        "Level": "5-27 (Varies with Cake Rank)"
+      },
+      "respawn_en": null,
+      "location_en": "Any field except the Coconut Field, Spider Field and Ant Field (While the Party is active)",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/coconut-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/spider-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/"
+      ],
+      "spawn_ko": "로보 파티 전용. 케이크 등급에 따라 레벨이 달라져.",
+      "seasonal": true,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "5",
+              "1,800"
+            ],
+            [
+              "6",
+              "2,300"
+            ],
+            [
+              "7",
+              "2,800"
+            ],
+            [
+              "8",
+              "3,300"
+            ],
+            [
+              "9",
+              "4,400"
+            ],
+            [
+              "10",
+              "5,700"
+            ],
+            [
+              "11",
+              "6,800"
+            ],
+            [
+              "12",
+              "7,800"
+            ],
+            [
+              "13",
+              "8,800"
+            ],
+            [
+              "14",
+              "9,800"
+            ],
+            [
+              "15",
+              "11,000"
+            ],
+            [
+              "16",
+              "12,200"
+            ],
+            [
+              "17",
+              "13,200"
+            ],
+            [
+              "18",
+              "14,200"
+            ],
+            [
+              "19",
+              "15,500"
+            ],
+            [
+              "20",
+              "17,000"
+            ],
+            [
+              "21",
+              "19,000"
+            ],
+            [
+              "22",
+              "20,000"
+            ],
+            [
+              "23",
+              "21,000"
+            ],
+            [
+              "24",
+              "23,000"
+            ],
+            [
+              "25",
+              "25,000"
+            ],
+            [
+              "26",
+              "25,500"
+            ],
+            [
+              "27",
+              "26,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Honey (Guaranteed)",
+            "Robo Party Blessing",
+            "Ticket",
+            "Gumdrops",
+            "Jelly Beans",
+            "Honeysuckle",
+            "Whirligig",
+            "Micro-Converter",
+            "Soft Wax",
+            "Pink Balloon (Uncommon)",
+            "Red Balloon (Rare)",
+            "Black Balloon (Exceptionally Rare)",
+            "Neonberry (Rare)",
+            "Ticket Planter (Very Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "party-mechsquito": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-mechsquito/",
+      "name_ko": "파티 기계 모기",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/cab412bb8871817f5368170e92ef4fdd.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "Varies with level",
+        "Damage": "?",
+        "Bond": "None",
+        "Honey": "Varies with Level",
+        "Level": "1-28 (Varies with Cake Rank)"
+      },
+      "respawn_en": null,
+      "location_en": "Any field except the Coconut Field, Spider Field and Ant Field (When Robo Party is active)",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/coconut-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/spider-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/"
+      ],
+      "spawn_ko": "로보 파티 전용. 케이크 등급에 따라 레벨이 달라져.",
+      "seasonal": true,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "60"
+            ],
+            [
+              "2",
+              "120"
+            ],
+            [
+              "3",
+              "200"
+            ],
+            [
+              "4",
+              "250"
+            ],
+            [
+              "5",
+              "400"
+            ],
+            [
+              "6",
+              "600"
+            ],
+            [
+              "7",
+              "900"
+            ],
+            [
+              "8",
+              "1,100"
+            ],
+            [
+              "9",
+              "1,300"
+            ],
+            [
+              "10",
+              "1,500"
+            ],
+            [
+              "11",
+              "1,800"
+            ],
+            [
+              "12",
+              "2,000"
+            ],
+            [
+              "13",
+              "2,200"
+            ],
+            [
+              "14",
+              "2,500"
+            ],
+            [
+              "15",
+              "2,800"
+            ],
+            [
+              "16",
+              "3,000"
+            ],
+            [
+              "17",
+              "3,200"
+            ],
+            [
+              "18",
+              "3,400"
+            ],
+            [
+              "19",
+              "3,700"
+            ],
+            [
+              "20",
+              "4,000"
+            ],
+            [
+              "21",
+              "4,200"
+            ],
+            [
+              "22",
+              "4,400"
+            ],
+            [
+              "23",
+              "4,600"
+            ],
+            [
+              "24",
+              "4,800"
+            ],
+            [
+              "25",
+              "5,000"
+            ],
+            [
+              "26",
+              "5,200"
+            ],
+            [
+              "27",
+              "5,400"
+            ],
+            [
+              "28",
+              "5,600"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Honey (Guaranteed)",
+            "Gumdrops",
+            "Honeysuckle",
+            "Pink Balloon (Uncommon)",
+            "Royal Jelly",
+            "Micro-Converter",
+            "Soft Wax",
+            "Hard Wax (Rare)",
+            "White Balloon (Very Rare)",
+            "Robo Pass (Rare)",
+            "Ticket Planter (Very Rare)",
+            "Whirligigs",
+            "Neonberry",
+            "Mythic Egg (Extremely Rare)",
+            "Star Egg (Exceptionally Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "party-mega-mechsquito": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/party-mega-mechsquito/",
+      "name_ko": "파티 거대 기계 모기",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/171d7a7100095095a2dfb7e6862dc7c8.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "Varies with Level",
+        "Damage": "TBA",
+        "Bond": "None",
+        "Honey": "Varies with Level",
+        "Level": "11-27 (Varies with Cake Rank)"
+      },
+      "respawn_en": null,
+      "location_en": "Any field except the Coconut Field and Ant Field while the Robo Party is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/coconut-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/robo-party-cake/"
+      ],
+      "spawn_ko": "로보 파티 전용. 케이크 등급에 따라 레벨이 달라져.",
+      "seasonal": true,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "11",
+              "6,500"
+            ],
+            [
+              "12",
+              "6,750"
+            ],
+            [
+              "13",
+              "7,000"
+            ],
+            [
+              "14",
+              "7,250"
+            ],
+            [
+              "15",
+              "7,500"
+            ],
+            [
+              "16",
+              "7,750"
+            ],
+            [
+              "17",
+              "8,000"
+            ],
+            [
+              "18",
+              "8,500"
+            ],
+            [
+              "19",
+              "9,000"
+            ],
+            [
+              "20",
+              "10,000"
+            ],
+            [
+              "21",
+              "11,000"
+            ],
+            [
+              "22",
+              "12,000"
+            ],
+            [
+              "23",
+              "13,000"
+            ],
+            [
+              "24",
+              "14,000"
+            ],
+            [
+              "25",
+              "15,000"
+            ],
+            [
+              "26",
+              "16,000"
+            ],
+            [
+              "27",
+              "17,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Honey (Guaranteed)",
+            "Royal Jelly",
+            "Gumdrops",
+            "Micro-Converter",
+            "Robo Party Blessing",
+            "Pink Balloon (Uncommon)",
+            "Red Balloon (Rare)",
+            "Honeysuckle",
+            "Hard Wax",
+            "Party Robo Bear Sticker (Unbelievably Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "regular-ant": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/ant/",
+      "name_ko": "일반 개미",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/703e658451b43f21e714f1c3ce4938ca.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "25 base; Increases by level",
+        "Damage": "40",
+        "Bond": "None",
+        "Honey": "None",
+        "Level": "1-16 (Varies with Wave)"
+      },
+      "respawn_en": null,
+      "location_en": "Ant Field while the Ant Challenge is active.",
+      "location_refs": [
+        "https://beeswarmsimulatorwiki.com/wiki/ant-field/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-challenge/"
+      ],
+      "spawn_ko": "개미 챌린지 전용. 출현하는 웨이브에 따라 레벨이 달라져.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "25"
+            ],
+            [
+              "2",
+              "35"
+            ],
+            [
+              "3",
+              "45"
+            ],
+            [
+              "4",
+              "75"
+            ],
+            [
+              "5",
+              "105"
+            ],
+            [
+              "6",
+              "135"
+            ],
+            [
+              "7",
+              "165"
+            ],
+            [
+              "8",
+              "205"
+            ],
+            [
+              "9",
+              "245"
+            ],
+            [
+              "10",
+              "295"
+            ],
+            [
+              "11",
+              "335"
+            ],
+            [
+              "12",
+              "385"
+            ],
+            [
+              "13",
+              "435"
+            ],
+            [
+              "14",
+              "485"
+            ],
+            [
+              "15",
+              "545"
+            ],
+            [
+              "16",
+              "605"
+            ]
+          ]
+        }
+      ],
+      "drops": [],
+      "notes_ko": null
+    },
+    "stick-nymph": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/stick-nymph/",
+      "name_ko": "대벌레 유충",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/5add0d36ea72b83f8e736f2ffb23dee8.webp"
+      },
+      "battle_points": {
+        "kind": "unverified"
+      },
+      "stats": {},
+      "respawn_en": null,
+      "location_en": "",
+      "location_refs": [],
+      "spawn_ko": "대벌레 챌린지 중 대벌레가 소환해.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "50"
+            ],
+            [
+              "2",
+              "70"
+            ],
+            [
+              "3",
+              "110"
+            ],
+            [
+              "4",
+              "170"
+            ],
+            [
+              "5",
+              "250"
+            ],
+            [
+              "6",
+              "350"
+            ],
+            [
+              "7",
+              "470"
+            ],
+            [
+              "8",
+              "590"
+            ],
+            [
+              "9",
+              "730"
+            ],
+            [
+              "10",
+              "870"
+            ],
+            [
+              "11",
+              "1,050"
+            ],
+            [
+              "12",
+              "1,210"
+            ],
+            [
+              "13",
+              "1,410"
+            ],
+            [
+              "14",
+              "1,610"
+            ],
+            [
+              "15",
+              "1,810"
+            ],
+            [
+              "16",
+              "2,030"
+            ],
+            [
+              "17",
+              "2,270"
+            ],
+            [
+              "18",
+              "2,510"
+            ],
+            [
+              "19",
+              "2,770"
+            ],
+            [
+              "20",
+              "3,030"
+            ],
+            [
+              "21",
+              "3,270"
+            ],
+            [
+              "22",
+              "3,570"
+            ],
+            [
+              "23",
+              "3,870"
+            ],
+            [
+              "24",
+              "4,170"
+            ],
+            [
+              "25",
+              "4,490"
+            ],
+            [
+              "26",
+              "4,790"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Honey calculated by the formula 200x, with x being the stick nymph's level",
+            "Gumdrops",
+            "Pineapples",
+            "Sunflower Seeds",
+            "Treats",
+            "Royal Jelly",
+            "Oil (Rare)",
+            "Magic Bean (Rare)",
+            "Enzymes (Rare)",
+            "Star Jellies (Very Rare)",
+            "Walking Stick Nymph Sticker (Extremely Rare)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "zombie": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/zombie/",
+      "name_ko": "좀비",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/2dcc78d3a870ec26029c90599ad4038b.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "80 base; Increases by level",
+        "Damage": "?",
+        "Bond": "None",
+        "Honey": "None",
+        "Level": "1-30 (Varies by round)"
+      },
+      "respawn_en": "N/A",
+      "location_en": "Retro Swarm Challenge",
+      "location_refs": [],
+      "spawn_ko": "레트로 스웜 챌린지 전용.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "50"
+            ],
+            [
+              "2",
+              "150"
+            ],
+            [
+              "3",
+              "200"
+            ],
+            [
+              "4",
+              "250"
+            ],
+            [
+              "5",
+              "300"
+            ],
+            [
+              "6",
+              "350"
+            ],
+            [
+              "7",
+              "400"
+            ],
+            [
+              "8",
+              "500"
+            ],
+            [
+              "9",
+              "600"
+            ],
+            [
+              "10",
+              "700"
+            ],
+            [
+              "11",
+              "900"
+            ],
+            [
+              "12",
+              "1,000"
+            ],
+            [
+              "13",
+              "1,100"
+            ],
+            [
+              "14",
+              "1,300"
+            ],
+            [
+              "15",
+              "1,500"
+            ],
+            [
+              "16",
+              "1,800"
+            ],
+            [
+              "17",
+              "2,500"
+            ],
+            [
+              "18",
+              "3,000"
+            ],
+            [
+              "19",
+              "5,000"
+            ],
+            [
+              "20",
+              "7,000"
+            ],
+            [
+              "21",
+              "9,000"
+            ],
+            [
+              "22",
+              "11,000"
+            ],
+            [
+              "23",
+              "12,000"
+            ],
+            [
+              "24",
+              "14,000"
+            ],
+            [
+              "25",
+              "15,000"
+            ],
+            [
+              "26",
+              "16,500"
+            ],
+            [
+              "27",
+              "17,000"
+            ],
+            [
+              "28",
+              "18,000"
+            ],
+            [
+              "29",
+              "20,000"
+            ],
+            [
+              "30",
+              "25,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Bricks"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "slime": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/slime/",
+      "name_ko": "슬라임",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/87291ca6b8e7c1b3a7292f0054b3bf29.webp"
+      },
+      "battle_points": {
+        "kind": "none"
+      },
+      "stats": {
+        "Health": "100 base; Increases by level",
+        "Damage": "?",
+        "Bond": "None",
+        "Honey": "None",
+        "Level": "1-30 (Increases by round)"
+      },
+      "respawn_en": "N/A",
+      "location_en": "Retro Swarm Challenge",
+      "location_refs": [],
+      "spawn_ko": "레트로 스웜 챌린지 전용.",
+      "seasonal": false,
+      "tables": [
+        {
+          "heading_en": "Health per Level",
+          "columns_en": [
+            "Level",
+            "Health"
+          ],
+          "rows": [
+            [
+              "1",
+              "100"
+            ],
+            [
+              "2",
+              "200"
+            ],
+            [
+              "3",
+              "300"
+            ],
+            [
+              "4",
+              "400"
+            ],
+            [
+              "5",
+              "500"
+            ],
+            [
+              "6",
+              "600"
+            ],
+            [
+              "7",
+              "700"
+            ],
+            [
+              "8",
+              "800"
+            ],
+            [
+              "9",
+              "900"
+            ],
+            [
+              "10",
+              "1,000"
+            ],
+            [
+              "11",
+              "1,250"
+            ],
+            [
+              "12",
+              "1,500"
+            ],
+            [
+              "13",
+              "1,750"
+            ],
+            [
+              "14",
+              "2,000"
+            ],
+            [
+              "15",
+              "2,500"
+            ],
+            [
+              "16",
+              "?"
+            ],
+            [
+              "17",
+              "4000"
+            ],
+            [
+              "18",
+              "6,000?"
+            ],
+            [
+              "19",
+              "9,000"
+            ],
+            [
+              "20",
+              "10,000"
+            ],
+            [
+              "21",
+              "12,000"
+            ],
+            [
+              "22",
+              "14,000"
+            ],
+            [
+              "23",
+              "16,000"
+            ],
+            [
+              "24",
+              "18,000"
+            ],
+            [
+              "25",
+              "20,000"
+            ],
+            [
+              "26",
+              "17,500"
+            ],
+            [
+              "27",
+              "20,000"
+            ],
+            [
+              "28",
+              "22,500"
+            ],
+            [
+              "29",
+              "?"
+            ],
+            [
+              "30",
+              "30,000"
+            ]
+          ]
+        }
+      ],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Bricks"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "brick-bloom": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/brick-bloom/",
+      "name_ko": "벽돌 블룸",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/893af3249333b5e444228535ec2510f4.webp"
+      },
+      "battle_points": {
+        "kind": "not_applicable"
+      },
+      "stats": {},
+      "respawn_en": null,
+      "location_en": "",
+      "location_refs": [],
+      "spawn_ko": "레트로 스웜 챌린지의 벽돌 밭에서 꽃가루를 캐서 터뜨릴 수 있어.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [
+        {
+          "group_en": "Possible",
+          "items_en": [
+            "Bricks",
+            "Snowflakes (Beesmas only)"
+          ]
+        }
+      ],
+      "notes_ko": null
+    },
+    "bloom": {
+      "source_url": "https://beeswarmsimulatorwiki.com/wiki/bloom/",
+      "name_ko": "블룸",
+      "image": {
+        "url": "https://wikiassets.net/roblox-bss-b41783/images/237dab90948c71d41c9cc9103de5164c.webp"
+      },
+      "battle_points": {
+        "kind": "not_applicable"
+      },
+      "stats": {},
+      "respawn_en": null,
+      "location_en": "",
+      "location_refs": [],
+      "spawn_ko": "밭에 자연 출현하거나 Bloom Shaker로 키울 수 있어. 범위 안에서 꽃가루를 캐면 꽃잎이 흩어져.",
+      "seasonal": false,
+      "tables": [],
+      "drops": [],
+      "notes_ko": null
+    }
+  }
+}

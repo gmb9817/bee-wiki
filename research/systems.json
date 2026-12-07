@@ -1,0 +1,216 @@
+{
+  "topics": [
+    {
+      "id": "pollen-and-honey",
+      "name_ko": "꽃가루와 꿀",
+      "summary_ko": "채집 · 가방 · 변환",
+      "aliases": [
+        "Pollen",
+        "Honey",
+        "Instant Conversion"
+      ],
+      "sections": [
+        [
+          "채집",
+          "도구, 벌, 능력 토큰으로 흰색·빨강·파랑 꽃가루를 모아. 밭마다 꽃의 색상 구성과 꽃 단계가 다르고, 특정 색 꽃가루 버프는 해당 색을 캘 때 적용돼."
+        ],
+        [
+          "변환",
+          "가방에 모인 꽃가루는 벌집에서 꿀로 바꿀 수 있어. 즉시 변환이 적용되는 분량은 채집할 때 바로 꿀이 돼. 변환율은 변환에 걸리는 시간에, Honey Per Pollen은 꽃가루당 받는 꿀에 영향을 줘."
+        ],
+        [
+          "Goo",
+          "Goo가 묻은 꽃을 캐면 꽃가루와 함께 보너스 꿀을 받고 Goo 수집 목표도 진행돼. 검드롭이나 구미벌 능력으로 Goo를 깔 수 있어."
+        ]
+      ],
+      "links": [
+        "fields",
+        "bees",
+        "gear"
+      ],
+      "source_urls": [
+        "https://beeswarmsimulatorwiki.com/wiki/pollen/",
+        "https://beeswarmsimulatorwiki.com/wiki/honey/",
+        "https://beeswarmsimulatorwiki.com/wiki/goo/"
+      ]
+    },
+    {
+      "id": "hive-and-bees",
+      "name_ko": "벌집과 성장",
+      "summary_ko": "벌 슬롯 · 유대감 · 영재",
+      "aliases": [
+        "Hive",
+        "Bond",
+        "Gifted Bee",
+        "벌 슬롯"
+      ],
+      "sections": [
+        [
+          "벌집 슬롯",
+          "벌집에 알을 넣어 부화시키고 로얄젤리 등으로 벌 종류를 바꿀 수 있어. 처음부터 주어진 칸은 25개고, 마운틴탑 상점에서 추가 칸을 살 수 있어."
+        ],
+        [
+          "유대감과 레벨",
+          "간식과 전투 등으로 유대감이 쌓이면 벌 레벨이 올라가. 벌과 몹의 레벨 차이가 명중률에 영향을 주므로 채집과 전투에서 레벨의 역할이 달라."
+        ],
+        [
+          "영재 벌",
+          "영재 벌은 종류별로 벌집 보너스를 줘. 같은 종류의 영재 벌을 여러 마리 넣어도 해당 벌집 보너스는 한 번만 적용돼."
+        ]
+      ],
+      "links": [
+        "bees",
+        "gear/beequips",
+        "mobs"
+      ],
+      "source_urls": [
+        "https://beeswarmsimulatorwiki.com/wiki/bees/",
+        "https://beeswarmsimulatorwiki.com/wiki/bond/",
+        "https://beeswarmsimulatorwiki.com/wiki/mobs/"
+      ]
+    },
+    {
+      "id": "combat-and-rewards",
+      "name_ko": "전투와 처치 보상",
+      "summary_ko": "출현 조건 · 전투 점수 · 드롭",
+      "aliases": [
+        "Combat",
+        "Battle Points",
+        "전투 뱃지"
+      ],
+      "sections": [
+        [
+          "출현 조건",
+          "밭을 지키는 몹은 처치 일정 시간 뒤 재등장해. 유랑 몹과 보스는 밤, 소환, 던전 입장 등 별도 조건이 있고, 챌린지 전용 몹은 진행 중에 등장해."
+        ],
+        [
+          "전투 점수",
+          "전투 점수는 전투 뱃지의 누적 수치야. 대벌레 챌린지에서 받는 점수와 개미 챌린지의 점수는 각 챌린지의 보상에 쓰이는 별도 점수야."
+        ],
+        [
+          "보상",
+          "몹 상세에서 처치 점수, 확정 보상, 확률 드롭, 첫 처치나 누적 처치 보상을 확인해. 진딧물처럼 같은 종류 안에서도 변종에 따라 점수가 달라지는 경우가 있어."
+        ]
+      ],
+      "links": [
+        "mobs",
+        "gear/badges/battle",
+        "mobs/stick-bug-challenge",
+        "mobs/commando-chick"
+      ],
+      "source_urls": [
+        "https://beeswarmsimulatorwiki.com/wiki/mobs/",
+        "https://beeswarmsimulatorwiki.com/wiki/badges/",
+        "https://beeswarmsimulatorwiki.com/wiki/stick-bug-challenge/",
+        "https://beeswarmsimulatorwiki.com/wiki/ant-challenge/"
+      ]
+    },
+    {
+      "id": "equipment-and-crafting",
+      "name_ko": "장비와 제작",
+      "summary_ko": "구매 비용 · 블렌더 · 비큅",
+      "aliases": [
+        "Equipment",
+        "Blender",
+        "Beequip"
+      ],
+      "sections": [
+        [
+          "종류별 장비",
+          "도구는 직접 채집에, 가방은 수용량에 영향을 줘. 마스크나 기타 장비에는 꽃가루, 벌 능력, 방어와 관련된 보너스나 패시브가 붙을 수 있어."
+        ],
+        [
+          "블렌더",
+          "배지 길드에서 재료를 제작할 수 있어. 제작을 종료하면 완성품을 받고, 아직 완성하지 않은 물량은 재료로 돌아와. 레시피 표는 결과물 하나를 기준으로 해."
+        ],
+        [
+          "비큅",
+          "비큅은 벌에 장착하는 장비야. 최소 레벨과 허용되는 벌 종류가 다르고, 같은 비큅도 실제 옵션이 다를 수 있어."
+        ]
+      ],
+      "links": [
+        "gear",
+        "gear/blender",
+        "gear/beequips",
+        "gear/badges"
+      ],
+      "source_urls": [
+        "https://beeswarmsimulatorwiki.com/wiki/items/",
+        "https://beeswarmsimulatorwiki.com/wiki/blender/",
+        "https://beeswarmsimulatorwiki.com/wiki/beequip/"
+      ]
+    },
+    {
+      "id": "fields-and-planters",
+      "name_ko": "밭과 화분",
+      "summary_ko": "꽃 구성 · 넥타 · 수확",
+      "aliases": [
+        "Fields",
+        "Planters",
+        "Nectar"
+      ],
+      "sections": [
+        [
+          "밭 선택",
+          "밭마다 입장 조건, 꽃 색 비율, 채집 토큰과 출현 몹이 달라. 꽃의 정확한 배치는 서버마다 달라질 수 있어."
+        ],
+        [
+          "화분 수확",
+          "화분은 밭에 심어 성장시키고 수확해. 화분과 밭 조합에 따라 성장 보너스, 넥타 종류와 드롭이 달라질 수 있어."
+        ],
+        [
+          "확정 드롭",
+          "특정 화분과 밭 조합은 보상을 보장해. 확정 드롭에도 재수확 쿨타임이나 연속 수확 조건이 붙을 수 있어."
+        ]
+      ],
+      "links": [
+        "fields",
+        "fields/bloom",
+        "planters",
+        "planters/nectar",
+        "planters/drops"
+      ],
+      "source_urls": [
+        "https://beeswarmsimulatorwiki.com/wiki/fields/",
+        "https://beeswarmsimulatorwiki.com/wiki/planter/",
+        "https://beeswarmsimulatorwiki.com/wiki/nectar/"
+      ]
+    },
+    {
+      "id": "quests-and-access",
+      "name_ko": "퀘스트와 지역 해금",
+      "summary_ko": "NPC · 반복 보상 · 입장 조건",
+      "aliases": [
+        "Quest",
+        "NPC",
+        "Gate",
+        "지역 해금"
+      ],
+      "sections": [
+        [
+          "퀘스트 종류",
+          "NPC별 퀘스트는 순서대로 진행하는 퀘스트와 반복 퀘스트로 나뉘어. 예전 이벤트 목표와 보상은 시즌 기록에서 찾을 수 있어."
+        ],
+        [
+          "지역과 상점",
+          "일반 구역의 문은 벌 수를 요구해. 색별 본부는 발견한 벌 종류 수를, 일부 상점은 뱃지 조건을 확인해."
+        ],
+        [
+          "퀘스트 보상",
+          "같은 제작 재료나 알도 여러 퀘스트와 몹에서 얻을 수 있어. 밭·몹 상세의 관련 퀘스트를 열면 그곳에서 진행할 수 있는 목표를 모아 볼 수 있어."
+        ]
+      ],
+      "links": [
+        "quests",
+        "quests/archive",
+        "gear/badges",
+        "gear"
+      ],
+      "source_urls": [
+        "https://beeswarmsimulatorwiki.com/wiki/black-bear/",
+        "https://beeswarmsimulatorwiki.com/wiki/fields/",
+        "https://beeswarmsimulatorwiki.com/wiki/badges/"
+      ]
+    }
+  ]
+}
