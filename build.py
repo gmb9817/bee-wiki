@@ -298,7 +298,12 @@ class Wiki:
         search_path = page.relative(self.pages["search"].path)
         image = page.relative("bee-swarm.jpg")
         title = f"{page.title} · 벌심 위키" if page.route else "벌심 위키"
-        heading = f'<h1 class="visually-hidden">{h(page.title)}</h1>' if page.route else '<h1 class="home-title">벌심 위키입니다</h1>'
+        if page.route:
+            heading = f'<h1 class="visually-hidden">{h(page.title)}</h1>'
+        else:
+            heading = ('<div class="home-heading"><h1 class="home-title">벌심 위키입니다</h1>'
+                       f'<a class="play-link" href="{GAME}" aria-label="Roblox에서 벌떼 시뮬레이터 플레이">'
+                       '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13L18 12z"/></svg>플레이</a></div>')
         return f'''<!doctype html>
 <html lang="ko">
 <head>
