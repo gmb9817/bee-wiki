@@ -2,6 +2,7 @@
 
 from collections import Counter, defaultdict
 from dataclasses import dataclass
+from hashlib import sha256
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -229,6 +230,8 @@ class Wiki:
         self.entities = {}
         self.source_routes = {}
         self.icons = (ASSETS / "icons.inc").read_text(encoding="utf-8")
+        css_bytes = (ASSETS / "wiki.css").read_text(encoding="utf-8").encode("utf-8")
+        self.stylesheet_url = "assets/wiki.css?v=" + sha256(css_bytes).hexdigest()[:12]
 
     def add(self, route, title, section, **kwargs):
         if route in self.pages:
@@ -290,7 +293,7 @@ class Wiki:
             active = ' aria-current="page"' if page.route == route else ' aria-current="location"' if route and page.section == route else ""
             href = page.relative(self.pages[route].path)
             nav.append(f'<a href="{h(href)}"{active}>{icon(icon_id)}{h(label)}</a>')
-        css = page.relative("assets/wiki.css")
+        css = page.relative(self.stylesheet_url)
         js = page.relative("assets/wiki.js")
         index = page.relative("assets/search-index.js")
         search_script = f'<script defer src="{index}"></script>' if page.route == "search" else ""
@@ -303,7 +306,7 @@ class Wiki:
         else:
             heading = ('<div class="home-heading"><h1 class="home-title">벌심 위키입니다</h1>'
                        f'<a class="play-link" href="{GAME}" aria-label="Roblox에서 벌떼 시뮬레이터 플레이">'
-                       '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13L18 12z"/></svg></a></div>')
+                       '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4v16L20 12z"/></svg></a></div>')
         return f'''<!doctype html>
 <html lang="ko">
 <head>

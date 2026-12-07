@@ -33,7 +33,7 @@
     .home-title{font-size:clamp(24px,3vw,30px);line-height:1.35;font-weight:800;margin:0;letter-spacing:-.035em}
     .play-link{display:inline-grid;place-items:center;inline-size:clamp(108px,19vw,230px);min-block-size:44px;border-radius:10px;background:#5558df;color:#fff}
     .play-link:hover{background:#4548c7}
-    .play-link svg{width:26px;height:26px;fill:currentColor;stroke-linejoin:round}
+    .play-link svg{width:32px;height:32px;fill:currentColor;stroke-linejoin:round}
     .community-list svg{margin-inline-start:auto}
     .side{background:var(--rail);border-right:1px solid var(--rail-line);padding:28px 22px;min-width:0}
     .side-inner{position:sticky;top:28px}
