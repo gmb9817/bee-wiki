@@ -98,6 +98,13 @@
       const category = document.createElement('small');
       link.href = '../' + entry.path;
       name.textContent = entry.title;
+      if (entry.path.startsWith('bees/') && entry.english && entry.english !== entry.title) {
+        const english = document.createElement('small');
+        english.className = 'result-english';
+        english.lang = 'en';
+        english.textContent = entry.english;
+        name.append(' ', english);
+      }
       category.textContent = entry.section;
       link.append(name, category);
       row.append(link);

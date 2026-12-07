@@ -341,7 +341,11 @@ def facts(entries):
 
 def source_block(*urls):
     urls = list(dict.fromkeys(u for u in urls if u and attr_url(u)))
-    links = [f'<a href="{attr_url(url)}">{h(urlsplit(url).path.rstrip("/").split("/")[-1].replace("-", " ").title() or urlsplit(url).netloc)}</a>' for url in urls]
+    links = []
+    for url in urls:
+        host = urlsplit(url).hostname
+        label = "나무위키 한국어 이름" if host == "www.namu.moe" else urlsplit(url).path.rstrip("/").split("/")[-1].replace("-", " ").title() or host
+        links.append(f'<a href="{attr_url(url)}">{h(label)}</a>')
     return f'<p class="source-line">자료 출처 {" · ".join(links)}</p>' if links else ""
 
 
@@ -542,22 +546,24 @@ def add_quests(wiki, npcs, history):
     overview.body = wiki.directory("퀘스트 NPC", [("", npc_rows)]) + section("시즌 기록", pills([wiki.link(overview, archive.route, f"시즌·과거 퀘스트 {len(history)}개")]))
 
 
-def add_bees(wiki, bees):
+def add_bees(wiki, directory):
     overview = wiki.pages["bees"]
     grouped = defaultdict(list)
-    for record in bees:
+    for record in directory["bees"]:
         page = wiki.pages[f'bees/{record["id"]}']
         rarity = RARITY.get(record["rarity"], record["rarity"])
         color = COLOR.get(record["color"], record["color"])
         grouped[rarity].append(wiki.row(overview, page.route, color, f'{rarity} {color} {page.keywords}'))
         stat_labels = {"energy": "에너지", "speed": "이동 속도", "attack": "기본 공격력", "gather_amount": "채집량",
                        "gather_time": "채집 간격", "convert_amount": "변환량", "convert_time": "변환 간격", "other": "기타"}
-        stats = facts((stat_labels.get(key, key), h(number(value))) for key, value in record["stats"].items() if value not in ("-", "—"))
+        stats = facts([("이름", f'{h(page.title)} <small lang="en">{h(page.english)}</small>')] +
+                      [(stat_labels.get(key, key), h(number(value))) for key, value in record["stats"].items() if value not in ("-", "—")])
         bonus = facts([(label, h(localize(record.get(key, [])))) for label, key in
                        (("영재 벌집 보너스", "gifted_bonus"), ("능력 토큰", "ability_tokens"), ("패시브", "passives"))])
         fields = facts([("좋아하는 밭", h(localize(record.get("likes", [])))), ("싫어하는 밭", h(localize(record.get("dislikes", []))))])
         discrepancy = '<p class="notice">기본 공격력은 자료마다 8과 9로 달라. 아래 값은 벌 전체 표 기준이야.</p>' if record["id"] == "vicious-bee" else ""
-        page.body = discrepancy + section("기본 능력치", stats) + section("능력과 영재 효과", bonus) + section("선호 밭", fields) + source_block(record["source_url"], WIKI+"bees/")
+        name_source = directory["name_ko_sources"][record["rarity"]]
+        page.body = discrepancy + section("기본 능력치", stats) + section("능력과 영재 효과", bonus) + section("선호 밭", fields) + source_block(record["source_url"], WIKI+"bees/", name_source)
     directory_page(wiki, overview, "벌 목록", grouped.items())
 
 
@@ -741,7 +747,7 @@ def register_entities(wiki, quests, bees, gear, fields, planters):
         name = record["name_en"]
         text = " ".join(localize(record.get(k, [])) for k in ("gifted_bonus", "ability_tokens", "passives"))
         page = wiki.add(f'bees/{record["id"]}', record.get("name_ko", name), "bees", english=name,
-                        aliases=SEARCH_ALIASES.get(name, ()), keywords=text,
+                        aliases=SEARCH_ALIASES.get(name, ()) + tuple(record.get("aliases_ko", [])), keywords=text,
                         subtitle=f'{RARITY.get(record["rarity"], record["rarity"])} · {COLOR.get(record["color"], record["color"])}')
         wiki.entity(page, record["source_url"])
     for record in gear["items"]:
@@ -851,13 +857,14 @@ def main():
                  '<a href="https://creativecommons.org/licenses/by-sa/4.0/">위키 자료 라이선스 CC BY-SA 4.0</a>']))
     add_special(wiki)
     quests = load("quests")["npcs"]
-    bees = load("bees")["bees"]
+    bee_directory = load("bees")
+    bees = bee_directory["bees"]
     fields = load("fields-bosses")
     gear = load("gear-items")
     planters = load("planters-nectar")
     register_entities(wiki, quests, bees, gear, fields, planters)
     add_quests(wiki, quests, load("quest-archive")["quests"])
-    add_bees(wiki, bees)
+    add_bees(wiki, bee_directory)
     add_gear(wiki, gear["items"], gear["beequips"], gear["blender_recipes"], gear["badges"], gear["beequip_tables"])
     add_fields(wiki, fields, planters["nectar"])
     add_planters(wiki, planters)

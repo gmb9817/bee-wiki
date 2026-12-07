@@ -60,7 +60,8 @@
         "Pumpkin Patch"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6f047636d868d19273426eceb7330cb8.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6f047636d868d19273426eceb7330cb8.webp",
+      "name_ko": "폭탄 벌"
     },
     {
       "id": "brave-bee",
@@ -88,7 +89,8 @@
         "Dandelion Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/41358027013dbb8da93a77253df7a1b1.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/41358027013dbb8da93a77253df7a1b1.webp",
+      "name_ko": "용감한 벌"
     },
     {
       "id": "bumble-bee",
@@ -120,7 +122,8 @@
         "Mushroom Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/714eae1f890853060f2ddf1f5d6a13b3.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/714eae1f890853060f2ddf1f5d6a13b3.webp",
+      "name_ko": "호박벌"
     },
     {
       "id": "cool-bee",
@@ -151,7 +154,8 @@
         "Strawberry Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/36dc1baa421c981ab64018874e216573.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/36dc1baa421c981ab64018874e216573.webp",
+      "name_ko": "쿨한 벌"
     },
     {
       "id": "hasty-bee",
@@ -183,7 +187,11 @@
         "Stump Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/hasty-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/888cabf33a7ab17552a42d7aade63260.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/888cabf33a7ab17552a42d7aade63260.webp",
+      "name_ko": "바쁜 벌",
+      "aliases_ko": [
+        "성급한 벌"
+      ]
     },
     {
       "id": "looker-bee",
@@ -214,7 +222,8 @@
         "Sunflower Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2d8f3d94b61006ddfe8192251d1a9dd9.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2d8f3d94b61006ddfe8192251d1a9dd9.webp",
+      "name_ko": "관찰자 벌"
     },
     {
       "id": "rad-bee",
@@ -245,7 +254,8 @@
         "Pine Tree Forest"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/864b102a9c151d7b48e5174b504680b8.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/864b102a9c151d7b48e5174b504680b8.webp",
+      "name_ko": "멋쟁이 벌"
     },
     {
       "id": "rascal-bee",
@@ -308,7 +318,8 @@
         "Rose Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6255f59cf385579754c9fce3b7bd8eaa.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6255f59cf385579754c9fce3b7bd8eaa.webp",
+      "name_ko": "고집쟁이 벌"
     },
     {
       "id": "bubble-bee",
@@ -342,7 +353,12 @@
         "Strawberry Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bubble-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2512fb9482d8c13e9dc595be780d1fc0.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2512fb9482d8c13e9dc595be780d1fc0.webp",
+      "name_ko": "물방울 벌",
+      "aliases_ko": [
+        "방울 벌",
+        "버블비"
+      ]
     },
     {
       "id": "bucko-bee",
@@ -375,7 +391,13 @@
         "Strawberry Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/bucko-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6513711a5baa64f84f2ab43950b3194e.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/6513711a5baa64f84f2ab43950b3194e.webp",
+      "name_ko": "벅코 벌",
+      "aliases_ko": [
+        "버코 벌",
+        "버코비",
+        "벅코비"
+      ]
     },
     {
       "id": "commander-bee",
@@ -407,7 +429,11 @@
         "Dandelion Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/commander-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/636b3cdad15888afac4ea1c15f8f30c2.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/636b3cdad15888afac4ea1c15f8f30c2.webp",
+      "name_ko": "지휘관 벌",
+      "aliases_ko": [
+        "사령관 벌"
+      ]
     },
     {
       "id": "demo-bee",
@@ -438,7 +464,11 @@
         "Rose Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/demo-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ddb23ec944609e362566423eb9768167.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ddb23ec944609e362566423eb9768167.webp",
+      "name_ko": "폭파 벌",
+      "aliases_ko": [
+        "데모 벌"
+      ]
     },
     {
       "id": "exhausted-bee",
@@ -471,7 +501,8 @@
         "Cactus Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ef783501d01724e383ad42bebcd890e2.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/ef783501d01724e383ad42bebcd890e2.webp",
+      "name_ko": "지친 벌"
     },
     {
       "id": "fire-bee",
@@ -505,7 +536,11 @@
         "Pine Tree Forest"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/fire-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/e641459ad4920f7346064aed7a30840d.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/e641459ad4920f7346064aed7a30840d.webp",
+      "name_ko": "불꽃 벌",
+      "aliases_ko": [
+        "화염 벌"
+      ]
     },
     {
       "id": "frosty-bee",
@@ -537,7 +572,8 @@
         "Mushroom Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f4a615d7c8ced82e905335c85919b857.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f4a615d7c8ced82e905335c85919b857.webp",
+      "name_ko": "얼음 벌"
     },
     {
       "id": "honey-bee",
@@ -602,7 +638,8 @@
         "Blue Flower Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ac62239060c43dc54c25d769bdbd558.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ac62239060c43dc54c25d769bdbd558.webp",
+      "name_ko": "분노 벌"
     },
     {
       "id": "riley-bee",
@@ -635,7 +672,8 @@
         "Bamboo Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/3a42afca8ae4bea99971f01707323541.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/3a42afca8ae4bea99971f01707323541.webp",
+      "name_ko": "라일리 벌"
     },
     {
       "id": "shocked-bee",
@@ -667,7 +705,11 @@
         "Mushroom Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/shocked-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2cc230d86b774385cf256ecba58f61db.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/2cc230d86b774385cf256ecba58f61db.webp",
+      "name_ko": "충격 벌",
+      "aliases_ko": [
+        "충격받은 벌"
+      ]
     },
     {
       "id": "baby-bee",
@@ -704,7 +746,8 @@
         "Stump Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/fa9be9881d4cb1757c9ff83688dbb9c0.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/fa9be9881d4cb1757c9ff83688dbb9c0.webp",
+      "name_ko": "아기 벌"
     },
     {
       "id": "carpenter-bee",
@@ -736,7 +779,8 @@
         "Mountain Top Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ea4107eb349640df51606d1ccd9a722.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/9ea4107eb349640df51606d1ccd9a722.webp",
+      "name_ko": "목수 벌"
     },
     {
       "id": "demon-bee",
@@ -771,7 +815,8 @@
         "Mountain Top Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f85bcffb7c5731da15c72d7c101b71ad.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f85bcffb7c5731da15c72d7c101b71ad.webp",
+      "name_ko": "악마 벌"
     },
     {
       "id": "diamond-bee",
@@ -806,7 +851,8 @@
         "Rose Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a4253aee55b43c02c6b2fd16a3388a43.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/a4253aee55b43c02c6b2fd16a3388a43.webp",
+      "name_ko": "다이아몬드 벌"
     },
     {
       "id": "lion-bee",
@@ -837,7 +883,8 @@
         "Clover Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/37bf0aca4cc28c26da89183dd981260f.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/37bf0aca4cc28c26da89183dd981260f.webp",
+      "name_ko": "사자 벌"
     },
     {
       "id": "music-bee",
@@ -870,7 +917,8 @@
         "Cactus Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/8aa1a73508dc3794ccfb1397e599e2d5.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/8aa1a73508dc3794ccfb1397e599e2d5.webp",
+      "name_ko": "음악 벌"
     },
     {
       "id": "ninja-bee",
@@ -902,7 +950,8 @@
         "Mushroom Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/4e2b6f2aa3ec248139bb28cbce09081b.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/4e2b6f2aa3ec248139bb28cbce09081b.webp",
+      "name_ko": "닌자 벌"
     },
     {
       "id": "shy-bee",
@@ -937,7 +986,8 @@
         "Pine Tree Forest"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/71b8785cac99cab01f1d918abea6df8c.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/71b8785cac99cab01f1d918abea6df8c.webp",
+      "name_ko": "부끄부끄 벌"
     },
     {
       "id": "buoyant-bee",
@@ -972,7 +1022,12 @@
         "Blue Flower Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/buoyant-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/1ae9a9a8e4743e032689245667aa6a5d.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/1ae9a9a8e4743e032689245667aa6a5d.webp",
+      "name_ko": "풍선 벌",
+      "aliases_ko": [
+        "부력 벌",
+        "부양 벌"
+      ]
     },
     {
       "id": "fuzzy-bee",
@@ -1044,7 +1099,12 @@
         "Bamboo Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/precise-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f8b72c42e66103edc51b9bb9e3992f05.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/f8b72c42e66103edc51b9bb9e3992f05.webp",
+      "name_ko": "정확한 벌",
+      "aliases_ko": [
+        "정밀한 벌",
+        "정밀 벌"
+      ]
     },
     {
       "id": "spicy-bee",
@@ -1079,7 +1139,8 @@
         "Stump Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/c2fdbc5663221c9eeaf1f2bd146d12e5.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/c2fdbc5663221c9eeaf1f2bd146d12e5.webp",
+      "name_ko": "매운 벌"
     },
     {
       "id": "tadpole-bee",
@@ -1149,7 +1210,8 @@
         "Pineapple Patch"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/482529d6ca1227a33ed7e7181e3e6564.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/482529d6ca1227a33ed7e7181e3e6564.webp",
+      "name_ko": "벡터 벌"
     },
     {
       "id": "bear-bee",
@@ -1247,7 +1309,10 @@
         "Pineapple Patch"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/crimson-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/b0cd076c77fe886c05c19c5e8cf6fa52.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/b0cd076c77fe886c05c19c5e8cf6fa52.webp",
+      "aliases_ko": [
+        "크림슨 벌"
+      ]
     },
     {
       "id": "digital-bee",
@@ -1355,7 +1420,10 @@
         "Pumpkin Patch"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/85ba880827371f49ba8518c507deca96.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/85ba880827371f49ba8518c507deca96.webp",
+      "aliases_ko": [
+        "쫀득 벌"
+      ]
     },
     {
       "id": "photon-bee",
@@ -1455,7 +1523,10 @@
         "Cactus Field"
       ],
       "source_url": "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/",
-      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/adaf6477248afe8938b0e3b2fdb7db22.webp"
+      "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/adaf6477248afe8938b0e3b2fdb7db22.webp",
+      "aliases_ko": [
+        "얼룩 고양이 벌"
+      ]
     },
     {
       "id": "vicious-bee",
@@ -1526,5 +1597,13 @@
       "image_reference_url": "https://wikiassets.net/roblox-bss-b41783/images/bf84eb6f6fc08228bc90781a307f8fb8.webp"
     }
   ],
-  "source_url": "https://beeswarmsimulatorwiki.com/wiki/bees/"
+  "source_url": "https://beeswarmsimulatorwiki.com/wiki/bees/",
+  "name_ko_sources": {
+    "Common": "https://www.namu.moe/w/Bee%20Swarm%20Simulator/%EB%B2%8C",
+    "Rare": "https://www.namu.moe/w/Bee%20Swarm%20Simulator/%EB%B2%8C/%EB%A0%88%EC%96%B4%20%EB%93%B1%EA%B8%89",
+    "Epic": "https://www.namu.moe/w/Bee%20Swarm%20Simulator/%EB%B2%8C/%EC%97%90%ED%94%BD%20%EB%93%B1%EA%B8%89",
+    "Legendary": "https://www.namu.moe/w/Bee%20Swarm%20Simulator/%EB%B2%8C/%EC%A0%84%EC%84%A4%20%EB%93%B1%EA%B8%89",
+    "Mythic": "https://www.namu.moe/w/Bee%20Swarm%20Simulator/%EB%B2%8C/%EC%8B%A0%ED%99%94%20%EB%93%B1%EA%B8%89",
+    "Event": "https://www.namu.moe/w/Bee%20Swarm%20Simulator/%EB%B2%8C/%EC%9D%B4%EB%B2%A4%ED%8A%B8%20%EB%93%B1%EA%B8%89"
+  }
 }

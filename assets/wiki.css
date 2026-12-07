@@ -43,6 +43,7 @@
     .footer{margin-top:auto;padding:20px 0 24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
     .results a{justify-content:space-between}
     .results small{color:var(--muted)}
+    .result-english{margin-inline-start:6px}
     @media(max-width:820px){
       .layout{grid-template-columns:230px minmax(0,1fr)}
       .side{padding:24px 16px}
