@@ -987,7 +987,8 @@ def add_guides(wiki, activities):
     articles = load("guides")["articles"]
     for article in articles:
         route = "guides/" + article["id"]
-        keywords = " ".join(" ".join((part["title"], part.get("body", ""), *(cell for row in part.get("table", []) for cell in row))) for part in article["sections"])
+        keywords = " ".join(" ".join((part["title"], part.get("body", ""), *part.get("steps", []),
+                                      *(cell for row in part.get("table", []) for cell in row))) for part in article["sections"])
         wiki.add(route, article["title"], "guides", subtitle=article["summary"],
                  aliases=tuple(article["aliases"]), keywords=keywords)
     for article in articles:
@@ -996,6 +997,8 @@ def add_guides(wiki, activities):
         parts = []
         for part in article["sections"]:
             prose = f'<p class="editorial-text">{h(part["body"])}</p>' if part.get("body") else ""
+            if part.get("steps"):
+                prose += '<ol class="guide-steps">' + "".join(f'<li>{h(step)}</li>' for step in part["steps"]) + "</ol>"
             grid = part.get("table", [])
             if grid:
                 prose += table(grid[0], ([h(cell) for cell in row] for row in grid[1:]), part["title"])
@@ -1018,7 +1021,12 @@ def add_guides(wiki, activities):
     wind = wiki.pages["guides/wind-shrine"]
     wind.body = "".join(fact_table(row) for row in activities["wind_shrine_tables"])
     systems = wiki.pages["guides/systems"]
-    overview.body = wiki.directory("공략 문서", groups.items()) + section("게임 시스템과 활동", pills(
+    featured = [("progression", "35마리와 첫 정령 꽃잎까지"), ("hive-transition", "슈프림 아뮬렛을 얻은 뒤"),
+                ("material-routes", "제작 재료가 부족할 때"), ("boost-and-conversion", "꿀 생산을 늘리고 싶을 때"),
+                ("combat-routes", "스팅어·금알·전투 점수 수급")]
+    choices = "".join(wiki.row(overview, "guides/" + route, note) for route, note in featured)
+    overview.body = section("진행 단계와 목표", '<ul class="entry-list">' + choices + "</ul>")
+    overview.body += wiki.directory("전체 공략", groups.items()) + section("게임 시스템과 활동", pills(
         wiki.link(overview, route) for route in (systems.route, memory.route, wind.route)))
 
 
