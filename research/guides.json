@@ -1,6 +1,237 @@
 {
   "articles": [
     {
+      "id": "mixed-hive",
+      "group": "성장과 벌집",
+      "title": "혼합 벌집 짜기",
+      "summary": "희귀도 대신 색 부스트·집중·멜로디·아기 사랑으로 빈 역할 채우기",
+      "aliases": ["혼합 하이브", "Mixed Hive", "벌 조합", "토큰 유지", "벌집 구성"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "반복해서 필요한 토큰",
+          "body": "정령곰까지는 빨강·파랑·흰색 목표가 섞인다. 한 가지 색을 잘 캐는 벌만으로는 다른 색 목표에 걸리는 시간이 길어진다. 채집하는 동안 실제로 주운 토큰을 보고 부족한 역할을 채운다.",
+          "table": [
+            ["토큰·역할", "후보", "교체 판단"],
+            ["빨강·파랑 부스트", "라일리벌·버코벌 등", "특정 색의 목표만 유난히 오래 걸리면 해당 색 토큰 공급부터 확인한다."],
+            ["멜로디·집중", "음악벌, 집중을 생성하는 사령관벌 등", "멜로디는 치명타 위력, 집중은 치명타 확률을 높인다. 둘 중 자주 꺼지는 쪽의 토큰을 보강한다."],
+            ["아기 사랑", "아기벌, 영재 올챙이벌", "토큰이 활성화된 동안 꽃가루와 전리품 운 보너스를 얻는다. 많은 양을 캐거나 보스 전리품을 주울 때 발동 여부를 본다."],
+            ["벌집 전체 꽃가루", "영재 기본벌", "보너스를 유지하려면 같은 영재 종을 적어도 한 마리 남긴다."],
+            ["전투", "사악한 벌", "Impale을 실제로 밟을 수 있는지와 목표 몹에 공격이 맞는지를 본다."]
+          ],
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/ability-tokens/", "https://beeswarmsimulatorwiki.com/wiki/gifted-bee/", "https://bssmeta.org/guides/progression"]
+        },
+        {
+          "title": "로얄젤리를 쓰기 전 남길 슬롯",
+          "steps": [
+            "영재 벌집 보너스를 주는 마지막 한 마리와 이벤트 벌부터 표시한다. 같은 종 영재가 두 마리여도 벌집 보너스는 한 번 적용된다.",
+            "한 밭에서 채집하며 멜로디·집중·아기 사랑의 아이콘이 끊기는지 본다. 벌의 이동과 토큰을 줍는 경로까지 감안한 뒤 중복 슬롯 한 칸을 고른다.",
+            "보너스를 유지하고도 장시간 가방이 비어 있으면 채집 능력을 보강한다. 일정한 채집이 되는데 몹 전투만 길다면 먼저 공격 벌의 레벨을 점검한다."
+          ]
+        },
+        {
+          "title": "영재 기본벌을 얻는 별도 경로",
+          "body": "기본 알은 영재 기본벌을 얻는 경로다. 일반 로얄젤리로는 기본벌이 나오지 않는다. 기본 알에 꿀을 쓰기 전에 벌집 한 칸을 비워 둘 방법과 남은 기본 알 가격을 확인한다. 영재 기본벌이 생기면 벌집 전체에 ×1.2 꽃가루가 적용된다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/basic-bee/", "https://beeswarmsimulatorwiki.com/wiki/royal-jelly/"]
+        }
+      ],
+      "links": ["bees", "bees/basic-bee", "bees/music-bee", "bees/baby-bee", "bees/vicious-bee", "guides/gifted-and-amulets", "guides/farming-diagnostics"]
+    },
+    {
+      "id": "farming-diagnostics",
+      "group": "채집과 버프",
+      "title": "시간당 꿀이 낮을 때",
+      "summary": "한 사이클을 재서 채집·왕복·벌집 변환 중 어디서 막히는지 확인",
+      "aliases": ["시간당 꿀", "honey per hour", "hph", "꽃가루 효율", "가방 빨리 참", "변환 느림"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "꽃가루 대신 꿀까지 한 사이클로 측정",
+          "steps": [
+            "벌집에서 꽃가루를 비우고 꿀을 기록한다. 같은 밭에서 채집을 시작하고, 밭에 있던 시간과 이동 시간을 따로 잰다.",
+            "되돌아와 가방과 벌집 풍선을 변환하고 꿀을 기록한다. 중간에 받은 퀘스트·디스펜서 보상과 부스트 조건도 적어 둔다.",
+            "순수 채집 효율을 비교할 때는 퀘스트처럼 일회성 보상을 빼고, 같은 넥타르·밭 부스트·풍선 축복 조건에서 두세 번 반복한다."
+          ],
+          "body": "예를 들어 채집 8분·왕복 2분·변환 5분에 1억 2천만 꿀이면 시간당 약 4억 8천만 꿀이다. 채집 속도가 그대로라도 변환을 5분에서 2분으로 줄이면 같은 양 기준으로 시간당 6억 꿀이 된다."
+        },
+        {
+          "title": "시간이 새는 구간별 대처",
+          "table": [
+            ["관찰", "점검과 조치"],
+            ["가방이 차기 전에 꽃이 빈다", "스프링클러가 동선을 덮는지 확인한다. 꽃이 빈 지점에 머무르지 말고 스프링클러가 닿는 구간을 넓게 돈다."],
+            ["밭에 도착할 때마다 금방 가방이 찬다", "수용량과 즉시 변환을 챙긴다. 짧은 강한 부스트 중에는 마이크로 컨버터로 귀환 1회를 아낄 가치가 있다."],
+            ["귀환 후 벌집에서 오래 걸린다", "만족 넥타르와 벌집 변환 보너스를 확인한다. 파랑 벌집이면 가방이 비었어도 풍선이 남아 있는지 본다."],
+            ["채집량이 같은데 완주가 오래 걸린다", "밭 도착 직후 채집이 실제 시작되는지, 토큰을 쫓다가 밭을 나가는지, 왕복 중 디스펜서나 퀘스트에 멈추는지 구분한다."],
+            ["고급 밭인데 꿀이 적다", "현재 색 보너스와 가까운 밭을 함께 잰다. 가방 용량이 작을수록 먼 밭의 왕복 시간이 크게 작용한다."]
+          ],
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/system-page/", "https://beeswarmsimulatorwiki.com/wiki/nectar/", "https://bssmeta.org/guides/"]
+        },
+        {
+          "title": "즉시 변환과 벌집 변환",
+          "body": "즉시 변환은 꽃가루 일부가 가방에 들어가기 전에 꿀로 바뀌는 효과다. 벌집 변환 속도는 가방이 찬 뒤 집에서 보내는 시간을 줄인다. 부스트에서 가방이 수십 초 만에 차면 후자만 올려도 밭을 자주 떠나야 한다. 반대로 채집 중 가방에 여유가 많은데 벌집에 오래 서 있다면 변환 속도가 먼저다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/system-page/", "https://beeswarmsimulatorwiki.com/wiki/honey-per-pollen/"]
+        }
+      ],
+      "links": ["guides/boost-and-conversion", "guides/blue-hive", "planters/nectar/satisfying", "gear/items/micro-converter", "gear/items/sprinkler-builder", "macro/gather"]
+    },
+    {
+      "id": "blue-hive",
+      "group": "성장과 벌집",
+      "title": "파랑 벌집의 풍선·거품 운용",
+      "summary": "팝 스타, 버블 블로트, 풍선 축복을 따로 보고 벌 비중 조정하기",
+      "aliases": ["블루 하이브", "Blue Hive", "Balloon Blessing", "버블 블로트", "Pop Star", "파인밭"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "거품으로 키우는 버프와 풍선으로 받는 버프",
+          "body": "파랑 폭탄 토큰으로 팝 스타를 발동하고 활성 중에 거품을 터뜨리면 버블 블로트가 쌓인다. 풍선벌의 파랑 풍선은 밭에서 꽃가루를 담아 벌집으로 가져간다. 벌집에서 이 풍선을 끝까지 변환하면 풍선 축복을 받는다. 축복을 새로 올리기에는 작은 풍선도 이미 높은 축복의 남은 시간을 갱신하는 데 쓸 수 있다.",
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Balloon", "https://beeswarmsimulatorwiki.com/wiki/star-amulet/", "https://bssmeta.org/guides/hive-meta"]
+        },
+        {
+          "title": "올챙이벌과 풍선벌의 비율 진단",
+          "table": [
+            ["채집 중 보이는 상황", "먼저 확인할 것"],
+            ["팝 스타가 떠도 주변에 터뜨릴 거품이 거의 없음", "올챙이벌·거품벌의 공급과 밟는 경로를 본다. 입문 단계에는 먼저 거품벌로 빈 역할을 메운다."],
+            ["밭 풍선이 빨리 가득 차고 가방도 잦게 참", "풍선벌 수와 토큰 획득, 수용량, 밭 부스트가 동작하는 위치부터 본다."],
+            ["풍선이 자주 돌아가지만 대부분 비어 있음", "필드 폭탄과 거품 수급, 꽃 상태를 확인한다. 꽃가루를 더 담을 수 있는 상황에서 풍선을 늘린다."],
+            ["집에 돌아왔는데 풍선이 오래 남음", "만족 넥타르와 변환 보너스, 변환에 쓰는 시간을 비교한다. 벌집의 제한이 해소되기 전에 밭 풍선만 더 늘리면 대기가 길어진다."]
+          ],
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/ability-tokens/", "https://beeswarmsimulatorwiki.com/wiki/system-page/", "https://bssmeta.org/guides/hive-meta"]
+        },
+        {
+          "title": "장비와 밭을 바꾸는 시점",
+          "body": "첫 팝 스타를 얻은 직후에는 파인나무 숲에서 한 사이클을 재 보고, 같은 넥타르와 풍선 축복으로 대나무밭과 비교한다. 다이아몬드 마스크를 쓸 때 버블 마스크를 이미 소유하면 버블 폭탄 패시브도 붙는다. 타이드 퍼퍼를 사기 전에도 거품 수급과 집에서의 풍선 변환부터 맞출 수 있다. 타이드 퍼퍼를 쓴다면 파도에 풍선을 맞혀 타이드 축복 시간이 쌓이는지도 확인한다.",
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Passive_Abilities", "https://beeswarmsimulatorwiki.com/wiki/buffs-debuffs/", "https://bssmeta.org/guides/hive-meta"]
+        }
+      ],
+      "links": ["guides/hive-transition", "guides/farming-diagnostics", "bees/buoyant-bee", "bees/tadpole-bee", "fields/pine-tree-forest", "fields/bamboo-field", "gear/items/diamond-mask", "gear/items/tide-popper"]
+    },
+    {
+      "id": "active-color-hives",
+      "group": "성장과 벌집",
+      "title": "빨강·흰색 벌집의 수동 부스트",
+      "summary": "타깃·화염·마크·Goo를 함께 운용하는 조건과 소비품 예산",
+      "aliases": ["빨강 하이브", "흰색 하이브", "Red Hive", "White Hive", "Star Saw", "Precise Mark", "Coconut Combo"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "빨강: 타깃, 화염, 별톱니",
+          "body": "정확한 벌의 타깃 연습에서 발판 세 개를 모두 밟으면 정밀도 중첩을 얻는다. 영재 정확한 벌의 보라색 최원거리 표적만 밟으면 정밀 표식이 생긴다. 매운 벌의 화염과 이 표식을 유지하는 연습부터 한다. Scorching Star와 Star Saw를 함께 쓰면 가방 관리에 도움이 되지만, Star Saw 발동에는 스팅어를 소비한다. 고추밭의 짧은 시험 부스트에서 타깃을 처리할 여유와 가방이 차는 속도를 본다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/precise-bee/", "https://beeswarmsimulatorwiki.com/wiki/star-amulet/", "https://bssmeta.org/guides/hive-meta"]
+        },
+        {
+          "title": "흰색: 마크가 겹치는 자리를 먼저 만든다",
+          "body": "벡터 벌의 삼각측량이 마크를 이용하고 흰색 부스트의 핵심은 Goo가 묻은 꽃, 마크와 채집 타이밍을 겹치는 것이다. 거미밭 부스트에서 먼저 몇 차례 마크가 놓이는 위치를 연습한다. 구미 마스크를 쓸 수 있다는 이유만으로 구미볼러·Gummy Star 세팅과 같은 수익을 기대하기는 어렵다. 혼자 할 때의 결과와 팀원 지원으로 풍선·마크·구름이 있는 결과는 따로 기록한다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/vector-bee/", "https://beeswarmsimulatorwiki.com/wiki/gummyballer/", "https://bssmeta.org/guides/hive-meta"]
+        },
+        {
+          "title": "큰 부스트 전 소비량 테스트",
+          "steps": [
+            "아뮬렛과 색에 맞는 마스크를 갖춘 뒤 평소 부스터나 글리터 한 번으로 토큰 유지와 변환을 시험한다.",
+            "스팅어·검드롭·마이크로 컨버터를 얼마나 썼는지 기록한다. 다음 장비에 필요한 재료를 빼고 몇 회 더 반복할 수 있는지 계산한다.",
+            "마크나 타깃이 겹치기 전에 가방이 찼다면 슈퍼 스무디를 쓰기 전에 즉시 변환과 컨버터 사용 시점을 조정한다."
+          ],
+          "sources": ["https://bssmeta.org/guides/", "https://beeswarmsimulatorwiki.com/wiki/star-amulet/"]
+        }
+      ],
+      "links": ["guides/hive-transition", "guides/farming-diagnostics", "bees/precise-bee", "bees/spicy-bee", "bees/vector-bee", "fields/spider-field", "fields/pepper-patch", "gear/items/dark-scythe", "gear/items/gummyballer"]
+    },
+    {
+      "id": "planter-rotation",
+      "group": "채집과 버프",
+      "title": "화분 순환과 퍼프슈룸 사냥",
+      "summary": "넥타르가 끊기는 시간과 확정 드롭 대기 시간을 따로 관리하기",
+      "aliases": ["화분 로테이션", "플랜터 순환", "넥타 유지", "넥타르 유지", "Puffshroom", "퍼프", "연기 나는 화분"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "밭은 넥타르 종류, 화분은 수확 시간에 관여",
+          "body": "넥타르 효과는 남은 시간에 따라 강해지고 최대 24시간까지 쌓인다. 현재 주력 밭의 넥타르가 충분하다면 곧 사라질 종류를 주는 밭에 다음 화분을 둔다. 벌이 밭의 화분에서 넥타르를 마시면 성장도 돕는다. 글리터는 해당 밭의 화분 성장률을 수확까지 25% 올리므로, 글리터를 부스트에 쓸 계획이면 화분이 있는 밭도 후보가 된다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/nectar/", "https://beeswarmsimulatorwiki.com/wiki/dapper-bear/", "https://bee-swarm-simulator.fandom.com/wiki/Planter"]
+        },
+        {
+          "title": "수확 목적별 시간표",
+          "table": [
+            ["목적", "배치와 수확"],
+            ["오래 유지할 넥타르", "남은 시간이 짧은 넥타르를 고르고 다음 접속 때 자랄 화분을 심는다. 큰 부스트를 미루는 경우 넥타르 단지에 저장할 종류도 정한다."],
+            ["확정 드롭", "화분과 밭의 조합별 재획득 대기 시간을 따로 기록한다. 화분이 빨리 자라더라도 확정 보상 대기 시간까지 줄어들지는 않는다."],
+            ["특정 밭의 퍼프슈룸", "연기 나는 화분을 수확할 위치와 시간을 파티에서 먼저 맞춘다. 목표 밭에 퍼프슈룸이 나온 후 주변 꽃을 캐서 터뜨린다."]
+          ],
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/nectar-pot/", "https://beeswarmsimulatorwiki.com/wiki/planter/", "https://bee-swarm-simulator.fandom.com/wiki/Puffshroom"]
+        },
+        {
+          "title": "매시 15분·45분에는 자연 발생",
+          "body": "퍼프슈룸은 매시 15분과 45분에 임의의 밭에서 자연 발생한다. 가까운 꽃에서 모은 꽃가루가 게이지를 채우며 전투 공격력이 직접 영향을 주지 않는다. 높은 등급을 찾을 때는 포자가 향하는 밭과 표시된 레벨을 보고 파티가 함께 이동한다. 퀘스트에 밭이 지정되면 레벨이나 등급을 올리는 것과 해당 밭으로 연결하는 것을 동시에 고려한다.",
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Puffshroom"]
+        }
+      ],
+      "links": ["planters", "planters/nectar", "planters/drops", "mobs/puffshroom", "quests/dapper-bear", "guides/field-events"]
+    },
+    {
+      "id": "robo-bear",
+      "group": "전투와 수집",
+      "title": "로보곰 챌린지",
+      "summary": "첫 드라이브 퀘스트부터 코그와 제한 시간을 관리하는 법",
+      "aliases": ["로보 베어", "Robo Bear Challenge", "RBC", "디지털 벌", "코그 아뮬렛", "골든 코그모어"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "해금과 첫 목표",
+          "body": "30마리 구역에서 망가진 드라이브를 줍고 과학자곰의 흰색 드라이브 수리 퀘스트를 시작한다. 대퍼곰의 파랑, 판다곰의 빨강, 과학자곰의 글리치 드라이브까지 갖춰 로보곰에게 전달하면 로보 패스 한 장으로 도전할 수 있다. 5라운드 완주 보상은 브론즈 코그 아뮬렛, 10라운드는 실버다. 20라운드 완주로 받는 다이아몬드 등급은 디지털 벌 구입의 조건 중 하나다.",
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Robo_Bear", "https://bee-swarm-simulator.fandom.com/wiki/Robo_Bear_Challenge"]
+        },
+        {
+          "title": "라운드가 막히는 이유를 먼저 찾는다",
+          "table": [
+            ["막힌 상황", "다음 라운드에서 바꿀 것"],
+            ["포함된 몹이 너무 오래 살아 있음", "선택한 벌에 공격·치명타 지원이 있는지 확인한다. 레벨이 낮은 벌이 자주 빗맞히면 채집 보너스보다 적중하는 벌의 공격 차례를 늘린다."],
+            ["전투는 끝났는데 꽃가루 부족", "현재 선발한 벌이 잘 캐는 색과 가까운 밭을 선택한다. 높은 수용량만 올리는 업그레이드와 실제 시간 안에 꽃가루를 더 모을 수 있는 업그레이드를 구분한다."],
+            ["가방이 가득 차 중간 귀환", "벌집까지 이동해야 하는 시간을 감안하고 수용량·즉시 변환 보너스를 본다. 용량을 크게 줄이는 공격 업그레이드에는 채집 시간 비용이 붙는다."],
+            ["코그를 늦게 모음", "완주할 수 있는 목표를 고르고 초반 골든 코그모어를 잡을 수 있을 때 챙긴다. 목표 시간이 얼마 없으면 먼저 통과에 필요한 조건을 채운다."]
+          ],
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Robo_Bear_Challenge", "https://beeswarmsimulatorwiki.com/wiki/mobs/"]
+        },
+        {
+          "title": "골든 코그모어가 나오는 구간",
+          "body": "첫 등장 구간은 3·4·6라운드 중 한 번이다. 이후 12·13·14·16 중 한 번, 21·22·23·24 중 한 번 더 등장한다. 클로버밭·파인애플밭·호박밭·마운틴탑이 후보지만 먼 밭까지 찾으러 갈지는 남은 라운드 시간과 벌의 공격력을 보고 결정한다. 도전 중 얻는 코그는 다음 판으로 넘어가지 않는다.",
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Golden_Cogmower", "https://bee-swarm-simulator.fandom.com/wiki/Robo_Bear_Challenge"]
+        }
+      ],
+      "links": ["quests/science-bear/repairing-the-white-drive", "quests/dapper-bear/barter-for-the-blue-drive", "quests/panda-bear/ready-for-the-red-drive", "quests/science-bear/corrupting-the-glitched-drive", "mobs/cogmower", "mobs/golden-cogmower", "gear/items/cog-amulet", "bees/digital-bee", "guides/combat-routes"]
+    },
+    {
+      "id": "material-budget",
+      "group": "자원과 제작",
+      "title": "장비 재료와 소비품 예산",
+      "summary": "장비 재료·블렌더·부스트가 같은 재고를 쓸 때의 우선순위",
+      "aliases": ["재료 예산", "글루 수급", "슈퍼 스무디 재료", "검드롭 소비", "오일 효소", "다이아몬드 알"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "장비 하나를 목표로 두고 공용 재료 계산",
+          "body": "예를 들어 페탈 완드까지 효소 20개, 플랜터까지 글루 50개가 부족하다면 목표 장비 순서를 먼저 정한다. 효소 20개를 전부 블렌더로 만들려면 파인애플 1,000개와 로얄젤리 200개가 든다. 한편 글루도 로얄젤리를 쓰므로 젤리 200개를 효소에 모두 넣으면 글루 제작 순서가 밀린다. 완제품을 먼저 얻었으면 남은 부족량만 제작한다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/blender/", "https://beeswarmsimulatorwiki.com/wiki/enzymes/", "https://beeswarmsimulatorwiki.com/wiki/glue/"]
+        },
+        {
+          "title": "부스트에 쓰기 전에 남길 것",
+          "table": [
+            ["재료", "겹치는 용도", "운용"],
+            ["다이아몬드 알", "부화·신사 기부·다이아몬드 마스크", "마스크를 목표로 한다면 5개를 확보할 때까지 부화나 기부에 쓰지 않는다."],
+            ["글리터", "밭 부스트·화분 성장·장비", "괜찮은 밭이 먼저 잡힌 뒤 겹쳐 쓴다. 남은 제작 수량을 침범할 만큼 자주 켜지 않는다."],
+            ["스팅어", "사악한 벌·장비·Star Saw", "사악한 벌을 얻기 전에는 250개를 모은다. 빨강 부스트를 시작할 때 별톱니 발동에 쓸 수량도 별도 계산한다."],
+            ["검드롭", "Goo 목표·구미 벌·글루", "퀘스트에는 Goo를 묻힌 꽃이 남아 있는지 먼저 본다. 블렌더에 넣을 몫까지 한 번에 사용하지 않는다."]
+          ],
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/diamond-mask/", "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/", "https://beeswarmsimulatorwiki.com/wiki/glue/"]
+        },
+        {
+          "title": "글루 디스펜서와 확정 드롭부터 계산",
+          "body": "구미곰 동굴의 글루 디스펜서를 쓸 수 있다면 22시간마다 Goo 뱃지 등급에 맞는 양을 받고, 이미 심은 화분의 확정 드롭 대기 시간도 확인한다. 다음 접속 때 받을 수량을 빼면 무작위 드롭을 장시간 노리거나 검드롭을 전부 제작에 넣는 일을 줄일 수 있다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/glue-dispenser/", "https://beeswarmsimulatorwiki.com/wiki/planter/"]
+        }
+      ],
+      "links": ["guides/material-routes", "gear/blender", "gear/items/glue", "gear/items/enzymes", "gear/items/diamond-mask", "planters/drops"]
+    },
+    {
       "id": "progression",
       "group": "성장과 벌집",
       "title": "입문·중반 진행",
@@ -132,6 +363,7 @@
       ],
       "links": [
         "guides/hive-transition",
+        "guides/mixed-hive",
         "quests",
         "gear",
         "guides/gifted-and-amulets",
@@ -222,6 +454,8 @@
         "guides/progression",
         "guides/gifted-and-amulets",
         "guides/boost-and-conversion",
+        "guides/blue-hive",
+        "guides/active-color-hives",
         "bees",
         "gear/items/diamond-mask",
         "gear/items/demon-mask",

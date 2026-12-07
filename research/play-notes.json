@@ -1,0 +1,287 @@
+{
+  "fields/dandelion-field": [
+    {
+      "title": "민들레 뱃지와 편안함 넥타르",
+      "body": "민들레 꽃가루 뱃지를 노리면서 편안함 넥타르도 유지할 수 있다. 파인나무 숲의 입장 조건에 못 미치거나 사마귀 전투가 부담스러우면 같은 넥타르를 주는 민들레밭에 화분을 옮겨도 된다.",
+      "links": ["planters/nectar/comforting", "guides/planter-rotation"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Dandelion_Field", "https://beeswarmsimulatorwiki.com/wiki/nectar/"]
+    }
+  ],
+  "fields/pine-tree-forest": [
+    {
+      "title": "파랑 벌집의 장시간 채집",
+      "body": "파인나무 숲에서는 편안함 넥타르를 얻으면서 파랑 벌집의 풍선·거품 운용을 시험할 수 있다. 사마귀 때문에 매번 초반 채집이나 토큰 줍기가 끊긴다면 대나무밭과 한 사이클씩 비교한다. 가방만 비우고 다음 채집을 시작하면 풍선에서 번 꿀이 비교에서 빠질 수 있다.",
+      "links": ["fields/bamboo-field", "guides/blue-hive", "mobs/mantis"],
+      "sources": ["https://bssmeta.org/database/fields/pine-tree-forest", "https://bee-swarm-simulator.fandom.com/wiki/Balloon"]
+    }
+  ],
+  "fields/spider-field": [
+    {
+      "title": "흰색 부스트의 기준 밭",
+      "body": "흰색 부스트에서는 흰 꽃과 마크가 겹친 안쪽을 돌고, Goo가 붙은 구간을 다시 밟으면서 채집한다. 전투 퀘스트로 거미만 필요하면 처치 직후 다른 목표 밭으로 가도 된다. 거미밭 화분의 넥타르는 동기 부여다.",
+      "links": ["mobs/spider", "planters/nectar/motivating", "guides/active-color-hives"],
+      "sources": ["https://bssmeta.org/guides/", "https://beeswarmsimulatorwiki.com/wiki/nectar/"]
+    }
+  ],
+  "fields/stump-field": [
+    {
+      "title": "달팽이 생존 여부에 따라 달라지는 벌 역할",
+      "body": "달팽이가 살아 있는 동안 공격에 붙은 벌은 일반 채집에 덜 참여한다. 꽃가루 뱃지를 목표로 왔다면 처치 뒤 채집하는 경우와 수익을 따로 비교한다. 처치가 목표라면 잠깐 자리를 떠나도 체력이 저장되므로 몹 퀘스트나 화분 회수 때문에 시간을 전부 비워둘 필요는 없다.",
+      "links": ["mobs/stump-snail", "guides/farming-diagnostics"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Stump_Field", "https://bee-swarm-simulator.fandom.com/wiki/Stump_Snail"]
+    }
+  ],
+  "fields/pepper-patch": [
+    {
+      "title": "35마리 구역에서 빨강 부스트를 시험할 때",
+      "body": "고추밭은 빨강 부스트를 돌리기 좋지만 벌집까지 왕복이 길다. 짧은 시간 안에 가방이 여러 번 찬다면 장비가 같아도 장미밭에서 더 많은 꿀을 벌 수 있다. 최고 꽃가루 수치보다 귀환·변환까지 포함한 사이클로 두 밭을 비교한다.",
+      "links": ["fields/rose-field", "guides/active-color-hives", "guides/farming-diagnostics"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/windy-bee-gate/", "https://bssmeta.org/guides/hive-meta"]
+    }
+  ],
+  "fields/coconut-field": [
+    {
+      "title": "게를 먼저 잡아야 하는 일정",
+      "body": "코코넛밭 꽃가루 퀘스트나 동굴 상점 방문 전에 게의 재등장을 확인한다. 게를 잡느라 시간제 부스트를 소모하기 쉽다. 게가 없는 채집 구간을 쓸지, 먼저 처치하고 부스트를 켤지 정해 둔다.",
+      "links": ["mobs/coconut-crab", "gear/items/coconut-canister", "planters/nectar/refreshing"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/coconut-cave/", "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Crab"]
+    }
+  ],
+  "fields/strawberry-field": [
+    {
+      "title": "꽃잎 퀘스트에서 Bloom을 찾는 법",
+      "body": "밭 바닥의 꽃 색과 Bloom이 터지며 나오는 꽃잎 색은 다른 정보다. 퀘스트에 분홍 꽃잎이 요구되면 Bloom이 있는 밭과 꽃잎 분포를 확인한다. 페탈 완드나 페탈 벨트의 꽃잎 표창이 Bloom에 맞으면 추가 꽃잎이 생긴다.",
+      "links": ["fields/bloom", "gear/items/petal-wand", "guides/field-events"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/bloom/"]
+    }
+  ],
+  "fields/bloom": [
+    {
+      "title": "꽃잎 한 번에 더 줍기",
+      "body": "Bloom을 향해 페탈 완드·벨트의 표창이 지나가도록 움직이면 떨어지는 꽃잎을 늘릴 수 있다. 다른 플레이어와 채집할 때는 꽃잎이 흩어지기 전에 Bloom 근처에서 색을 확인한다. 주운 꽃잎은 해당 색 버프와 꿀을 함께 준다.",
+      "links": ["gear/items/petal-wand", "gear/items/petal-belt", "guides/field-events"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/bloom/"]
+    }
+  ],
+  "mobs/coconut-crab": [
+    {
+      "title": "레벨 12와 밭 경계",
+      "body": "벌이 게보다 레벨이 낮으면 공격이 빗나갈 수 있다. 전투에 오래 걸리면 공격용 벌이 실제로 얼마나 맞히는지 먼저 확인한다. 집게를 피할 좌우 공간을 남기고 낙하 코코넛 표시가 뜨면 짧게 빠진다. 피하려고 밭 경계까지 넘어가면 체력이 초기화될 수 있다. 처치한 뒤에는 보상 토큰과 동굴을 확인한다.",
+      "links": ["fields/coconut-field", "bees/vicious-bee", "tools/bee-level", "guides/combat-routes"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Coconut_Crab", "https://beeswarmsimulatorwiki.com/wiki/coconut-cave/"]
+    }
+  ],
+  "mobs/stump-snail": [
+    {
+      "title": "장시간 처치를 나누어 하기",
+      "body": "전투를 중간에 끊거나 게임을 나가도 남은 체력이 저장된다. 접속할 때마다 짧게 깎다가 마지막에는 전리품을 주울 수 있을 때 처치한다. 껍데기 아뮬렛을 갱신할 때는 등급과 실제로 필요한 스텀프 꽃가루·전투 옵션을 나란히 비교한다.",
+      "links": ["fields/stump-field", "gear/items/shell-amulet"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Stump_Snail", "https://beeswarmsimulatorwiki.com/wiki/amulet/"]
+    }
+  ],
+  "mobs/commando-chick": [
+    {
+      "title": "처치 횟수와 보상 이정표",
+      "body": "10회 금알, 25회 티켓 100개, 50회 신화 알이 대표적인 확정 보상이다. 누적 처치 수가 헷갈리면 새로 잡을 때 난이도와 이번 보상을 함께 기록한다. 난이도가 높아진 뒤에는 한 번에 잡지 않아도 남은 체력이 저장되므로 다른 일과 사이에 나눠서 공격할 수 있다.",
+      "links": ["guides/combat-routes", "guides/material-budget"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/commando-chick/", "https://bee-swarm-simulator.fandom.com/wiki/Chicks"]
+    }
+  ],
+  "mobs/puffshroom": [
+    {
+      "title": "다음 포자까지 시간을 쓰는 법",
+      "body": "퍼프슈룸의 체력은 주변 꽃가루를 캐야 줄어든다. 포자가 옆 밭으로 날아가면 방향부터 확인하고 파티가 같은 목표를 좇는다. 최근 세대가 지나간 밭을 피한 포자에서 레벨이 오르기 쉬우므로 같은 두 밭만 계속 왕복하는 상황에는 다른 가지를 살펴볼 만하다.",
+      "links": ["guides/planter-rotation", "planters"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Puffshroom"]
+    }
+  ],
+  "mobs/golden-cogmower": [
+    {
+      "title": "첫 코그 수급 기회",
+      "body": "3·4·6라운드가 첫 탐색 구간이다. 멀리 떨어진 마운틴탑까지 찾으러 가기 전 현재 라운드의 남은 꽃가루와 시간을 본다. 교전 시간이 길어 초반 라운드를 잃으면 그 판에서 코그를 쓸 기회도 사라진다.",
+      "links": ["guides/robo-bear"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Golden_Cogmower"]
+    }
+  ],
+  "mobs/stick-bug-challenge": [
+    {
+      "title": "추적 담당과 토템 담당",
+      "body": "여럿이 도전할 때 대벌레를 쫓는 인원과 토템을 처리할 인원을 나누면 대벌레에서 전원이 떨어져 있는 시간을 줄인다. 토템이 생기면 현재 밭과 목표 밭을 팀에 알린다. 첫 도전에서는 점수 순위보다 이동 중 공격이 얼마나 끊기는지 확인하는 편이 다음 조합을 고르기 쉽다.",
+      "links": ["mobs/stick-bug", "gear/items/stick-bug-amulet", "guides/combat-routes"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Stick_Bug_Challenge"]
+    }
+  ],
+  "gear/items/honey-mask": [
+    {
+      "title": "금알과 제작비용을 같이 셀 때",
+      "body": "금알 5개에 손에 든 꿀만으로 구매 여부가 결정되지는 않는다. 오일·효소를 블렌더로 만들 경우 해바라기씨·파인애플과 로얄젤리가 함께 나간다. 혼합 퀘스트가 많으면 활용 범위가 넓지만 파랑 채집에 대부분의 시간을 쓸 계획이라면 버블 마스크와 필요한 재료를 비교한다.",
+      "links": ["gear/items/bubble-mask", "gear/blender", "guides/material-budget"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/honey-mask/", "https://beeswarmsimulatorwiki.com/wiki/blender/"]
+    }
+  ],
+  "gear/items/diamond-mask": [
+    {
+      "title": "버블 마스크를 이미 샀다면",
+      "body": "다이아몬드 마스크를 쓸 때 버블 마스크를 소유하면 버블 폭탄 패시브도 사용할 수 있다. 마스크 구매 전 보유한 다이아몬드 알을 세어 5개를 남겨 둔다. 용량이 늘어도 벌집에서 풍선 변환이 밀리면 넥타르와 벌집 변환 쪽을 함께 보강한다.",
+      "links": ["gear/items/bubble-mask", "guides/blue-hive", "planters/nectar/satisfying"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Passive_Abilities", "https://beeswarmsimulatorwiki.com/wiki/diamond-mask/"]
+    }
+  ],
+  "gear/items/petal-belt": [
+    {
+      "title": "첫 꽃잎을 벨트에 쓰는 조건",
+      "body": "글루와 글리터를 다 모아 가고 가방이 자주 차면 첫 꽃잎을 벨트에 쓰는 장점이 크다. 필요한 글루가 한참 부족하고 직접 채집 도구를 바꾸면 여러 퀘스트를 쉽게 끝낼 수 있다면 완드를 먼저 쓰는 경로도 있다. 표창에 맞은 Bloom에서 추가 꽃잎이 나오는 효과는 두 장비에 모두 해당한다.",
+      "links": ["gear/items/petal-wand", "quests/spirit-bear", "fields/bloom", "guides/progression"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/bloom/", "https://bssmeta.org/guides/progression"]
+    }
+  ],
+  "gear/items/star-amulet": [
+    {
+      "title": "첫 슈프림과 다시 뽑을 때",
+      "body": "첫 슈프림을 만들 때와 색 세팅에 맞게 여러 번 다시 뽑을 때는 필요한 꿀이 다르다. 전환하려는 벌과 마스크 재료가 남아 있어야 아뮬렛 패시브가 실제 채집에 쓰인다. 알맞은 패시브를 확보한 후 나머지 옵션 개선에 얼마나 더 쓸지 정한다.",
+      "links": ["guides/gifted-and-amulets", "guides/hive-transition"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/star-amulet/", "https://bssmeta.org/guides/progression"]
+    }
+  ],
+  "gear/items/star-egg": [
+    {
+      "title": "부화 전에 현재 벌집의 영재 확인",
+      "body": "스타 알은 현재 벌집에 없는 영재 비이벤트 벌을 우선한다. 도감 등록만 하고 벌집에서 뺀 영재 벌은 후보에 다시 들어간다. 영재 일반·희귀·에픽·전설을 벌집에 모두 둔 뒤 사용하면 아직 벌집에 없는 영재 신화를 노릴 수 있다.",
+      "links": ["guides/gifted-and-amulets", "gear/items/star-amulet"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/gifted-bee/"]
+    }
+  ],
+  "gear/items/glue": [
+    {
+      "title": "글루 디스펜서와 검드롭 무제한 시간",
+      "body": "구미곰 동굴의 디스펜서는 22시간마다 이용할 수 있으며 Goo 뱃지에 따라 글루 수량이 달라진다. 받을 때 생기는 3분 검드롭 무제한 효과는 가까운 밭의 Goo 퀘스트에 이어 쓰기 좋다. 필요한 글루를 디스펜서로 받을 수 있으면 블렌더용 검드롭을 절약할 수 있다.",
+      "links": ["guides/material-budget", "gear/blender", "bees/gummy-bee"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/glue-dispenser/"]
+    }
+  ],
+  "gear/items/micro-converter": [
+    {
+      "title": "가방 변환과 풍선 변환의 차이",
+      "body": "부스트가 많이 남았고 밭 왕복이 길 때 사용하면 꽃가루를 비우고 계속 캘 수 있다. 파랑 벌집에서는 이 재료만 써서는 벌집 풍선이 변환되지 않으므로 축복 갱신이 필요한 시점에는 돌아가야 한다.",
+      "links": ["guides/blue-hive", "guides/farming-diagnostics"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Micro-Converter", "https://bee-swarm-simulator.fandom.com/wiki/Balloon"]
+    }
+  ],
+  "bees/tabby-bee": [
+    {
+      "title": "Tabby Love와 오래 쓸 자리",
+      "body": "Tabby Love는 최대 1,000회까지 쌓이고 고양이벌의 채집, 변환, 긁기 토큰을 강화한다. 초반에 이 벌을 사는 이유는 구입 직후 수치보다 버프를 일찍 쌓을 수 있다는 점이다. 변환 비중이 커지는 진행 구간을 대비해 벌집의 아래쪽처럼 플레이어에게 가까운 자리에 두는 전략이 있다.",
+      "links": ["guides/progression", "guides/mixed-hive"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/buffs-debuffs/", "https://bssmeta.org/guides/progression"]
+    }
+  ],
+  "bees/vicious-bee": [
+    {
+      "title": "높은 체력의 몹을 상대할 때",
+      "body": "Impale은 주변 몹의 현재 체력에 비례해 피해를 주며 높은 피해에는 보정이 붙는다. 체력이 많은 보스의 초반을 깎는 데 특히 유용하다. 토큰을 가능한 한 바로 밟고, 평타가 자주 빗나가면 공격 벌의 레벨도 살펴본다.",
+      "links": ["mobs/rogue-vicious-bee", "mobs/coconut-crab", "guides/combat-routes"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/ability-tokens/", "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/"]
+    }
+  ],
+  "bees/fuzzy-bee": [
+    {
+      "title": "작은 꽃이 많은 밭에서의 수분",
+      "body": "수분 작용으로 꽃 칸의 꽃 수를 늘리면 해당 칸의 채집량과 재생력이 좋아진다. 밭 자체의 꽃 등급이 채집을 막고 있을 때 가치가 크다. 같은 밭도 서버마다 꽃의 초기 분포에 차이가 있어, 부스트 전 꽃이 남는 곳과 비는 곳을 확인할 만하다.",
+      "links": ["fields", "guides/farming-diagnostics"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/fields/", "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/"]
+    }
+  ],
+  "bees/gummy-bee": [
+    {
+      "title": "Goo 퀘스트에서 토큰을 주운 다음",
+      "body": "구미벌의 토큰으로 Goo를 묻히는 것과 Goo가 있는 꽃을 캐는 것은 다른 단계다. 특정 밭 목표라면 토큰을 주운 뒤 Goo가 남아 있는 꽃 칸 위를 다시 지나간다. 구미곰 동굴의 디스펜서 효과가 있다면 그 시간에 여러 Goo 목표를 겹칠 수 있다.",
+      "links": ["gear/items/glue", "guides/systems/pollen-and-honey"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/gummy-bee/", "https://beeswarmsimulatorwiki.com/wiki/glue-dispenser/"]
+    }
+  ],
+  "bees/buoyant-bee": [
+    {
+      "title": "벌집으로 간 풍선까지 변환",
+      "body": "밭에서 생성된 풍선이 벌집으로 돌아와야 풍선에 담긴 꽃가루를 벌집에서 변환할 수 있다. 큰 풍선을 비우면 축복이 올라갈 수 있고, 기존 축복보다 작은 풍선이라도 끝까지 변환하면 남은 시간이 갱신된다.",
+      "links": ["guides/blue-hive", "bees/tadpole-bee"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Balloon"]
+    }
+  ],
+  "planters/nectar": [
+    {
+      "title": "넥타르 병과 단지",
+      "body": "넥타르 보너스의 세기는 남은 시간에 비례하고 최대 24시간까지 쌓인다. 단지는 부스트를 나중에 할 때 저장하는 용도다. 넥타르 응축기는 남은 넥타르 12시간을 병으로 바꿀 수 있어, 현재 켜진 버프와 인벤토리에 보관한 버프를 따로 관리할 수 있다.",
+      "links": ["guides/planter-rotation"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/nectar/", "https://beeswarmsimulatorwiki.com/wiki/nectar-pot/", "https://beeswarmsimulatorwiki.com/wiki/nectar-condenser/"]
+    }
+  ],
+  "planters/candy-planter": [
+    {
+      "title": "같은 화분도 밭마다 다른 보상",
+      "body": "검드롭이나 왁스 등 특정 아이템을 노릴 때는 캔디 화분 자체의 드롭 목록과 밭 조합별 확정 드롭을 함께 본다. 빠르게 성장하는 장소라도 한 번 받은 확정 드롭은 재획득 대기 시간을 채워야 다시 나온다.",
+      "links": ["planters/drops", "guides/planter-rotation"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Planter"]
+    }
+  ],
+  "quests/polar-bear": [
+    {
+      "title": "전투와 채집을 한 바퀴에 처리",
+      "body": "북극곰 퀘스트는 반복되고 제출하면 Polar Power가 누적돼 벌의 에너지가 늘어난다. 처치 목표가 붙은 퀘스트는 필요한 몹이 다시 나올 시간을 기준으로 잡고, 같은 밭의 꽃가루를 요구하는 검은곰·정령곰 퀘스트가 있을 때 함께 간다.",
+      "links": ["mobs", "guides/combat-routes"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/polar-bear/", "https://beeswarmsimulatorwiki.com/wiki/stats/"]
+    }
+  ],
+  "gear/items/cog-amulet": [
+    {
+      "title": "드라이브 퀘스트 다음에 할 일",
+      "body": "수리 연계 퀘스트를 끝낸 뒤에는 첫 골든 코그모어 등장 구간까지 무리 없이 도달하는 것을 초기 목표로 잡을 수 있다. 초반 채집이 막히는지 전투가 막히는지에 따라 챌린지에서 뽑을 벌과 업그레이드 우선순위가 달라진다.",
+      "links": ["guides/robo-bear", "mobs/golden-cogmower", "gear/items/cog-amulet"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Robo_Bear", "https://bee-swarm-simulator.fandom.com/wiki/Robo_Bear_Challenge"]
+    }
+  ],
+  "gear/tool-comparison": [
+    {
+      "title": "도구 표와 실제 채집을 같이 보는 법",
+      "body": "도구의 칸당 수치와 채집 모양은 자주 서 있는 밭에서 비교한다. 앞 칸에 꽃이 비어 있거나 채집 범위 일부가 밭 바깥에 걸리면 표의 채집량이 그대로 나오지 않는다. 벌 능력으로 들어오는 꽃가루가 많다면 도구 교체와 가방 교체 중 무엇이 한 사이클을 더 줄이는지도 잰다.",
+      "links": ["guides/farming-diagnostics", "guides/progression"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/system-page/", "https://beeswarmsimulatorwiki.com/wiki/fields/"]
+    }
+  ],
+  "gear/beequips": [
+    {
+      "title": "왁싱 전에 장착할 벌부터 정한다",
+      "body": "비큅의 이름이 같아도 장착 조건과 개별 옵션을 확인한다. 벌 한 마리의 채집량을 높이는 옵션은 자주 쓰는 벌에, 벌집 전체의 효과를 높이는 옵션은 조건을 만족하는 벌에 두고 본다. 왁스를 쓰기 전 착용 가능한 벌이 남는지와 같은 역할의 비큅으로 교체하기 쉬운지도 살핀다.",
+      "links": ["guides/beequip-wax", "guides/trading"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/beequip/generation/", "https://bssmeta.org/guides/beequips"]
+    }
+  ],
+  "quests/onett": [
+    {
+      "title": "가방에 적힌 32318",
+      "body": "오넷이 멘 가방에는 꽃가루 수치 32318이 적혀 있다. 2018년 3월 23일, 벌떼 시뮬레이터가 처음 공개된 날을 나타낸다.",
+      "links": ["guides/game-history"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/onett/"]
+    }
+  ],
+  "guides/memory-match": [
+    {
+      "title": "한 번 본 짝부터 회수",
+      "body": "위치를 아는 짝이 있으면 새 카드를 두 장 더 뒤집기 전에 먼저 맞춘다. 짝을 맞춰도 시도 횟수는 한 번 줄어든다. 남은 시도가 한 번이고 알려진 짝이 없다면 새 카드를 먼저 확인해, 같은 그림을 전에 봤다면 그 자리로 두 번째 클릭을 보낸다.",
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/memory-match/"]
+    },
+    {
+      "title": "기계 비용과 추가 시도",
+      "body": "일반 메모리는 2만 5천 꿀로 기본 3회, 클로버·해바라기·호박밭 Hotshot 뱃지마다 1회가 늘어난다. 메가와 나이트·익스트림은 판에 들어갈 때 드는 꿀이 각각 다르다. 승급에 꿀을 모으는 시기에는 일반·메가부터 돌고, 값비싼 판은 추가 시도를 열었거나 노리는 재료가 보상 풀에 있을 때 비교한다.",
+      "links": ["gear/badges", "guides/material-budget"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/memory-match/"]
+    }
+  ],
+  "guides/wind-shrine": [
+    {
+      "title": "바람벌, 밭 부스트, 야생 바람벌",
+      "body": "바람벌 알은 정령 꽃잎을 먼저 기부하고 바람병을 기부해야 노릴 수 있다. 기부에 따른 호감도는 쌓이지만 바람병 몇 개면 알이 나온다는 고정 횟수는 없다. 야생 바람벌의 드롭이 필요하다면 호감도를 쌓는 것과 야생 바람벌이 나오는 기부를 구분한다. 보통 한 번 기부하고 한 시간 뒤 다시 기부할 수 있으므로 큰 밭 부스트를 시작하기 전에 바람이 어느 밭에 걸렸는지 확인한다.",
+      "links": ["bees/windy-bee", "mobs/wild-windy-bee", "quests/spirit-bear", "guides/boost-and-conversion"],
+      "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Wind_Shrine?page=1"]
+    }
+  ]
+}

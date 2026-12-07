@@ -1065,13 +1065,28 @@ def add_guides(wiki, activities):
     wind = wiki.pages["guides/wind-shrine"]
     wind.body = "".join(fact_table(row) for row in activities["wind_shrine_tables"])
     systems = wiki.pages["guides/systems"]
-    featured = [("progression", "35마리와 첫 정령 꽃잎까지"), ("hive-transition", "슈프림 아뮬렛을 얻은 뒤"),
-                ("material-routes", "제작 재료가 부족할 때"), ("boost-and-conversion", "꿀 생산을 늘리고 싶을 때"),
-                ("combat-routes", "스팅어·금알·전투 점수 수급")]
+    featured = [("progression", "35마리와 첫 정령 꽃잎까지"), ("mixed-hive", "신화 벌을 모으기 전의 벌집 구성"),
+                ("hive-transition", "슈프림 아뮬렛을 얻은 뒤"), ("farming-diagnostics", "꽃가루·가방·변환 중 병목 찾기"),
+                ("planter-rotation", "넥타르 유지와 퍼프슈룸 사냥"), ("robo-bear", "로보곰 챌린지 준비")]
     choices = "".join(wiki.row(overview, "guides/" + route, note) for route, note in featured)
     overview.body = section("진행 단계와 목표", '<ul class="entry-list">' + choices + "</ul>")
     overview.body += wiki.directory("전체 공략", groups.items()) + section("게임 시스템과 활동", pills(
         wiki.link(overview, route) for route in (systems.route, memory.route, wind.route)))
+
+
+def add_play_notes(wiki):
+    for route, notes in load("play-notes").items():
+        try:
+            page = wiki.pages[route]
+        except KeyError as exc:
+            raise ValueError(f"Unknown play notes page: {route}") from exc
+        parts = []
+        for note in notes:
+            prose = f'<p class="prose">{h(note["body"])}</p>'
+            links = pills(wiki.link(page, target) for target in note.get("links", []))
+            parts.append(section(note["title"], prose + links))
+            page.keywords += " " + note["title"] + " " + note["body"]
+        page.body += "".join(parts)
 
 
 def build_system_guides(wiki):
@@ -1341,6 +1356,7 @@ def main():
     add_macro(wiki)
     build_system_guides(wiki)
     add_guides(wiki, load("activities"))
+    add_play_notes(wiki)
     community = "".join(f'<li><a href="{attr_url(url)}"><span>{h(label)}</span>{icon("arrow")}</a></li>'
                         for label, url in COMMUNITY_LINKS)
     introduction = (
