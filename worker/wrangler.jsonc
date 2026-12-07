@@ -8,5 +8,7 @@
   "build": { "command": "python build-data.py" },
   "assets": { "directory": "data/pages", "binding": "WIKI", "run_worker_first": true },
   "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "USAGE", "class_name": "DailyUsage" }] },
+  "migrations": [{ "tag": "usage-v1", "new_sqlite_classes": ["DailyUsage"] }],
   "ratelimits": [{ "name": "ASK_LIMIT", "namespace_id": "981701", "simple": { "limit": 5, "period": 60 } }]
 }

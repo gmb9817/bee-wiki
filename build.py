@@ -1327,14 +1327,21 @@ def home_ask():
     if endpoint and not re.fullmatch(r"https://[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/ask", endpoint):
         raise ValueError("Invalid Workers AI endpoint")
     return f'''<section class="section wiki-ask" aria-labelledby="wiki-ask-title">
-  <h2 id="wiki-ask-title">위키에 물어보기</h2>
+  <h2 id="wiki-ask-title">벌심 AI</h2>
   <form class="wiki-ask-form" data-wiki-ask="{h(endpoint)}" action="search/index.html">
     <label class="visually-hidden" for="wiki-question">벌떼 시뮬레이터 질문</label>
     <input id="wiki-question" name="q" type="text" placeholder="예: 스타 트릿은 어떻게 얻어요?" minlength="2" maxlength="300" autocomplete="off" required>
     <button type="submit">질문하기</button>
   </form>
-  <p class="wiki-ask-hint">퀘스트, 벌, 장비, 공략 등 위키 문서를 바탕으로 답해요.</p>
+  <div class="wiki-ask-meta">
+    <p class="wiki-ask-hint">벌심 위키 문서를 바탕으로 답해요.</p>
+    <p class="wiki-ask-quota" title="벌심 AI에서 기록한 사용량으로 추정합니다. 매일 한국 시간 오전 9시에 초기화됩니다.">남은 무료량 <strong data-wiki-quota>확인 중</strong></p>
+  </div>
   <div class="wiki-ask-result" hidden>
+    <div class="wiki-ask-progress" data-wiki-progress hidden>
+      <div class="wiki-ask-progress-line"><span data-wiki-stage role="status"></span><span data-wiki-percent aria-hidden="true"></span></div>
+      <progress max="100" value="0" aria-label="답변 단계 진행률"></progress>
+    </div>
     <p data-wiki-answer role="status" aria-live="polite"></p>
     <ul data-wiki-links aria-label="참고한 위키 문서" hidden></ul>
     <a data-wiki-search href="search/index.html" hidden>위키에서 검색하기</a>

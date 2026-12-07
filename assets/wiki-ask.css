@@ -9,8 +9,8 @@
   flex: 1;
   inline-size: 0;
   min-inline-size: 0;
-  min-block-size: 48px;
-  padding: 9px 12px;
+  min-block-size: 44px;
+  padding: 7px 12px;
   border: 1px solid #ccba91;
   border-radius: 8px;
   background: #fff;
@@ -20,7 +20,7 @@
 
 .wiki-ask-form button {
   flex: none;
-  padding: 8px 16px;
+  padding: 5px 15px;
   border: 0;
   border-radius: 8px;
   background: var(--honey);
@@ -30,6 +30,18 @@
 .wiki-ask-form button:hover:not(:disabled) { background: #f2bc26; }
 .wiki-ask-form button:disabled { background: var(--rail); cursor: wait; }
 .wiki-ask-hint { color: var(--muted); font-size: 13px; }
+
+.wiki-ask-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3px 12px;
+  max-inline-size: 680px;
+}
+
+.wiki-ask-quota { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.wiki-ask-quota strong { color: #694900; white-space: nowrap; }
 
 .wiki-ask-result {
   max-inline-size: 680px;
@@ -45,6 +57,36 @@
 .wiki-ask-result ul { margin: 8px 0 0; padding-inline-start: 20px; }
 .wiki-ask-result a { color: #694900; text-decoration: underline; text-underline-offset: 3px; }
 .wiki-ask-result > a { display: inline-block; margin-block-start: 8px; }
+
+.wiki-ask-progress-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #694900;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.wiki-ask-progress progress {
+  display: block;
+  inline-size: 100%;
+  block-size: 5px;
+  margin-block: 7px 0;
+  appearance: none;
+  border: 0;
+  border-radius: 5px;
+  background: #ead8a7;
+  color: #ac7500;
+}
+
+.wiki-ask-progress progress::-webkit-progress-bar { border-radius: 5px; background: #ead8a7; }
+.wiki-ask-progress progress::-webkit-progress-value { border-radius: 5px; background: #ac7500; transition: width .22s ease-out; }
+.wiki-ask-progress progress::-moz-progress-bar { border-radius: 5px; background: #ac7500; }
+.wiki-ask-progress + p:not(:empty) { margin-block-start: 11px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wiki-ask-progress progress::-webkit-progress-value { transition: none; }
+}
 
 @media (max-width: 380px) {
   .wiki-ask-form button { padding-inline: 10px; }

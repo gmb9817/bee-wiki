@@ -1,3 +1,4 @@
+import { DurableObject } from 'cloudflare:workers';
 import postings from './data/postings.mjs';
 
 const MODEL = '@cf/google/gemma-4-26b-a4b-it';
@@ -5,6 +6,7 @@ const ORIGINS = new Set(['https://bee-wiki.kro.kr', 'http://bee-wiki.kro.kr', 'h
 const STOP = new Set(['이거', '저거', '있어', '알려줘', '뭐야', '뭐임', '뭐가', '어떻게', '어디서', '얼마야', '좋아', '받아', '지금', '있는지', '방법', 'please', 'what', 'when', 'where', 'how', 'and', 'the', 'is', 'it', 'to', 'of', 'for']);
 const UNKNOWN = '현재 위키 자료에서 이 질문의 답을 확인하기 어려워요.';
 const DOCS_PER_FILE = 32;
+const DAILY_ALLOWANCE = 10000;
 const PROMPT = [
   '너는 한국어 벌떼 시뮬레이터 위키의 질문 도우미다.',
   '제공된 문서의 사실만 사용해 한국어 존댓말로 간단히 답하라. 보상, 가격, 수치는 문서 그대로 쓴다.',
@@ -116,20 +118,96 @@ function modelAnswer(result, documents) {
   return answer && links.length ? { answer, links } : { answer: UNKNOWN, links: [] };
 }
 
+export class DailyUsage extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env);
+    this.sql = ctx.storage.sql;
+    this.sql.exec('CREATE TABLE IF NOT EXISTS usage (id INTEGER PRIMARY KEY, used REAL NOT NULL)');
+  }
+
+  read() {
+    return this.sql.exec('SELECT used FROM usage WHERE id = 1').toArray()[0]?.used ?? 0;
+  }
+
+  add(neurons) {
+    return this.sql.exec(
+      'INSERT INTO usage VALUES (1, ?) ON CONFLICT (id) DO UPDATE SET used = used + excluded.used RETURNING used',
+      neurons
+    ).one().used;
+  }
+}
+
+async function usage(env, date, neurons) {
+  try {
+    const day = date.toISOString().slice(0, 10);
+    const meter = env.USAGE.getByName(day);
+    const used = neurons === undefined ? await meter.read() : await meter.add(neurons);
+    return { limit: DAILY_ALLOWANCE, remaining: Math.max(0, Math.floor(DAILY_ALLOWANCE - used)), day, used };
+  } catch {
+    return null;
+  }
+}
+
+async function answerQuestion(question, env, progress) {
+  try {
+    progress('retrieving');
+    const documents = await readDocuments(question, env);
+    if (!documents.length) return { data: { answer: UNKNOWN, links: [] } };
+    const context = documents.map(({ title, lines }, index) => ({ id: index + 1, title, text: evidence(lines, question) }));
+    progress('generating');
+    const chargedAt = new Date();
+    const result = await env.AI.run(MODEL, {
+      messages: [{ role: 'system', content: PROMPT }, { role: 'user', content: JSON.stringify({ question, context }) }],
+      max_tokens: 420, temperature: 0.2, response_format: { type: 'json_object' },
+      chat_template_kwargs: { enable_thinking: false }, store: false
+    });
+    progress('finalizing');
+    const neurons = result?.usage?.neurons;
+    const budget = Number.isFinite(neurons) && neurons > 0 ? await usage(env, chargedAt, neurons) : null;
+    return { data: { ...modelAnswer(result, documents), usage: budget } };
+  } catch (error) {
+    if (/429|quota|neurons|rate.limit|daily allocation/i.test(String(error))) return { data: { error: 'ai_limit' }, status: 429 };
+    return { data: { error: 'unavailable' }, status: 503 };
+  }
+}
+
+function streamAnswer(question, env, ctx, headers) {
+  const encoder = new TextEncoder();
+  let cancelled = false;
+  const body = new ReadableStream({
+    start(controller) {
+      const send = event => {
+        if (!cancelled) controller.enqueue(encoder.encode(JSON.stringify(event) + '\n'));
+      };
+      ctx.waitUntil(answerQuestion(question, env, stage => send({ stage })).then(({ data }) => {
+        send({ result: data });
+        if (!cancelled) controller.close();
+      }));
+    },
+    cancel() { cancelled = true; }
+  });
+  return new Response(body, { headers: { ...headers, 'Content-Type': 'application/x-ndjson; charset=utf-8' } });
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === '/health' && request.method === 'GET') return Response.json({ ready: Boolean(env.AI && env.WIKI && env.ASK_LIMIT) });
-    if (url.pathname !== '/ask') return new Response(null, { status: 404 });
+    if (url.pathname !== '/ask' && url.pathname !== '/usage') return new Response(null, { status: 404 });
 
     const origin = request.headers.get('Origin');
     if (!ORIGINS.has(origin)) return new Response(null, { status: 403 });
     const headers = { 'Access-Control-Allow-Origin': origin, 'Vary': 'Origin', 'Cache-Control': 'no-store' };
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: {
-      ...headers, 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '600'
+      ...headers, 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '600'
     } });
 
     const json = (data, status = 200) => Response.json(data, { status, headers });
+    if (url.pathname === '/usage') {
+      if (request.method !== 'GET') return json({ error: 'method' }, 405);
+      const budget = await usage(env, new Date());
+      return budget ? json({ usage: budget }) : json({ error: 'unavailable' }, 503);
+    }
     if (request.method !== 'POST') return json({ error: 'method' }, 405);
     const question = await readQuestion(request);
     if (question.length < 2 || question.length > 300) return json({ error: 'question_length' }, 400);
@@ -137,17 +215,10 @@ export default {
     try {
       const { success } = await env.ASK_LIMIT.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
       if (!success) return json({ error: 'rate_limit' }, 429);
-      const documents = await readDocuments(question, env);
-      if (!documents.length) return json({ answer: UNKNOWN, links: [] });
-      const context = documents.map(({ title, lines }, index) => ({ id: index + 1, title, text: evidence(lines, question) }));
-      const result = await env.AI.run(MODEL, {
-        messages: [{ role: 'system', content: PROMPT }, { role: 'user', content: JSON.stringify({ question, context }) }],
-        max_tokens: 420, temperature: 0.2, response_format: { type: 'json_object' },
-        chat_template_kwargs: { enable_thinking: false }, store: false
-      });
-      return json(modelAnswer(result, documents));
-    } catch (error) {
-      if (/429|quota|neurons|rate.limit|daily allocation/i.test(String(error))) return json({ error: 'ai_limit' }, 429);
+      if (request.headers.get('Accept')?.includes('application/x-ndjson')) return streamAnswer(question, env, ctx, headers);
+      const { data, status } = await answerQuestion(question, env, () => {});
+      return json(data, status);
+    } catch {
       return json({ error: 'unavailable' }, 503);
     }
   }
