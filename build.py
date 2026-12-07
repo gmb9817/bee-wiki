@@ -303,7 +303,7 @@ class Wiki:
         else:
             heading = ('<div class="home-heading"><h1 class="home-title">벌심 위키입니다</h1>'
                        f'<a class="play-link" href="{GAME}" aria-label="Roblox에서 벌떼 시뮬레이터 플레이">'
-                       '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13L18 12z"/></svg>플레이</a></div>')
+                       '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13L18 12z"/></svg></a></div>')
         return f'''<!doctype html>
 <html lang="ko">
 <head>
