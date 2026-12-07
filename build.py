@@ -16,6 +16,10 @@ DATA = ROOT / "research"
 ASSETS = ROOT / "assets"
 WIKI = "https://beeswarmsimulatorwiki.com/wiki/"
 GAME = "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator"
+COMMUNITY_LINKS = (
+    ("벌떼 시뮬레이터 공식 디스코드", "https://discord.com/invite/bee"),
+    ("벌떼 시뮬레이터 오픈채팅", "https://open.kakao.com/o/pUjfvLYi"),
+)
 CHECKED = "2026-12-07"
 NAV = {
     "": ("메인", "home"),
@@ -269,6 +273,7 @@ class Wiki:
         image = page.relative("bee-swarm.jpg")
         about = self.link(page, "sources", "출처와 확인 기준")
         title = f"{page.title} · 벌심 위키" if page.route else "벌심 위키"
+        heading = f'<h1 class="visually-hidden">{h(page.title)}</h1>' if page.route else '<h1 class="home-title">벌심 위키입니다</h1>'
         return f'''<!doctype html>
 <html lang="ko">
 <head>
@@ -300,7 +305,7 @@ class Wiki:
         <button type="submit">검색</button>
       </form>
     </div>
-    <h1 class="visually-hidden">{h(page.title)}</h1>
+    {heading}
     {page.body}
     <footer class="footer">벌떼 시뮬레이터 비공식 한국어 팬 위키 <span aria-hidden="true">·</span> {about}</footer>
   </main>
@@ -1180,7 +1185,9 @@ def main():
     add_macro(wiki)
     systems = build_system_guides(wiki)
     links = "".join(f'<li><a href="{h(home.relative(page.path))}">{h(page.title)}<small>{h(page.subtitle)}</small>{icon("arrow")}</a></li>' for page in systems)
-    home.body = section("게임 시스템", f'<ul class="guide-list">{links}</ul>')
+    community = "".join(f'<li><a href="{attr_url(url)}"><span>{h(label)}</span>{icon("arrow")}</a></li>'
+                        for label, url in COMMUNITY_LINKS)
+    home.body = section("커뮤니티", f'<ul class="guide-list community-list">{community}</ul>') + section("게임 시스템", f'<ul class="guide-list">{links}</ul>')
     if any(not page.body for page in wiki.pages.values()):
         raise ValueError("Empty page generated")
     wiki.write()

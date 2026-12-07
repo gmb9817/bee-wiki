@@ -29,6 +29,8 @@
     .guide-list a,.results a{display:flex;align-items:center;gap:12px;padding:10px 1px;border-bottom:1px solid var(--line)}
     .guide-list small{margin-left:auto;color:var(--muted);font-size:12px}
     .guide-list svg{width:16px;height:16px;color:#8b651d}
+    .home-title{font-size:clamp(24px,3vw,30px);line-height:1.35;font-weight:800;margin:0 0 22px;letter-spacing:-.035em}
+    .community-list svg{margin-inline-start:auto}
     .side{background:var(--rail);border-right:1px solid var(--rail-line);padding:28px 22px;min-width:0}
     .side-inner{position:sticky;top:28px}
     figure{margin:0}
