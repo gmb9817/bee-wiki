@@ -916,8 +916,9 @@ def add_gear(wiki, items, bees, recipes, badges, equip_tables, npcs):
             tool_rows.append([wiki.link(tool_page, page.route, english=True), h(collection or "조건에 따라 달라짐"),
                               rewards(wiki, tool_page, record.get("cost", [])), h(localize(record.get("shop_en", [])))])
         cost = rewards(wiki, page, record.get("cost", []))
-        if record.get("shop_en"):
-            cost += facts([("획득처", h(localize(record["shop_en"])))])
+        shops = [shop for shop in record.get("shop_en", []) if shop and shop != "None"]
+        if shops:
+            cost += facts([("획득처", h(localize(shops)))])
         recipe = recipes_by_name.get(record["name_en"])
         recipe_html = rewards(wiki, page, recipe["ingredients"]) if recipe else ""
         note, _ = item_notes.get(record["id"], ("", ""))
