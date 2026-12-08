@@ -36,6 +36,8 @@
 
 주요 게임 수치는 [Bee Swarm Simulator Wiki](https://beeswarmsimulatorwiki.com/)와 [Fandom 원문](https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki)을 바탕으로 재구성했다. 원자료의 CC BY-SA 4.0 표기와 저자·이미지 정보는 원문을 따른다. 문서별 근거의 URL은 데이터에 보관한다.
 
+벌집 사진 분석의 `assets/hive-templates.js`에는 얼굴의 윤곽·색상 비교값이 들어 있다. 비교값은 [벌집 위키의 스크린샷](https://beeswarmsimulatorwiki.com/wiki/hive/), 개별 벌 도감의 실제 벌집 칸 예시, [벌 얼굴 참조 시트](https://github.com/CarterH1234/BSS-Hive-Builder)에서 만들었다. 참조 사진과 업로드한 사용자 사진은 사이트 파일에 저장하지 않는다.
+
 ## 주제별 교차 확인
 
 | 분야 | 확인한 사이트와 적용 |

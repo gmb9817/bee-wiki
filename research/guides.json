@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "promo-codes",
+      "group": "자원과 제작",
+      "title": "보상 코드",
+      "summary": "벌떼 시뮬레이터 코드, 보상, 클럽 가입 조건",
+      "aliases": ["코드", "프로모션 코드", "리딤 코드", "무료 티켓 코드", "Bee Swarm Simulator Codes", "Promo Codes", "Redeem", "Roblox codes", "fourtunate", "15MMembers"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "입력 방법",
+          "body": "게임 왼쪽 톱니바퀴를 눌러 설정을 열고, 상단 Promo Codes에 코드를 붙여 넣은 뒤 Redeem을 누른다. 코드는 계정당 한 번 받을 수 있다. 클럽 전용 코드는 Roblox에서 Bee Swarm Simulator Club에 가입한 계정으로 사용한다. 밭이나 바람 부스트는 받자마자 시작하므로 해당 밭에서 채집할 준비를 한 뒤 입력한다.",
+          "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Codes", "https://bssmeta.org/codes"]
+        },
+        {
+          "title": "사용 가능으로 안내된 코드",
+          "body": "2026년 12월 8일 공개 목록을 교차 확인했다. 게임 내 입력 여부는 계정의 사용 이력과 코드 만료 시점에 따라 달라질 수 있다.",
+          "table": [
+            ["코드", "보상", "조건"],
+            ["38217", "티켓 5장", "—"],
+            ["Bopmaster", "티켓 5장", "—"],
+            ["Connoisseur", "티켓 5장", "—"],
+            ["Crawlers", "티켓 5장", "—"],
+            ["Roof", "티켓 5장", "—"],
+            ["Nectar", "꿀 5,000", "—"],
+            ["BeesBuzz123", "검드롭 10개, 비터베리 5개, 바람병 1개", "—"],
+            ["ClubBean", "매직빈 1개, 파인애플밭 부스트 ×2", "클럽 가입"],
+            ["15MMembers", "마시멜로 벌 1개, 빨간 풍선 1개, 과일 4종·비터베리·검드롭 각 15개, 대나무밭·장미밭·코코넛밭 부스트와 바람", "클럽 가입"],
+            ["FOURtunate", "마시멜로 벌 1개, 과일 4종·마이크로 컨버터·필드 주사위·검드롭·젤리빈·스팅어 각 4개", "클럽 가입 필요 여부는 목록마다 다름"]
+          ],
+          "sources": ["https://bssmeta.org/codes", "https://www.pcgamer.com/roblox/bee-swarm-simulator-codes/", "https://roblox.mgame.gg/guides/bee-swarm-simulator-codes"]
+        },
+        {
+          "title": "사용 여부가 엇갈리는 코드",
+          "body": "ThreeBeeVee, Wax, ClubConverters, GumdropsForScience는 사용 가능과 만료 표기가 엇갈린다. Connoisseurs는 끝에 s가 붙는 별도 코드로, 최근 목록에서는 만료로 표기된다. 티켓 5장 코드는 Connoisseur로 입력한다.",
+          "sources": ["https://roblox.mgame.gg/guides/bee-swarm-simulator-codes", "https://www.dexerto.com/roblox/roblox-bee-swarm-simulator-codes-1664631/"]
+        }
+      ],
+      "links": ["guides/progression", "guides/boost-and-conversion"]
+    },
+    {
       "id": "bee-leveling",
       "group": "성장과 벌집",
       "title": "벌 레벨을 빠르게 올리는 법",
@@ -977,8 +1016,54 @@
         "gear/items/honey-mask",
         "gear/items/diamond-mask",
         "fields/hub-field",
+        "guides/sticker-seeker",
         "guides/sticker-printer",
         "guides/trading"
+      ]
+    },
+    {
+      "id": "sticker-seeker",
+      "group": "전투와 수집",
+      "title": "스티커 시커로 스티커 찾기",
+      "summary": "숨은 시커 스티커, 무지개 토큰, 밭별 드롭",
+      "aliases": ["스티커 시커", "Sticker Seeker", "Sticker-Seeker", "시커 퀘스트", "무지개 스티커 토큰", "별자리 스티커 파밍"],
+      "legacy": [],
+      "sections": [
+        {
+          "title": "퀘스트에 필요한 스티커 찾기",
+          "body": "시커를 장착한 상태로 하이브 허브의 퀘스트 기계에 말을 건다. 목표에 구역이 적혀 있으면 해당 구역에서 벽, 간판, 구조물 등 표면에 붙은 시커 스티커를 찾는다. 찾은 표식을 직접 클릭하면 퀘스트의 발견 횟수가 올라간다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/sticker-seeker-quest-machine/"]
+        },
+        {
+          "title": "채집 중 스티커 발견 알림이 뜨면",
+          "body": "시커가 뭔가를 파냈다는 알림이 뜨면 현재 밭을 훑어 무지개 토큰을 줍는다. 토큰은 밭의 무작위 꽃칸에 나타나므로, 채집하던 자리 주변에 안 보이면 가장자리까지 확인한다. 숨은 시커 스티커는 클릭하고, 채집 중 나온 무지개 토큰은 캐릭터가 밟아서 줍는다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/sticker-seeker/index.html"]
+        },
+        {
+          "title": "목표 스티커에 맞춰 밭 고르기",
+          "table": [
+            ["목표", "시커를 쓰는 밭", "조건"],
+            ["Doodle S", "거미밭", "희귀"],
+            ["Orange Step Array", "해바라기밭 또는 호박밭", "매우 낮은 확률"],
+            ["Jack-O-Lantern", "호박밭", "매우 낮은 확률"],
+            ["Capricorn Star Sign · Cancer Star Sign", "스텀프밭", "밤에만 등장, 확률 매우 낮음"]
+          ],
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/sticker-seeker/index.html"]
+        },
+        {
+          "title": "꿀을 모을 때 도구 바꾸는 기준",
+          "body": "시커의 기본 도구 채집량은 1초에 13칸 × 10으로 초당 130이다. 도자기 국자는 0.7초에 49칸 × 3으로 초당 210이고 흰 꽃가루 보너스도 있다. 시커 꽃가루나 밭 전용 스티커가 목표인 동안 시커를 쓰고, 그 목표를 마친 뒤 꿀을 모을 때는 일반 채집 도구로 갈아 끼운다. 초당 꽃가루 수치는 도구 기본값이라 실제 벌집 수익은 벌, 밭, 버프에 따라 달라진다.",
+          "sources": ["https://beeswarmsimulatorwiki.com/wiki/sticker-seeker/index.html", "https://bee-swarm-simulator.fandom.com/wiki/Porcelain_Dipper"]
+        }
+      ],
+      "links": [
+        "gear/items/sticker-seeker",
+        "gear/tool-comparison",
+        "fields/hub-field",
+        "fields/spider-field",
+        "fields/stump-field",
+        "fields/pumpkin-patch",
+        "guides/stickers"
       ]
     },
     {

@@ -23,12 +23,26 @@
       "sources": ["https://bssmeta.org/guides/", "https://beeswarmsimulatorwiki.com/wiki/nectar/"]
     }
   ],
+  "gear/items/sticker-seeker": [
+    {
+      "title": "발견 알림이 뜨면 밭 한 바퀴",
+      "body": "꽃가루 채집 중 시커가 스티커를 파냈다는 알림이 뜨면 밭에 나타난 무지개 토큰을 밟아 줍는다. 시커 퀘스트에서 지정한 구역의 숨은 표식은 벽이나 구조물에서 찾아 클릭한다.",
+      "links": ["guides/sticker-seeker", "guides/stickers"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/sticker-seeker/index.html"]
+    }
+  ],
   "fields/stump-field": [
     {
       "title": "달팽이 생존 여부에 따라 달라지는 벌 역할",
       "body": "달팽이가 살아 있는 동안 공격에 붙은 벌은 일반 채집에 덜 참여한다. 꽃가루 뱃지를 목표로 왔다면 처치 뒤 채집하는 경우와 수익을 따로 비교한다. 처치가 목표라면 잠깐 자리를 떠나도 체력이 저장되므로 몹 퀘스트나 화분 회수 때문에 시간을 전부 비워둘 필요는 없다.",
       "links": ["mobs/stump-snail", "guides/farming-diagnostics"],
       "sources": ["https://bee-swarm-simulator.fandom.com/wiki/Stump_Field", "https://bee-swarm-simulator.fandom.com/wiki/Stump_Snail"]
+    },
+    {
+      "title": "밤의 별자리 스티커",
+      "body": "스텀프밭에서 스티커 시커로 Capricorn Star Sign과 Cancer Star Sign을 얻을 기회는 밤에 생긴다. 낮에는 꿀이나 달팽이 처치를 진행하다가 밤에 시커로 바꿔 볼 수 있다.",
+      "links": ["gear/items/sticker-seeker", "guides/sticker-seeker"],
+      "sources": ["https://beeswarmsimulatorwiki.com/wiki/sticker-seeker/index.html"]
     }
   ],
   "fields/pepper-patch": [

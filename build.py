@@ -239,6 +239,9 @@ class Wiki:
         self.icons = (ASSETS / "icons.inc").read_text(encoding="utf-8")
         self.stylesheet_url = versioned_asset("assets/wiki.css")
         self.level_script_url = versioned_asset("assets/bee-level.js")
+        self.hive_scripts = tuple(versioned_asset("assets/" + name) for name in
+                                  ("hive-templates.js", "hive-scan.js", "hive-review.js"))
+        self.hive_style_url = versioned_asset("assets/hive-scan.css")
         self.site_script_url = versioned_asset("assets/wiki.js")
         self.ask_script_url = versioned_asset("assets/wiki-ask.js")
         self.ask_style_url = versioned_asset("assets/wiki-ask.css")
@@ -315,6 +318,9 @@ class Wiki:
         index = page.relative(self.search_index_url)
         search_script = f'<script defer src="{index}"></script>' if page.route == "search" else ""
         tool_script = f'<script defer src="{page.relative(self.level_script_url)}"></script>' if page.route == "tools/bee-level" else ""
+        if page.route == "tools/hive-scan":
+            tool_script = f'<link rel="stylesheet" href="{page.relative(self.hive_style_url)}">' + "".join(
+                f'<script defer src="{page.relative(url)}"></script>' for url in self.hive_scripts)
         ask_assets = (f'\n<link rel="stylesheet" href="{self.ask_style_url}">\n'
                       f'<script defer src="{self.ask_script_url}"></script>') if not page.route else ""
         search_path = page.relative(self.pages["search"].path)
@@ -1074,7 +1080,8 @@ def add_guides(wiki, activities):
     wind = wiki.pages["guides/wind-shrine"]
     wind.body = "".join(fact_table(row) for row in activities["wind_shrine_tables"])
     systems = wiki.pages["guides/systems"]
-    featured = [("progression", "35마리와 첫 정령 꽃잎까지"), ("mixed-hive", "신화 벌을 모으기 전의 벌집 구성"),
+    featured = [("promo-codes", "코드 목록과 입력 방법"), ("progression", "35마리와 첫 정령 꽃잎까지"),
+                ("mixed-hive", "신화 벌을 모으기 전의 벌집 구성"),
                 ("hive-transition", "슈프림 아뮬렛을 얻은 뒤"), ("farming-diagnostics", "꽃가루·가방·변환 중 병목 찾기"),
                 ("planter-rotation", "넥타르 유지와 퍼프슈룸 사냥"), ("robo-bear", "로보곰 챌린지 준비")]
     choices = "".join(wiki.row(overview, "guides/" + route, note) for route, note in featured)
@@ -1238,7 +1245,58 @@ def add_tools(wiki, bees):
         "레벨별 기준표", table(("레벨 구간", "구간 유대감", "간식 · 100%", "꿀 · 상점 최고 단가"), table_rows, "레벨별 필요 유대감")
     )
     overview = wiki.pages["tools"]
-    overview.body = section("계산기", '<ul class="entry-list">' + wiki.row(overview, page.route, page.subtitle) + "</ul>")
+    scanner = add_hive_scanner(wiki, bees)
+    overview.body = section("도구", '<ul class="entry-list">' +
+                            wiki.row(overview, page.route, page.subtitle) +
+                            wiki.row(overview, scanner.route, scanner.subtitle) + "</ul>")
+
+
+def add_hive_scanner(wiki, bees):
+    page = wiki.add("tools/hive-scan", "벌집 사진 분석", "tools", english="Hive Scanner",
+                    aliases=("벌집 스캔", "벌 종류 세기", "벌 마릿수", "벌집 사진 인식"),
+                    subtitle="벌집 스크린샷의 벌 종류와 마릿수 집계")
+    options = "".join(
+        f'<option value="{h(bee["id"])}">{h(bee["name_ko"])} · {h(bee["name_en"])}</option>'
+        for bee in sorted(bees, key=lambda bee: bee["name_ko"])
+    )
+    page.body = section("벌집 사진 분석", f'''
+      <div class="hive-tool" data-hive-tool>
+        <p class="prose">벌집 하나를 정면에서 크게 찍은 사진을 선택한다. 사진은 브라우저 안에서만 처리된다.</p>
+        <label class="hive-upload" for="hive-file">벌집 사진 선택</label>
+        <input id="hive-file" type="file" accept="image/*">
+        <p class="status" data-hive-status role="status" aria-live="polite"></p>
+        <div data-hive-preview hidden>
+          <div class="hive-preview"><canvas data-hive-canvas aria-label="번호가 표시된 벌집 사진"></canvas></div>
+          <div class="hive-actions">
+            <button type="button" data-hive-crop aria-pressed="false">벌집 범위 선택</button>
+            <button type="button" data-hive-add aria-pressed="false">빠진 칸 추가</button>
+          </div>
+        </div>
+        <div class="hive-output" data-hive-output hidden>
+          <div>
+            <h3>벌 종류별 마릿수</h3>
+            <p class="status" data-hive-total></p>
+            <ul class="hive-counts" data-hive-counts></ul>
+          </div>
+          <div>
+            <h3>벌집 칸 확인</h3>
+            <p class="status">틀린 번호를 선택해 벌 종류를 바꾼다. 빈 칸은 집계에서 제외할 수 있다.</p>
+            <label for="hive-cell">사진 속 번호</label>
+            <select id="hive-cell" data-hive-cell></select>
+            <div data-hive-edit hidden>
+              <label for="hive-bee">벌 종류</label>
+              <select id="hive-bee" data-hive-bee>
+                <option value="">판독 불가</option><option value="-">빈 칸 · 제외</option>{options}
+              </select>
+              <p class="status" data-hive-hint hidden></p>
+              <button type="button" data-hive-save>적용</button>
+            </div>
+          </div>
+        </div>
+        <noscript><p>사진을 분석하려면 JavaScript가 필요하다.</p></noscript>
+      </div>
+    ''')
+    return page
 
 
 def add_macro(wiki):
