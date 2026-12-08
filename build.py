@@ -276,6 +276,7 @@ class Page:
             '<meta property="og:site_name" content="벌심 위키">',
         ]
         if not self.route:
+            tags.append('<meta name="google-site-verification" content="9hcZSq-0djPJw3Y8Xi_v8I-lDGyjr1BxVT3-ItEvaNE">')
             website = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "벌심 위키",
                                   "alternateName": "벌심위키", "url": url, "inLanguage": "ko"}, ensure_ascii=False)
             tags.append(f'<script type="application/ld+json">{website}</script>')
