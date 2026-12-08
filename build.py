@@ -17,6 +17,27 @@ DATA = ROOT / "research"
 ASSETS = ROOT / "assets"
 WIKI = "https://beeswarmsimulatorwiki.com/wiki/"
 GAME = "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator"
+SITE_URL = "https://bee-wiki.kro.kr"
+SEARCH_TITLES = {
+    "": "벌심 위키 - 벌떼 시뮬레이터 한국어 위키",
+    "guides/promo-codes": "벌떼 시뮬레이터 코드와 보상",
+    "tools/bee-level": "벌떼 시뮬레이터 벌 레벨업 계산기",
+    "tools/hive-scan": "벌떼 시뮬레이터 벌집 사진 분석",
+}
+SEARCH_DESCRIPTIONS = {
+    "": "로블록스 벌떼 시뮬레이터(Bee Swarm Simulator) 한국어 위키. 퀘스트 목표와 보상, 벌 도감, 장비 재료, 코드, 벌 레벨업 계산기와 벌집 사진 분석을 한곳에서 확인한다.",
+    "guides/promo-codes": "벌떼 시뮬레이터 보상 코드와 코드별 티켓·아이템·부스트, 클럽 가입 조건, 게임에서 코드를 입력하는 방법.",
+    "tools/bee-level": "벌 종류, 현재 레벨과 유대감, 목표 레벨을 선택해 필요한 간식 수와 꿀 비용을 계산한다.",
+    "tools/hive-scan": "벌집 스크린샷을 브라우저에서 분석해 벌 종류와 마릿수를 센다. 사진에서 놓치거나 잘못 판독한 벌은 직접 수정할 수 있다.",
+}
+SECTION_DESCRIPTIONS = {
+    "quests": "퀘스트 목표와 보상",
+    "bees": "벌 능력, 선호 먹이, 영재 보너스",
+    "gear": "장비와 아이템의 효과 및 획득 정보",
+    "fields": "밭의 위치, 출현 몹과 채집 정보",
+    "mobs": "몹의 출현 조건, 전투 점수와 보상",
+    "planters": "화분과 넥타르의 효과 및 수확 정보",
+}
 COMMUNITY_LINKS = (
     ("벌떼 시뮬레이터 공식 디스코드", "https://discord.com/invite/bee"),
     ("벌떼 시뮬레이터 오픈채팅", "https://open.kakao.com/o/pUjfvLYi"),
@@ -210,6 +231,10 @@ def versioned_asset(path):
     return path + "?v=" + sha256(content).hexdigest()[:12]
 
 
+def canonical_url(route):
+    return f"{SITE_URL}/{route.strip('/')}/" if route else SITE_URL + "/"
+
+
 @dataclass
 class Page:
     route: str
@@ -228,6 +253,38 @@ class Page:
 
     def relative(self, target):
         return posixpath.relpath(target, self.route or ".")
+
+    @property
+    def indexable(self):
+        return self.section in NAV
+
+    def search_head(self):
+        if not self.indexable:
+            return '<meta name="robots" content="noindex">'
+        url = canonical_url(self.route)
+        description = SEARCH_DESCRIPTIONS.get(self.route)
+        if not description:
+            name = f"{self.title} ({self.english})" if self.english and self.english != self.title else self.title
+            detail = self.subtitle or SECTION_DESCRIPTIONS.get(self.section, "벌떼 시뮬레이터 공략과 게임 정보")
+            description = f"{name} · {detail}"
+        tags = [
+            f'<link rel="canonical" href="{h(url)}">',
+            f'<meta name="description" content="{h(description)}">',
+            f'<meta property="og:url" content="{h(url)}">',
+            f'<meta property="og:title" content="{h(self.search_title)}">',
+            f'<meta property="og:description" content="{h(description)}">',
+            '<meta property="og:site_name" content="벌심 위키">',
+        ]
+        if not self.route:
+            website = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "벌심 위키",
+                                  "alternateName": "벌심위키", "url": url, "inLanguage": "ko"}, ensure_ascii=False)
+            tags.append(f'<script type="application/ld+json">{website}</script>')
+        return "\n".join(tags)
+
+    @property
+    def search_title(self):
+        title = SEARCH_TITLES.get(self.route, self.title)
+        return f"{title} · 벌심 위키" if self.route else title
 
 
 class Wiki:
@@ -325,7 +382,6 @@ class Wiki:
                       f'<script defer src="{self.ask_script_url}"></script>') if not page.route else ""
         search_path = page.relative(self.pages["search"].path)
         image = page.relative("bee-swarm.jpg")
-        title = f"{page.title} · 벌심 위키" if page.route else "벌심 위키"
         if page.route:
             heading = f'<h1 class="visually-hidden">{h(page.title)}</h1>'
         else:
@@ -338,7 +394,8 @@ class Wiki:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fffdf7">
-<title>{h(title)}</title>
+<title>{h(page.search_title)}</title>
+{page.search_head()}
 <link rel="stylesheet" href="{css}">
 {search_script}<script defer src="{js}"></script>{tool_script}{ask_assets}
 </head>
@@ -392,10 +449,41 @@ class Wiki:
             redirect.write_text(
                 f'<!doctype html>\n<html lang="ko"><head><meta charset="utf-8">'
                 f'<meta http-equiv="refresh" content="0; url={h(target)}">'
-                f'<link rel="canonical" href="{h(target)}"><title>주소 이동 · 벌심 위키</title>'
+                f'<link rel="canonical" href="{h(canonical_url(new))}"><title>주소 이동 · 벌심 위키</title>'
                 f'</head><body><a href="{h(target)}">새 문서 열기</a></body></html>\n',
                 encoding="utf-8", newline="\n",
             )
+        self.write_crawl_files()
+
+    def write_crawl_files(self):
+        urls = (canonical_url(page.route) for page in self.pages.values() if page.indexable)
+        sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+        sitemap.extend(f"  <url><loc>{h(url)}</loc></url>" for url in urls)
+        sitemap.append("</urlset>")
+        (ROOT / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8", newline="\n")
+        (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
+                                        encoding="utf-8", newline="\n")
+        (ROOT / "404.html").write_text(f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>문서를 찾을 수 없어요 · 벌심 위키</title>
+<link rel="stylesheet" href="/{self.stylesheet_url}">
+</head>
+<body><main class="main">
+<section class="section">
+<h1>문서를 찾을 수 없어요</h1>
+<p>주소를 확인하거나 위키에서 문서 이름을 검색해 보세요.</p>
+<form class="search" role="search" action="/search/" method="get">
+<input type="search" name="q" aria-label="벌심 위키 검색" required><button type="submit">검색</button>
+</form>
+<p><a href="/">벌심 위키 메인으로</a></p>
+</section>
+</main></body>
+</html>
+''', encoding="utf-8", newline="\n")
 
 
 def icon(name):

@@ -2,7 +2,7 @@
 
 로블록스 벌떼 시뮬레이터 비공식 한국어 팬 위키. 퀘스트, 벌, 장비, 밭, 보스, 화분, 넥타르를 찾아볼 수 있다.
 
-[사이트 열기](https://gmb9817.github.io/bee-wiki/)
+[사이트 열기](https://bee-wiki.kro.kr/)
 
 ## 자료 수정
 
@@ -12,7 +12,13 @@
 python build.py
 ```
 
-GitHub Pages는 `main` 브랜치 루트의 정적 HTML을 제공한다. 생성된 파일은 로컬에서도 `index.html`을 열어 확인할 수 있다.
+Cloudflare Pages는 `main`에 푸시한 정적 파일을 배포한다. 빌드 설정은 아래 명령으로 공개 파일만 `dist`에 복사한다. 생성된 문서는 로컬에서도 `index.html`을 열어 확인할 수 있다.
+
+```sh
+mkdir -p dist && cp -R assets bees fields gear guides macro mobs planters quests search sources tools index.html bee-swarm.jpg robots.txt sitemap.xml 404.html dist/
+```
+
+`python build.py`는 [사이트맵](https://bee-wiki.kro.kr/sitemap.xml)과 `robots.txt`도 다시 생성한다. 사이트맵에는 위키 문서의 대표 주소가 들어가며, 검색 결과 주소와 예전 위치에서 새 문서로 이동시키는 주소는 포함하지 않는다.
 
 ## 벌심 AI
 
